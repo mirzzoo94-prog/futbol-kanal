@@ -1,0 +1,4 @@
+.env
+data/sinov/
+data/sinov_holat.json
+__pycache__/
