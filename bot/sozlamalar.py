@@ -18,13 +18,13 @@ ENG = "\U0001F3F4\U000E0067\U000E0062\U000E0065\U000E006E\U000E0067\U000E007F"
 LIGALAR = {
     "eng.1": {"nom": "Angliya Premyer-ligasi", "qisqa": "APL", "bayroq": ENG, "teg": "#APL",
               "youtube": "https://www.youtube.com/@premierleague"},
-    "esp.1": {"nom": "Ispaniya La Ligasi", "qisqa": "La Liga", "bayroq": "рџ‡Єрџ‡ё", "teg": "#LaLiga",
+    "esp.1": {"nom": "Ispaniya La Ligasi", "qisqa": "La Liga", "bayroq": "\U0001F1EA\U0001F1F8", "teg": "#LaLiga",
               "youtube": "https://www.youtube.com/@LaLiga"},
-    "ita.1": {"nom": "Italiya Seriya A", "qisqa": "Seriya A", "bayroq": "рџ‡®рџ‡№", "teg": "#SeriyaA",
+    "ita.1": {"nom": "Italiya Seriya A", "qisqa": "Seriya A", "bayroq": "\U0001F1EE\U0001F1F9", "teg": "#SeriyaA",
               "youtube": "https://www.youtube.com/@seriea"},
-    "ger.1": {"nom": "Germaniya Bundesligasi", "qisqa": "Bundesliga", "bayroq": "рџ‡©рџ‡Є", "teg": "#Bundesliga",
+    "ger.1": {"nom": "Germaniya Bundesligasi", "qisqa": "Bundesliga", "bayroq": "\U0001F1E9\U0001F1EA", "teg": "#Bundesliga",
               "youtube": "https://www.youtube.com/@bundesliga"},
-    "fra.1": {"nom": "Fransiya Liga 1", "qisqa": "Liga 1", "bayroq": "рџ‡«рџ‡·", "teg": "#Liga1",
+    "fra.1": {"nom": "Fransiya Liga 1", "qisqa": "Liga 1", "bayroq": "\U0001F1EB\U0001F1F7", "teg": "#Liga1",
               "youtube": "https://www.youtube.com/@Ligue1"},
 }
 
