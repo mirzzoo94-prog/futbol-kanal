@@ -162,18 +162,10 @@
   "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery": 1797868379.0305698,
   "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters": 1797870648.2933943,
   "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window": 1797870648.2933965,
-  "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league": 1797870648.2933972
+  "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league": 1797870648.2933972,
+  "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas": 1797873390.7362416
  },
- "navbat": [
-  {
-   "post": "💬 <b>Paul Merson: Kelgusi oltita o'yin Chelmilar uchun mavsum taqdirini hal qiladi</b>\n\n\"Chelsi yaxshi natijalar evaziga Arsenalga asosiy raqibga aylanishi mumkin, ammo aks holda kuchli to'rtlikdan tushib ketish xavfi ham bor\", deb hisoblaydi ekspert Paul Merson.\n\n#Chelsi #APL #Arsenal",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
-   "sarlavha": "Merson: The next six games will decide Chelsea's season",
-   "manba": "Sky Sports",
-   "vaqt": 1797840000.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -196,14 +188,15 @@
   "ertalab:2026-12-21": 1797852852.393439,
   "uz_natija:401888215": 1797855358.0245683,
   "kontent:taqqoslash:2026-12-21": 1797855358.0246398,
-  "kontent:viktorina2:2026-12-21": 1797868377.2694228
+  "kontent:viktorina2:2026-12-21": 1797868377.2694228,
+  "prevyu:401879202": 1797873384.5394595
  },
  "kun": {
   "2026-12-21": {
-   "yangilik": 7
+   "yangilik": 8
   }
  },
- "oxirgi_yangilik": 1797870648.7196739,
+ "oxirgi_yangilik": 1797873391.2246728,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -211,7 +204,8 @@
   "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
   "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
   "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-  "Manchester United target January move for Ollie Watkins in fight to avoid drop"
+  "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+  "Merson: The next six games will decide Chelsea's season"
  ],
  "uzlar": {
   "362211": {
