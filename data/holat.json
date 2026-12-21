@@ -157,17 +157,11 @@
   "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo": 1797865816.1181788,
   "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news": 1797865816.1181805,
   "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video": 1797865816.1181815,
-  "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip": 1797865816.118182
+  "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip": 1797865816.118182,
+  "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o": 1797868379.0305686,
+  "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery": 1797868379.0305698
  },
  "navbat": [
-  {
-   "post": "⚽ <b>Nicolas Jackson Aston Villa safida Stamford Bridge ga qaytmoqda</b>\n\nUnai Emery boshqaruvi ostida yana o'z formasini tiklab olgan hujumchi so'nggi o'yinlarda yorqin harakat qilmoqda. Uning so'nggi o'yindagi het-trikidan keyin faqat Erling Haaland gollar soni bo'yicha oldinda bormoqda.\n\n#NicolasJackson #AstonVilla #Chelsi",
-   "ball": 6,
-   "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
-   "sarlavha": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
-   "manba": "The Guardian",
-   "vaqt": 1797840029.0
-  },
   {
    "post": "💬 <b>Paul Merson: Kelgusi oltita o'yin Chelmilar uchun mavsum taqdirini hal qiladi</b>\n\n\"Chelsi yaxshi natijalar evaziga Arsenalga asosiy raqibga aylanishi mumkin, ammo aks holda kuchli to'rtlikdan tushib ketish xavfi ham bor\", deb hisoblaydi ekspert Paul Merson.\n\n#Chelsi #APL #Arsenal",
    "ball": 6,
@@ -206,20 +200,22 @@
   "natija:401874777": 1797852852.3934197,
   "ertalab:2026-12-21": 1797852852.393439,
   "uz_natija:401888215": 1797855358.0245683,
-  "kontent:taqqoslash:2026-12-21": 1797855358.0246398
+  "kontent:taqqoslash:2026-12-21": 1797855358.0246398,
+  "kontent:viktorina2:2026-12-21": 1797868377.2694228
  },
  "kun": {
   "2026-12-21": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1797865816.506593,
+ "oxirgi_yangilik": 1797868379.4400158,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
   "Merson: Man Utd's next two games are their biggest in 20 years",
   "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
-  "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga"
+  "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
+  "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa"
  ],
  "uzlar": {
   "362211": {
@@ -262,7 +258,9 @@
  "kontent": {
   "juft_i": 1,
   "yulduz_i": 0,
-  "viktorinalar": [],
+  "viktorinalar": [
+   "terma_gol:Michael Olise"
+  ],
   "wiki": {
    "Thierry Henry": {
     "vaqt": 1797855358.1551206,
@@ -370,6 +368,46 @@
      "jami_oyin": 329,
      "jami_gol": 264,
      "manba": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+    }
+   },
+   "Michael Olise": {
+    "vaqt": 1797868377.387473,
+    "k": {
+     "ism": "Michael Olise",
+     "tugilgan": 2001,
+     "pozitsiya": "",
+     "klublar": [
+      {
+       "yillar": "2019–2021",
+       "klub": "Reading",
+       "ijara": false,
+       "oyin": 67,
+       "gol": 7
+      },
+      {
+       "yillar": "2021–2024",
+       "klub": "Crystal Palace",
+       "ijara": false,
+       "oyin": 82,
+       "gol": 14
+      },
+      {
+       "yillar": "2024–",
+       "klub": "Bayern Munich",
+       "ijara": false,
+       "oyin": 78,
+       "gol": 34
+      }
+     ],
+     "terma": {
+      "yillar": "2024–",
+      "jamoa": "France",
+      "oyin": 31,
+      "gol": 12
+     },
+     "jami_oyin": 227,
+     "jami_gol": 55,
+     "manba": "https://en.wikipedia.org/wiki/Michael_Olise"
     }
    }
   }
