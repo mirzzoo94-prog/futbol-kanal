@@ -5,6 +5,7 @@ import re
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -69,7 +70,7 @@ def _jamoa(c):
     rek = (c.get("records") or [{}])[0].get("summary", "")
     return {
         "id": t["id"],
-        "nom": S.NOMLAR.get(t["id"], t.get("displayName", "")),
+        "nom": S.NOMLAR.get(t["id"]) or S.ISM_NOMLAR.get(t.get("displayName", ""), t.get("displayName", "")),
         "asl_nom": t.get("displayName", ""),
         "logo": t.get("logo", ""),
         "hisob": int(c["score"]) if str(c.get("score", "")).isdigit() else 0,
@@ -91,6 +92,7 @@ def _oyin(liga, e):
         gollar.append({
             "jamoa": (d.get("team") or {}).get("id"),
             "oyinchi": a.get("displayName", "?"),
+            "oyinchi_id": str(a.get("id", "")),
             "daqiqa": (d.get("clock") or {}).get("displayValue", ""),
             "penalti": bool(d.get("penaltyKick")),
             "avtogol": bool(d.get("ownGoal")),
@@ -109,28 +111,84 @@ def _oyin(liga, e):
     }
 
 
+def _jadval_olish(juft):
+    liga, sana = juft
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/scoreboard?dates={sana}"
+    try:
+        return liga, json.loads(olish(url)).get("events", [])
+    except Exception as e:
+        print("ESPN o'qilmadi:", liga, sana, e)
+        return liga, []
+
+
 def oyinlar(juftlar):
     """juftlar: [(liga, 'YYYYMMDD'), ...] -> o'yinlar ro'yxati (takrorsiz)."""
     topildi = {}
-    for liga, sana in juftlar:
-        url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/scoreboard?dates={sana}"
-        try:
-            d = json.loads(olish(url))
-        except Exception as e:
-            print("ESPN o'qilmadi:", liga, sana, e)
-            continue
-        for e in d.get("events", []):
-            try:
-                topildi[e["id"]] = _oyin(liga, e)
-            except Exception as x:
-                print("o'yin tushunilmadi:", e.get("id"), x)
+    with ThreadPoolExecutor(8) as ex:
+        for liga, voqealar in ex.map(_jadval_olish, list(juftlar)):
+            for e in voqealar:
+                try:
+                    topildi[e["id"]] = _oyin(liga, e)
+                except Exception as x:
+                    print("o'yin tushunilmadi:", e.get("id"), x)
     return list(topildi.values())
 
 
 def hamma_oyinlar():
     bugun = datetime.now(timezone.utc).date()
     sanalar = [(bugun + timedelta(days=k)).strftime("%Y%m%d") for k in (-1, 0, 1)]
-    return oyinlar([(l, s) for l in S.LIGALAR for s in sanalar])
+    return oyinlar([(l, s) for l in S.BARCHA_LIGALAR for s in sanalar])
+
+
+def _uz_jamoa(arg):
+    liga, tid, tnom = arg
+    topildi = {}
+    try:
+        r = json.loads(olish(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{tid}/roster"))
+        for a in r.get("athletes", []):
+            if a.get("citizenship") == "Uzbekistan":
+                topildi[str(a["id"])] = {"ism": S.UZ_ISMLAR.get(str(a["id"]), a.get("displayName", "")),
+                                         "jamoa_id": str(tid),
+                                         "jamoa": S.NOMLAR.get(str(tid)) or S.ISM_NOMLAR.get(tnom, tnom)}
+    except Exception as e:
+        print("tarkib o'qilmadi:", liga, tid, e)
+    return topildi
+
+
+def uz_futbolchilar():
+    """Kuzatiladigan chempionatlardagi barcha O'zbekiston fuqarolari: id -> {ism, jamoa_id, jamoa}."""
+    jamoalar = []
+    for liga in S.UZ_SKAN_LIGALAR:
+        try:
+            t = json.loads(olish(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams"))
+            jamoalar += [(liga, x["team"]["id"], x["team"]["displayName"])
+                         for x in t["sports"][0]["leagues"][0]["teams"]]
+        except Exception as e:
+            print("jamoalar o'qilmadi:", liga, e)
+    natija = {}
+    with ThreadPoolExecutor(8) as ex:
+        for d in ex.map(_uz_jamoa, jamoalar):
+            natija.update(d)
+    return natija
+
+
+def tarkib(liga, oyin_id):
+    """O'yin tarkibi: futbolchi id -> {asosiy, chiqdi, almashdi, gol, assist}. E'lon qilinmagan bo'lsa {}."""
+    try:
+        s = json.loads(olish(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/summary?event={oyin_id}"))
+    except Exception as e:
+        print("tarkib o'qilmadi:", oyin_id, e)
+        return {}
+    res = {}
+    for t in s.get("rosters", []):
+        for p in t.get("roster", []):
+            st = {x.get("name"): x.get("value") for x in p.get("stats", [])}
+            res[str(p["athlete"]["id"])] = {
+                "asosiy": bool(p.get("starter")), "chiqdi": bool(p.get("subbedIn")),
+                "almashdi": bool(p.get("subbedOut")),
+                "gol": int(st.get("totalGoals") or 0), "assist": int(st.get("goalAssists") or 0),
+            }
+    return res
 
 
 _jadval_kesh = {}

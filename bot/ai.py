@@ -89,6 +89,21 @@ Yangiliklar:
     return javob
 
 
+def taqqoslash(malumot_json, afsona, hozirgi):
+    soz = f"""Afsona futbolchi va hozirgi yulduzni taqqoslovchi qisqa post yoz (rasm ostiga).
+Ma'lumot (Vikipediya kartochkasidan, faqat chempionat o'yinlari):
+{malumot_json}
+
+Qoidalar:
+- Faqat shu ma'lumotdagi raqam va faktlarni ishlat. Kubok, sovrin, Oltin to'p yoki boshqa
+  narsalarni tilga olma, chunki ular ma'lumotda yo'q.
+- Hozirgi futbolchi karyerasi davom etayotganini va yoshini hisobga olib, adolatli taqqosla.
+- Tuzilishi: 1-qator ⚖️ <b>{afsona} vs {hozirgi}</b>, bo'sh qator, 3-4 gap, oxirida
+  "Sizningcha, kim zo'rroq? Ovoz bering 👇".
+- Jami 600 belgidan oshmasin. Faqat post matnini qaytar."""
+    return gemini(soz, json_kerak=False)
+
+
 def prevyu(oyin, jadval_uy, jadval_meh, liga_nomi, vaqt):
     u, m = oyin["uy"], oyin["mehmon"]
 

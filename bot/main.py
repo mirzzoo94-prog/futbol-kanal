@@ -9,7 +9,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import ai, holat, manbalar, rasm, telegram
+from . import ai, holat, kontent, manbalar, rasm, telegram
 from . import sozlamalar as S
 
 
@@ -44,12 +44,23 @@ def kun_sanogi(h):
 
 
 def video_qatori(o):
-    liga = S.LIGALAR[o["liga"]]
+    liga = S.BARCHA_LIGALAR[o["liga"]]
     qism = []
     if o.get("video"):
         qism.append(f'<a href="{o["video"]}">ESPN video</a>')
-    qism.append(f'<a href="{liga["youtube"]}">{liga["qisqa"]} rasmiy YouTube</a>')
-    return "▶️ Golni ko'rish: " + " | ".join(qism)
+    if liga.get("youtube"):
+        qism.append(f'<a href="{liga["youtube"]}">{liga["qisqa"]} rasmiy YouTube</a>')
+    return ("▶️ Golni ko'rish: " + " | ".join(qism)) if qism else ""
+
+
+def uz_oyinchilari(h, o):
+    """Shu o'yindagi jamoalarda o'ynaydigan o'zbek futbolchilari: [(id, malumot), ...]"""
+    jamoalar = (o["uy"]["id"], o["mehmon"]["id"])
+    return [(i, p) for i, p in h.get("uzlar", {}).items() if p["jamoa_id"] in jamoalar]
+
+
+def uz_teg(ism):
+    return "#" + ism.split()[-1].replace("'", "")
 
 
 def jamoa_hisobi(o, gacha):
@@ -82,13 +93,15 @@ def gollar_qadami(h, o):
         belgila(h, kalit)
         if o["holat"] == "post" and not yangi_tugagan:
             continue  # bot o'chiq paytda bo'lgan eski o'yin
+        if g.get("oyinchi_id") in h.get("uzlar", {}) and not g["avtogol"]:
+            continue  # o'zbek futbolchisining goli alohida post bo'ladi (uz_gollar)
         uy, meh = jamoa_hisobi(o, i)
         u, m = o["uy"]["nom"], o["mehmon"]["nom"]
         if g["jamoa"] == o["uy"]["id"]:
             u = f"<u>{u}</u>"
         else:
             m = f"<u>{m}</u>"
-        liga = S.LIGALAR[o["liga"]]
+        liga = S.BARCHA_LIGALAR[o["liga"]]
         matn = (f"⚽️ <b>GOL!</b> {g['daqiqa']}\n\n"
                 f"<b>{u} {uy}:{meh} {m}</b>\n"
                 f"👟 {g['oyinchi']}{gol_izohi(g)}\n\n"
@@ -117,7 +130,7 @@ def natija_qadami(h, o):
         xulosa = f"🎉 {m['nom']} g'alaba qozondi!"
     else:
         xulosa = "🤝 Durang!"
-    liga = S.LIGALAR[o["liga"]]
+    liga = S.BARCHA_LIGALAR[o["liga"]]
     matn = (f"🏁 <b>O'yin yakunlandi</b>\n\n"
             f"<b>{u['nom']} {u['hisob']}:{m['hisob']} {m['nom']}</b>\n"
             + ("\n".join(qatorlar) + "\n" if qatorlar else "")
@@ -136,7 +149,7 @@ def prevyu_qadami(h, o):
     if belgi(h, kalit):
         return
     belgila(h, kalit)
-    liga = S.LIGALAR[o["liga"]]
+    liga = S.BARCHA_LIGALAR[o["liga"]]
     vaqt = toshkent(o["boshlanish"])
     jd = manbalar.jadval(o["liga"])
     matn = ai.prevyu(o, jd.get(o["uy"]["id"]), jd.get(o["mehmon"]["id"]), liga["nom"], vaqt)
@@ -160,10 +173,12 @@ def ertalab_qadami(h, oyinlar):
     belgila(h, kalit)
 
     kecha = bugun - timedelta(days=1)
-    tugagan = [o for o in oyinlar if futbol_kuni(o["boshlanish"]) == kecha and o["tugadi"]]
+    asosiy = [o for o in oyinlar if o["liga"] in S.ERTALAB_LIGALAR]
+    tugagan = [o for o in asosiy if futbol_kuni(o["boshlanish"]) == kecha and o["tugadi"]]
     if tugagan:
         bloklar = []
-        for l, liga in S.LIGALAR.items():
+        for l in S.ERTALAB_LIGALAR:
+            liga = S.BARCHA_LIGALAR[l]
             ol = sorted((o for o in tugagan if o["liga"] == l), key=lambda o: o["boshlanish"])
             if ol:
                 q = "\n".join(f"{o['uy']['nom']} <b>{o['uy']['hisob']}:{o['mehmon']['hisob']}</b> {o['mehmon']['nom']}"
@@ -172,7 +187,7 @@ def ertalab_qadami(h, oyinlar):
         telegram.xabar(f"📊 <b>Kechagi o'yinlar natijalari</b>\n\n" + "\n\n".join(bloklar)
                        + "\n\n#natijalar")
 
-    bugungi = [o for o in oyinlar if futbol_kuni(o["boshlanish"]) == bugun and o["holat"] == "pre"]
+    bugungi = [o for o in asosiy if futbol_kuni(o["boshlanish"]) == bugun and o["holat"] == "pre"]
     if bugungi:
         kattalar = [o for o in bugungi if katta(o)]
         izoh = f"📅 <b>Bugungi o'yinlar</b> ({len(bugungi)} ta)\n"
@@ -183,10 +198,133 @@ def ertalab_qadami(h, oyinlar):
         izoh += "\n\nVaqtlar Toshkent bo'yicha.\n#bugun #afisha"
         telegram.rasm(rasm.kun_jadvali(bugungi), izoh)
 
+    # O'zbek futbolchilari bugun qaysi o'yinlarda
+    qatorlar = []
+    for o in sorted(oyinlar, key=lambda o: o["boshlanish"]):
+        uzlar = uz_oyinchilari(h, o)
+        if uzlar and futbol_kuni(o["boshlanish"]) == bugun and o["holat"] == "pre":
+            liga = S.BARCHA_LIGALAR[o["liga"]]
+            ismlar = ", ".join(p["ism"] for _, p in uzlar)
+            qatorlar.append(f"⏰ {toshkent(o['boshlanish'])} <b>{o['uy']['nom']} — {o['mehmon']['nom']}</b>\n"
+                            f"    {liga['bayroq']} {liga['nom']}\n    👤 {ismlar}")
+    if qatorlar:
+        telegram.xabar("🇺🇿 <b>Bugun o'zbek futbolchilari maydonga tushishi mumkin</b>\n\n"
+                       + "\n\n".join(qatorlar)
+                       + "\n\nTarkiblar o'yindan 1 soat oldin e'lon qilinadi, kuzatib boring!\n#OzbekLegionerlar")
+
+
+# ---------------- O'zbek futbolchilari ----------------
+
+_tarkib_vaqti = {}
+
+
+def _tarkib(o, oraliq=240):
+    """Tarkibni ko'pi bilan har `oraliq` soniyada bir so'raydi."""
+    if time.time() - _tarkib_vaqti.get(o["id"], 0) < oraliq:
+        return None
+    _tarkib_vaqti[o["id"]] = time.time()
+    return manbalar.tarkib(o["liga"], o["id"])
+
+
+def uz_tarkib_qadami(h, o):
+    uzlar = uz_oyinchilari(h, o)
+    if not uzlar or belgi(h, f"uz_tarkib:{o['id']}"):
+        return
+    qolgan = (o["boshlanish"] - hozir()).total_seconds()
+    if not (-30 * 60 < qolgan <= 75 * 60) or o["holat"] == "post":
+        return
+    t = _tarkib(o)
+    if not t:
+        return  # hali e'lon qilinmagan
+    belgila(h, f"uz_tarkib:{o['id']}")
+    qatorlar, teglar = [], []
+    for i, p in uzlar:
+        if i not in t:
+            continue
+        holat_ = "asosiy tarkibda ✅" if t[i]["asosiy"] else "zaxirada 🪑"
+        qatorlar.append(f"👤 <b>{p['ism']}</b> ({p['jamoa']}) — {holat_}")
+        teglar.append(uz_teg(p["ism"]))
+    if not qatorlar:
+        return
+    liga = S.BARCHA_LIGALAR[o["liga"]]
+    asosiyda = any(t[i]["asosiy"] for i, _ in uzlar if i in t)
+    sarlavha = "O'zbek futbolchisi maydonga tushadi!" if asosiyda else "O'zbek futbolchisi zaxirada"
+    telegram.xabar(f"🇺🇿 <b>{sarlavha}</b>\n\n" + "\n".join(qatorlar)
+                   + f"\n\n⚽ {o['uy']['nom']} — {o['mehmon']['nom']}\n"
+                   f"{liga['bayroq']} {liga['nom']} · ⏰ {toshkent(o['boshlanish'])}\n\n"
+                   + " ".join(teglar) + " #OzbekLegionerlar")
+
+
+def uz_gollar_qadami(h, o):
+    if o["holat"] not in ("in", "post"):
+        return
+    uzlar = dict(uz_oyinchilari(h, o))
+    if not uzlar:
+        return
+    yangi_tugagan = o["boshlanish"] > hozir() - timedelta(hours=2, minutes=45)
+    for i, g in enumerate(o["gollar"]):
+        if g.get("oyinchi_id") not in uzlar or g["avtogol"]:
+            continue
+        kalit = f"uzgol:{o['id']}:{g['oyinchi_id']}:{g['daqiqa']}"
+        if belgi(h, kalit):
+            continue
+        belgila(h, kalit)
+        if o["holat"] == "post" and not yangi_tugagan:
+            continue
+        p = uzlar[g["oyinchi_id"]]
+        uy, meh = jamoa_hisobi(o, i)
+        liga = S.BARCHA_LIGALAR[o["liga"]]
+        telegram.xabar(f"🇺🇿⚽️ <b>O'ZBEK FUTBOLCHISI GOL URDI!</b>\n\n"
+                       f"👟 <b>{p['ism']}</b> {g['daqiqa']}{gol_izohi(g)}\n"
+                       f"<b>{o['uy']['nom']} {uy}:{meh} {o['mehmon']['nom']}</b>\n\n"
+                       f"{liga['bayroq']} {liga['nom']}\n"
+                       + (video_qatori(o) + "\n" if video_qatori(o) else "")
+                       + f"\n{uz_teg(p['ism'])} #OzbekLegionerlar")
+
+
+def uz_natija_qadami(h, o):
+    if not o["tugadi"]:
+        return
+    uzlar = uz_oyinchilari(h, o)
+    if not uzlar or belgi(h, f"uz_natija:{o['id']}"):
+        return
+    if o["boshlanish"] < hozir() - timedelta(hours=5):
+        belgila(h, f"uz_natija:{o['id']}")
+        return
+    t = _tarkib(o, oraliq=0)
+    belgila(h, f"uz_natija:{o['id']}")
+    if not t:
+        return
+    qatorlar, teglar = [], []
+    for i, p in uzlar:
+        x = t.get(i)
+        if not x or not (x["asosiy"] or x["chiqdi"]):
+            continue
+        if x["asosiy"] and not x["almashdi"]:
+            qism = "butun o'yin maydonda"
+        elif x["asosiy"]:
+            qism = "asosiy tarkibda boshladi, keyin almashtirildi"
+        else:
+            qism = "zaxiradan maydonga tushdi"
+        if x["gol"]:
+            qism += f", {x['gol']} ta gol ⚽️"
+        if x["assist"]:
+            qism += f", {x['assist']} ta golli uzatma 🅰️"
+        qatorlar.append(f"👤 <b>{p['ism']}</b> — {qism}")
+        teglar.append(uz_teg(p["ism"]))
+    if not qatorlar:
+        return
+    liga = S.BARCHA_LIGALAR[o["liga"]]
+    telegram.xabar(f"🇺🇿 <b>O'zbek futbolchilari: o'yin yakuni</b>\n\n"
+                   f"🏁 <b>{o['uy']['nom']} {o['uy']['hisob']}:{o['mehmon']['hisob']} {o['mehmon']['nom']}</b>\n"
+                   f"{liga['bayroq']} {liga['nom']}\n\n" + "\n".join(qatorlar)
+                   + "\n\n" + " ".join(teglar) + " #OzbekLegionerlar")
+
 
 def oyinlar_qadami(h, oyinlar):
     for o in oyinlar:
-        for qadam in (gollar_qadami, natija_qadami, prevyu_qadami):
+        for qadam in (gollar_qadami, natija_qadami, prevyu_qadami,
+                      uz_tarkib_qadami, uz_gollar_qadami, uz_natija_qadami):
             try:
                 qadam(h, o)
             except Exception:
@@ -266,9 +404,14 @@ def yangilik_qadami(h):
 
 # ---------------- Asosiy sikl ----------------
 
-def jonli_kerak(oyinlar):
+def kuzatiladi(h, o):
+    """Jonli kuzatiladigan o'yin: katta jamoa yoki o'zbek futbolchisi bor."""
+    return katta(o) or bool(uz_oyinchilari(h, o))
+
+
+def jonli_kerak(h, oyinlar):
     for o in oyinlar:
-        if not katta(o):
+        if not kuzatiladi(h, o):
             continue
         if o["holat"] == "in":
             return True
@@ -277,13 +420,24 @@ def jonli_kerak(oyinlar):
     return False
 
 
-def yangilash(oyinlar):
-    """Jonli katta o'yinlarni tezkor yangilash."""
+def yangilash(h, oyinlar):
+    """Jonli kuzatiladigan o'yinlarni tezkor yangilash."""
     juftlar = {(o["liga"], (o["boshlanish"] - timedelta(hours=5)).strftime("%Y%m%d"))
-               for o in oyinlar if katta(o) and o["holat"] in ("in", "pre")
+               for o in oyinlar if kuzatiladi(h, o) and o["holat"] in ("in", "pre")
                and (o["boshlanish"] - hozir()).total_seconds() < 20 * 60}
     yangi = {o["id"]: o for o in manbalar.oyinlar(juftlar)}
     return [yangi.get(o["id"], o) for o in oyinlar]
+
+
+def uz_royxatini_yangila(h):
+    """O'zbek futbolchilari ro'yxatini kuniga bir marta yangilaydi."""
+    if h.get("uzlar") and time.time() - h.get("uz_skan", 0) < 20 * 3600:
+        return
+    topildi = manbalar.uz_futbolchilar()
+    if topildi:  # ESPN ishlamay qolsa eski ro'yxat saqlanadi
+        h["uzlar"] = topildi
+        h["uz_skan"] = time.time()
+    print("O'zbek futbolchilari:", ", ".join(f"{p['ism']} ({p['jamoa']})" for p in h.get("uzlar", {}).values()))
 
 
 def main():
@@ -292,15 +446,24 @@ def main():
     oxirgi_toliq = oxirgi_yangilik = oxirgi_push = 0
     oyinlar = []
     print("SINOV rejimi (hech narsa yuborilmaydi)" if S.SINOV else f"Kanal: {S.KANAL}")
+    try:
+        uz_royxatini_yangila(h)
+    except Exception:
+        traceback.print_exc()
     while True:
         try:
             if time.time() - oxirgi_toliq >= 600 or not oyinlar:
                 oyinlar = manbalar.hamma_oyinlar()
                 oxirgi_toliq = time.time()
-                print(f"O'yinlar: {len(oyinlar)} ta, katta: {sum(katta(o) for o in oyinlar)}")
+                print(f"O'yinlar: {len(oyinlar)} ta, katta: {sum(katta(o) for o in oyinlar)}, "
+                      f"o'zbekli: {sum(bool(uz_oyinchilari(h, o)) for o in oyinlar)}")
             else:
-                oyinlar = yangilash(oyinlar)
+                oyinlar = yangilash(h, oyinlar)
             oyinlar_qadami(h, oyinlar)
+        except Exception:
+            traceback.print_exc()
+        try:
+            kontent.kontent_qadami(h)
         except Exception:
             traceback.print_exc()
         if time.time() - oxirgi_yangilik >= 600:
@@ -311,7 +474,7 @@ def main():
             oxirgi_yangilik = time.time()
         holat.saqla(h)
 
-        if (os.environ.get("BIR_MARTA") or not jonli_kerak(oyinlar)
+        if (os.environ.get("BIR_MARTA") or not jonli_kerak(h, oyinlar)
                 or time.time() - boshlanish > S.JONLI_MAX):
             break
         if time.time() - oxirgi_push > 600:

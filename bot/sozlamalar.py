@@ -28,6 +28,46 @@ LIGALAR = {
               "youtube": "https://www.youtube.com/@Ligue1"},
 }
 
+# Top-5 dan tashqari kuzatiladigan musobaqalar (katta jamoalar va o'zbek futbolchilari uchun)
+QOSHIMCHA_LIGALAR = {
+    "uefa.champions": {"nom": "Chempionlar ligasi", "qisqa": "ChL", "bayroq": "\U0001F3C6",
+                       "teg": "#ChempionlarLigasi", "youtube": ""},
+    "uefa.europa": {"nom": "Yevropa ligasi", "qisqa": "YeL", "bayroq": "\U0001F3C6",
+                    "teg": "#YevropaLigasi", "youtube": ""},
+    "uefa.europa.conf": {"nom": "Konferensiyalar ligasi", "qisqa": "KL", "bayroq": "\U0001F3C6",
+                         "teg": "#KonferensiyaLigasi", "youtube": ""},
+    "tur.1": {"nom": "Turkiya Superligasi", "qisqa": "Superliga", "bayroq": "\U0001F1F9\U0001F1F7",
+              "teg": "#Turkiya", "youtube": ""},
+    "rus.1": {"nom": "Rossiya Premyer-ligasi", "qisqa": "RPL", "bayroq": "\U0001F1F7\U0001F1FA",
+              "teg": "#Rossiya", "youtube": ""},
+    "bel.1": {"nom": "Belgiya Pro-ligasi", "qisqa": "Belgiya", "bayroq": "\U0001F1E7\U0001F1EA",
+              "teg": "#Belgiya", "youtube": ""},
+    "por.1": {"nom": "Portugaliya Primeyra-ligasi", "qisqa": "Portugaliya", "bayroq": "\U0001F1F5\U0001F1F9",
+              "teg": "#Portugaliya", "youtube": ""},
+    "ned.1": {"nom": "Niderlandiya Eredivizi", "qisqa": "Eredivizi", "bayroq": "\U0001F1F3\U0001F1F1",
+              "teg": "#Niderlandiya", "youtube": ""},
+    "ksa.1": {"nom": "Saudiya Pro-ligasi", "qisqa": "Saudiya", "bayroq": "\U0001F1F8\U0001F1E6",
+              "teg": "#Saudiya", "youtube": ""},
+}
+BARCHA_LIGALAR = {**LIGALAR, **QOSHIMCHA_LIGALAR}
+# Ertalabki natijalar va kun jadvaliga kiradiganlar
+ERTALAB_LIGALAR = list(LIGALAR) + ["uefa.champions", "uefa.europa"]
+# O'zbek futbolchilari shu chempionatlarning tarkiblaridan har kuni qidiriladi
+UZ_SKAN_LIGALAR = list(LIGALAR) + ["tur.1", "rus.1", "bel.1", "por.1", "ned.1", "ksa.1"]
+# O'zbekcha yozilishi (topilmasa ESPN'dagi ism qoladi)
+UZ_ISMLAR = {
+    "362211": "Abduqodir Husanov", "216937": "Eldor Shomurodov", "317793": "Abbosbek Fayzullayev",
+    "303122": "Husniddin Aliqulov", "362329": "Jahongir O'rozov", "362331": "Mahmudjon Mahamadjonov",
+    "372206": "Muhammadali O'rinboyev",
+}
+# Inglizcha nom bo'yicha o'zbekcha yozilish (id noma'lum jamoalar uchun)
+ISM_NOMLAR = {
+    "Istanbul Basaksehir": "Bashakshehir", "Caykur Rizespor": "Rizespor", "Galatasaray": "Galatasaray",
+    "Fenerbahce": "Fenerbaxche", "Besiktas": "Beshiktosh", "Rubin Kazan": "Rubin Qozon",
+    "Dynamo Makhachkala": "Dinamo Mahachqala", "Antwerp": "Antverpen", "Zenit St Petersburg": "Zenit",
+    "Spartak Moscow": "Spartak", "CSKA Moscow": "CSKA", "Lokomotiv Moscow": "Lokomotiv",
+}
+
 # Katta jamoalar (ESPN raqami: o'zbekcha nomi). Shular o'ynagan o'yinlarda
 # afisha, prevyu, so'rovnoma, har bir gol va natija alohida post bo'ladi.
 KATTA = {

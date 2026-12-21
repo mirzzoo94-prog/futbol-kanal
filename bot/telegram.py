@@ -45,6 +45,7 @@ def _so_rov(usul, maydonlar, fayl=None):
 
 
 def _imzo(matn):
+    matn = matn.rstrip()
     return f"{matn}\n\n👉 {S.KANAL_IMZO}" if S.KANAL_IMZO else matn
 
 
@@ -94,6 +95,17 @@ def rasm(png, izoh):
             raise
         m["caption"] = _oddiy(izoh)
         return _so_rov("sendPhoto", m, ("afisha.png", png))
+
+
+def viktorina(savol, variantlar, togri, izoh):
+    """Telegram viktorinasi: to'g'ri javob belgilangan, javobdan keyin izoh ko'rinadi."""
+    if S.SINOV:
+        return _sinov("VIKTORINA", savol + "\n" + "\n".join(
+            f"  {'✔' if i == togri else '○'} {v}" for i, v in enumerate(variantlar)) + f"\n  izoh: {izoh}")
+    return _so_rov("sendPoll", {"chat_id": S.KANAL, "question": savol[:300],
+                                "options": [{"text": v[:100]} for v in variantlar],
+                                "type": "quiz", "correct_option_id": togri,
+                                "explanation": izoh[:200], "is_anonymous": True})
 
 
 def sorovnoma(savol, variantlar):
