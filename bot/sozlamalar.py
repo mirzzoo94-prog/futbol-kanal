@@ -1,4 +1,4 @@
-"""Botning barcha sozlamalari bir joyda."""
+﻿"""Botning barcha sozlamalari bir joyda."""
 import os
 from datetime import timezone, timedelta
 
@@ -9,7 +9,7 @@ KANAL = os.environ.get("CHANNEL_ID", "").strip()          # masalan: @futbol_kan
 KANAL_IMZO = os.environ.get("KANAL_IMZO", KANAL).strip()  # post oxiridagi imzo
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODELLAR = [m.strip() for m in os.environ.get(
-    "GEMINI_MODEL", "gemini-2.5-flash,gemini-flash-latest,gemini-2.0-flash").split(",") if m.strip()]
+    "GEMINI_MODEL", "gemini-3.5-flash-lite,gemini-3.5-flash,gemini-flash-lite-latest").split(",") if m.strip()]
 
 # Token bo'lmasa yoki DRY_RUN=1 bo'lsa, hech narsa yuborilmaydi: postlar ekranga chiqadi
 SINOV = os.environ.get("DRY_RUN") == "1" or not TOKEN or not KANAL
@@ -18,13 +18,13 @@ ENG = "\U0001F3F4\U000E0067\U000E0062\U000E0065\U000E006E\U000E0067\U000E007F"
 LIGALAR = {
     "eng.1": {"nom": "Angliya Premyer-ligasi", "qisqa": "APL", "bayroq": ENG, "teg": "#APL",
               "youtube": "https://www.youtube.com/@premierleague"},
-    "esp.1": {"nom": "Ispaniya La Ligasi", "qisqa": "La Liga", "bayroq": "🇪🇸", "teg": "#LaLiga",
+    "esp.1": {"nom": "Ispaniya La Ligasi", "qisqa": "La Liga", "bayroq": "рџ‡Єрџ‡ё", "teg": "#LaLiga",
               "youtube": "https://www.youtube.com/@LaLiga"},
-    "ita.1": {"nom": "Italiya Seriya A", "qisqa": "Seriya A", "bayroq": "🇮🇹", "teg": "#SeriyaA",
+    "ita.1": {"nom": "Italiya Seriya A", "qisqa": "Seriya A", "bayroq": "рџ‡®рџ‡№", "teg": "#SeriyaA",
               "youtube": "https://www.youtube.com/@seriea"},
-    "ger.1": {"nom": "Germaniya Bundesligasi", "qisqa": "Bundesliga", "bayroq": "🇩🇪", "teg": "#Bundesliga",
+    "ger.1": {"nom": "Germaniya Bundesligasi", "qisqa": "Bundesliga", "bayroq": "рџ‡©рџ‡Є", "teg": "#Bundesliga",
               "youtube": "https://www.youtube.com/@bundesliga"},
-    "fra.1": {"nom": "Fransiya Liga 1", "qisqa": "Liga 1", "bayroq": "🇫🇷", "teg": "#Liga1",
+    "fra.1": {"nom": "Fransiya Liga 1", "qisqa": "Liga 1", "bayroq": "рџ‡«рџ‡·", "teg": "#Liga1",
               "youtube": "https://www.youtube.com/@Ligue1"},
 }
 
@@ -55,7 +55,7 @@ NOMLAR = {
 YANGILIK_KUNIGA = 14         # kuniga eng ko'p yangilik posti
 YANGILIK_ORALIQ = 35 * 60    # ikki yangilik orasidagi eng kam vaqt (soniya)
 SHOSHILINCH_ORALIQ = 12 * 60 # juda muhim yangilik (ball 9-10) uchun
-YANGILIK_MIN_BALL = 6        # 0-10 dan; shundan pastini joylamaydi
+YANGILIK_MIN_BALL = 5        # 0-10 dan; shundan pastini joylamaydi
 TUN = (1, 8)                 # 01:00-08:00 da yangilik joylanmaydi (gollar joylanadi)
 ERTALAB = (8, 30)            # ertalabki natijalar va bugungi o'yinlar shu vaqtdan keyin
 PREVYU_OLDIN = 3 * 3600      # katta o'yindan necha soniya oldin prevyu chiqadi

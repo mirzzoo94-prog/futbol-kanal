@@ -12,7 +12,9 @@ Qoidalar:
 - Faqat o'zbek tilida, lotin alifbosida yoz. Tutuq belgisi uchun oddiy ' ishlat (o'yin, g'alaba).
 - Klub nomlari o'zbekcha: Barselona, Liverpul, Manchester Siti, Manchester Yunayted, Chelsi, Tottenxem,
   Bavariya, Yuventus, Atletiko Madrid, PSJ, Marsel. Futbolchi ismlari o'zbekcha talaffuzda (Mbappe, Xolann, Bellingem).
-- Faqat berilgan ma'lumotga tayan. O'zingdan fakt, raqam, sana yoki gap to'qima.
+- Faqat berilgan ma'lumotga tayan. O'zingdan fakt, raqam, sana, sabab yoki gap qo'shma, hatto to'g'ri
+  deb o'ylasang ham. Matnda nima bo'lsa, faqat shuni qayta yoz.
+- Pul birligini aynan saqla: £ = funt sterling, € = yevro, $ = dollar. Hech qachon almashtirma.
 - Jonli, qisqa va tushunarli yoz, sariq gazeta uslubisiz.
 - Telegram HTML: faqat <b> va <i> teglaridan foydalan. Boshqa teg ishlatma."""
 
@@ -33,7 +35,7 @@ def gemini(soz, json_kerak=True):
             try:
                 so = urllib.request.Request(url, data=json.dumps(tana).encode(), headers={
                     "Content-Type": "application/json", "x-goog-api-key": S.GEMINI_KEY})
-                with urllib.request.urlopen(so, timeout=90) as r:
+                with urllib.request.urlopen(so, timeout=150) as r:
                     d = json.loads(r.read())
                 matn = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
                 return json.loads(matn) if json_kerak else matn.strip()

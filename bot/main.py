@@ -221,7 +221,7 @@ def yangilik_qadami(h):
             continue
         yangi.append(e)
     yangi.sort(key=lambda e: e["sana"], reverse=True)
-    toplam = yangi[:20]
+    toplam = yangi[:12]
     print(f"Yangiliklar: jami {len(hammasi)}, yangi {len(yangi)}")
 
     if toplam:
