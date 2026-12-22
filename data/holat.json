@@ -226,7 +226,10 @@
   "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo": 1797952588.2494895,
   "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more": 1797952588.2494922,
   "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo": 1797952588.2494943,
-  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo": 1797952588.2494948
+  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo": 1797952588.2494948,
+  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo": 1797955143.0667126,
+  "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough": 1797955143.0667148,
+  "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades": 1797955143.0667157
  },
  "navbat": [],
  "belgilar": {
@@ -261,7 +264,8 @@
   "ertalab:2026-12-22": 1797911922.2350633,
   "kontent:viktorina:2026-12-22": 1797920491.1428494,
   "kontent:diagramma:2026-12-22": 1797930965.4620204,
-  "kontent:taqqoslash:2026-12-22": 1797943223.254265
+  "kontent:taqqoslash:2026-12-22": 1797943223.254265,
+  "kontent:viktorina2:2026-12-22": 1797955123.9769409
  },
  "kun": {
   "2026-12-21": {
@@ -334,7 +338,8 @@
   "yulduz_i": 1,
   "viktorinalar": [
    "terma_gol:Michael Olise",
-   "terma_gol:Wayne Rooney"
+   "terma_gol:Wayne Rooney",
+   "yil:Achraf Hakimi:Inter Milan"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -645,6 +650,53 @@
      "jami_oyin": 116,
      "jami_gol": 42,
      "manba": "https://en.wikipedia.org/wiki/Lamine_Yamal"
+    }
+   },
+   "Achraf Hakimi": {
+    "vaqt": 1797955124.0454752,
+    "k": {
+     "ism": "Achraf Hakimi",
+     "tugilgan": 1998,
+     "pozitsiya": "Right-back",
+     "klublar": [
+      {
+       "yillar": "2017–2020",
+       "klub": "Real Madrid",
+       "ijara": false,
+       "oyin": 9,
+       "gol": 2
+      },
+      {
+       "yillar": "2018–2020",
+       "klub": "Borussia Dortmund",
+       "ijara": true,
+       "oyin": 54,
+       "gol": 7
+      },
+      {
+       "yillar": "2020–2021",
+       "klub": "Inter Milan",
+       "ijara": false,
+       "oyin": 37,
+       "gol": 7
+      },
+      {
+       "yillar": "2021–",
+       "klub": "Paris Saint-Germain",
+       "ijara": false,
+       "oyin": 139,
+       "gol": 22
+      }
+     ],
+     "terma": {
+      "yillar": "2016–",
+      "jamoa": "Morocco",
+      "oyin": 105,
+      "gol": 14
+     },
+     "jami_oyin": 239,
+     "jami_gol": 38,
+     "manba": "https://en.wikipedia.org/wiki/Achraf_Hakimi"
     }
    }
   }
