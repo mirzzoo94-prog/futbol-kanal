@@ -229,9 +229,43 @@
   "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo": 1797952588.2494948,
   "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo": 1797955143.0667126,
   "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough": 1797955143.0667148,
-  "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades": 1797955143.0667157
+  "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades": 1797955143.0667157,
+  "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo": 1797957555.7691362,
+  "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal": 1797957555.7691371,
+  "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o": 1797957555.7691386,
+  "https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games": 1797957555.7691393,
+  "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward": 1797957555.76914,
+  "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death": 1797957555.7691407,
+  "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony": 1797957555.7691412,
+  "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso": 1797957555.769142,
+  "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo": 1797957555.7691426
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "⚖️ <b>Maradoning shifokorlari aybdor deb topildi</b>\n\nArgentina sudi 2020 yilda futbol afsonasi Diego Maradoning o'limiga sabab bo'lgan tibbiy xodimlar jamoasining olti nafar a'zosini jinoiy javobgarlikka tortdi. Uch nafar sudlanuvchi ehtiyotsizlik oqibatida odam o'ldirishda aybdor deb topildi.\n\n#Maradona",
+   "ball": 8,
+   "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+   "sarlavha": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+   "manba": "The Guardian",
+   "vaqt": 1797955073.0
+  },
+  {
+   "post": "🔴 <b>Manchester Yunayted Toney'ni kuzatmoqda</b>\n\nManchester Yunayted hujum chizig'ini kuchaytirish maqsadida yanvar oyida ingliz hujumchisi Ivan Toney'ni transfer qilish variantini ko'rib chiqmoqda.\n\n#ManchesterYunayted #transfer",
+   "ball": 7,
+   "link": "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
+   "sarlavha": "Man Utd consider Toney move as January striker search intensifies",
+   "manba": "Sky Sports",
+   "vaqt": 1797955200.0
+  },
+  {
+   "post": "⚖️ <b>Luis Rubiales shikoyati rad etildi</b>\n\nIspaniya Oliy sudi Luis Rubialesning Jahon chempionati finalidan keyin Jennifer Hermosoni ruxsatsiz o'pgani uchun jinsiy zo'ravonlik bo'yicha chiqarilgan hukm ustidan bergan shikoyatini qanoatlantirmadi.\n\n#Ispaniya",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+   "sarlavha": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "manba": "The Guardian",
+   "vaqt": 1797954455.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -272,10 +306,10 @@
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 9
+   "yangilik": 10
   }
  },
- "oxirgi_yangilik": 1797943226.5522544,
+ "oxirgi_yangilik": 1797957556.1207454,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -293,7 +327,8 @@
   "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
   "Man City latest: Atletico interested in Ait-Nouri",
   "Man Utd target Watkins has 'no interest' in Premier League return",
-  "England superstar Bellingham honoured by hometown"
+  "England superstar Bellingham honoured by hometown",
+  "Kerr to rejoin Chelsea - just six months after leaving"
  ],
  "uzlar": {
   "362211": {
