@@ -171,9 +171,47 @@
   "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two": 1797880508.6564612,
   "https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598": 1797880508.6564617,
   "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo": 1797880508.6564624,
-  "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league": 1797882797.3320315
+  "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league": 1797882797.3320315,
+  "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1797909260.3818135,
+  "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o": 1797909287.6846204,
+  "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo": 1797909287.6846218,
+  "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo": 1797909287.684623,
+  "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo": 1797909287.6846242,
+  "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": 1797909287.684625,
+  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o": 1797909287.6846254,
+  "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league": 1797909287.6846256,
+  "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat": 1797909287.6846263,
+  "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk": 1797909287.684627,
+  "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1797909287.6846275,
+  "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights": 1797909287.6846278,
+  "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report": 1797909287.6846285
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🔥 <b>Alysson Chelsi darvozasiga ikkita gol urdi</b>\n\nUnai Emery boshchiligidagi Aston Villa Stamford Bridgeda 10 kishi bo'lib qolganiga qaramay, Chelsi ustidan 2-0 hisobida g'alaba qozondi. Alysson o'yinda ikkita gol urib, jamoasining mag'lubiyatsiz seriyasini 12 ta o'yingacha uzaytirdi.\n\n#AstonVilla #Chelsi #APL",
+   "ball": 8,
+   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+   "sarlavha": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+   "manba": "The Guardian",
+   "vaqt": 1797890456.0
+  },
+  {
+   "post": "⚽️ <b>Xabi Alonso mag'lubiyat haqida</b>\n\nChelsi murabbiyining aytishicha, uning jamoasi Aston Villaga qarshi 2-0 hisobidagi mag'lubiyatli o'yinda \"yana ham yaxshiroq harakat qilishi mumkin edi\". O'yinda ikkinchi bo'limda kiritilgan ikkita gol ofsayd tufayli bekor qilindi.\n\n#Chelsi #AstonVilla #APL",
+   "ball": 7,
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+   "manba": "BBC Sport",
+   "vaqt": 1797894688.0
+  },
+  {
+   "post": "📉 <b>Gary Neville Chelsining muammolari haqida</b>\n\nEkspertning fikricha, Chelsi jamoasining turg'un emasligi va himoyadagi zaifliklari o'z uyida Aston Villaga qarshi kechgan 2-0 hisobidagi mag'lubiyatda yana o'z ta'sirini ko'rsatdi.\n\n#Chelsi #AstonVilla #Neville",
+   "ball": 7,
+   "link": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+   "sarlavha": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+   "manba": "Sky Sports",
+   "vaqt": 1797892260.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -209,10 +247,10 @@
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 0
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1797873391.2246728,
+ "oxirgi_yangilik": 1797909288.360562,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -221,7 +259,8 @@
   "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
   "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
   "Manchester United target January move for Ollie Watkins in fight to avoid drop",
-  "Merson: The next six games will decide Chelsea's season"
+  "Merson: The next six games will decide Chelsea's season",
+  "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January"
  ],
  "uzlar": {
   "362211": {
