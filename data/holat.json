@@ -195,14 +195,6 @@
  },
  "navbat": [
   {
-   "post": "📉 <b>Gary Neville Chelsining muammolari haqida</b>\n\nEkspertning fikricha, Chelsi jamoasining turg'un emasligi va himoyadagi zaifliklari o'z uyida Aston Villaga qarshi kechgan 2-0 hisobidagi mag'lubiyatda yana o'z ta'sirini ko'rsatdi.\n\n#Chelsi #AstonVilla #Neville",
-   "ball": 7,
-   "link": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-   "sarlavha": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-   "manba": "Sky Sports",
-   "vaqt": 1797892260.0
-  },
-  {
    "post": "⚽ <b>Aston Villa Chelsi ustidan g'alaba qozondi</b>\n\nAlysson ikkita gol urdi va uning qizil kartochkasi bahsli tarzda bekor qilindi. O'yinda 10 kishi bo'lib qolgan Aston Villa Chelsi maydonidan 2-0 hisobidagi g'alaba bilan qaytdi, Joao Gomes esa bahsli tarzda maydondan chetlatildi.\n\n#AstonVilla #Chelsi #APL",
    "ball": 6,
    "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
@@ -248,17 +240,18 @@
   "gol:401879202:Danny Welbeck:48'": 1797887287.4485347,
   "gol:401879202:João Pedro:74'": 1797888792.2653518,
   "natija:401879202": 1797890357.176664,
-  "ertalab:2026-12-22": 1797911922.2350633
+  "ertalab:2026-12-22": 1797911922.2350633,
+  "kontent:viktorina:2026-12-22": 1797920491.1428494
  },
  "kun": {
   "2026-12-21": {
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 4
+   "yangilik": 5
   }
  },
- "oxirgi_yangilik": 1797917495.0131125,
+ "oxirgi_yangilik": 1797920493.00803,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -271,7 +264,8 @@
   "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
   "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
   "Man City appeal hearing concludes with decision expected in January",
-  "'We could have done better' - Alonso on Chelsea defeat to Villa"
+  "'We could have done better' - Alonso on Chelsea defeat to Villa",
+  "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss"
  ],
  "uzlar": {
   "362211": {
@@ -315,7 +309,8 @@
   "juft_i": 1,
   "yulduz_i": 0,
   "viktorinalar": [
-   "terma_gol:Michael Olise"
+   "terma_gol:Michael Olise",
+   "terma_gol:Wayne Rooney"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -464,6 +459,60 @@
      "jami_oyin": 227,
      "jami_gol": 55,
      "manba": "https://en.wikipedia.org/wiki/Michael_Olise"
+    }
+   },
+   "Wayne Rooney": {
+    "vaqt": 1797920491.3351564,
+    "k": {
+     "ism": "Wayne Rooney",
+     "tugilgan": 1985,
+     "pozitsiya": "Forward, midfielder",
+     "klublar": [
+      {
+       "yillar": "2002–2004",
+       "klub": "Everton",
+       "ijara": false,
+       "oyin": 67,
+       "gol": 15
+      },
+      {
+       "yillar": "2004–2017",
+       "klub": "Manchester United",
+       "ijara": false,
+       "oyin": 393,
+       "gol": 183
+      },
+      {
+       "yillar": "2017–2018",
+       "klub": "Everton",
+       "ijara": false,
+       "oyin": 31,
+       "gol": 10
+      },
+      {
+       "yillar": "2018–2019",
+       "klub": "D.C. United",
+       "ijara": false,
+       "oyin": 48,
+       "gol": 23
+      },
+      {
+       "yillar": "2020–2021",
+       "klub": "Derby County",
+       "ijara": false,
+       "oyin": 30,
+       "gol": 6
+      }
+     ],
+     "terma": {
+      "yillar": "2003–2018",
+      "jamoa": "England",
+      "oyin": 120,
+      "gol": 53
+     },
+     "jami_oyin": 569,
+     "jami_gol": 237,
+     "manba": "https://en.wikipedia.org/wiki/Wayne_Rooney"
     }
    }
   }
