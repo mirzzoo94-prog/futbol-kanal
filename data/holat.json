@@ -243,14 +243,6 @@
  },
  "navbat": [
   {
-   "post": "🔴 <b>Manchester Yunayted Toney'ni kuzatmoqda</b>\n\nManchester Yunayted hujum chizig'ini kuchaytirish maqsadida yanvar oyida ingliz hujumchisi Ivan Toney'ni transfer qilish variantini ko'rib chiqmoqda.\n\n#ManchesterYunayted #transfer",
-   "ball": 7,
-   "link": "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-   "sarlavha": "Man Utd consider Toney move as January striker search intensifies",
-   "manba": "Sky Sports",
-   "vaqt": 1797955200.0
-  },
-  {
    "post": "⚖️ <b>Luis Rubiales shikoyati rad etildi</b>\n\nIspaniya Oliy sudi Luis Rubialesning Jahon chempionati finalidan keyin Jennifer Hermosoni ruxsatsiz o'pgani uchun jinsiy zo'ravonlik bo'yicha chiqarilgan hukm ustidan bergan shikoyatini qanoatlantirmadi.\n\n#Ispaniya",
    "ball": 7,
    "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
@@ -299,10 +291,10 @@
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 11
+   "yangilik": 12
   }
  },
- "oxirgi_yangilik": 1797960223.235011,
+ "oxirgi_yangilik": 1797962473.692717,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -322,7 +314,8 @@
   "Man Utd target Watkins has 'no interest' in Premier League return",
   "England superstar Bellingham honoured by hometown",
   "Kerr to rejoin Chelsea - just six months after leaving",
-  "Six members of Diego Maradona’s medical team convicted over footballer’s death"
+  "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+  "Man Utd consider Toney move as January striker search intensifies"
  ],
  "uzlar": {
   "362211": {
