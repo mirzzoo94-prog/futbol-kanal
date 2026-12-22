@@ -196,7 +196,10 @@
   "https://www.bbc.co.uk/sport/football/articles/cv0llwzn5542o": 1797928183.3106353,
   "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko": 1797928183.3106372,
   "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league": 1797928183.310639,
-  "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo": 1797928183.3106399
+  "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo": 1797928183.3106399,
+  "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o": 1797930971.1383376,
+  "https://www.bbc.co.uk/sport/football/articles/cv622rew623do": 1797930971.13834,
+  "https://www.bbc.co.uk/sounds/play/p0pvkkm0": 1797930971.138341
  },
  "navbat": [],
  "belgilar": {
@@ -229,7 +232,8 @@
   "gol:401879202:João Pedro:74'": 1797888792.2653518,
   "natija:401879202": 1797890357.176664,
   "ertalab:2026-12-22": 1797911922.2350633,
-  "kontent:viktorina:2026-12-22": 1797920491.1428494
+  "kontent:viktorina:2026-12-22": 1797920491.1428494,
+  "kontent:diagramma:2026-12-22": 1797930965.4620204
  },
  "kun": {
   "2026-12-21": {
@@ -296,7 +300,7 @@
  "uz_skan": 1797928167.4526827,
  "kontent": {
   "juft_i": 1,
-  "yulduz_i": 0,
+  "yulduz_i": 1,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney"
