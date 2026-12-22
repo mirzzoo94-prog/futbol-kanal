@@ -184,16 +184,23 @@
   "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk": 1797909287.684627,
   "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1797909287.6846275,
   "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights": 1797909287.6846278,
-  "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report": 1797909287.6846285
+  "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report": 1797909287.6846285,
+  "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598": 1797911925.7778006,
+  "https://www.bbc.co.uk/sounds/play/p0pvhhhd": 1797911925.777803,
+  "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo": 1797911925.7778041,
+  "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o": 1797911925.7778049,
+  "https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end": 1797911925.7778058,
+  "https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches": 1797911925.7778063,
+  "https://www.bbc.co.uk/sounds/play/p0pvh2t7": 1797911925.7778077
  },
  "navbat": [
   {
-   "post": "🔥 <b>Alysson Chelsi darvozasiga ikkita gol urdi</b>\n\nUnai Emery boshchiligidagi Aston Villa Stamford Bridgeda 10 kishi bo'lib qolganiga qaramay, Chelsi ustidan 2-0 hisobida g'alaba qozondi. Alysson o'yinda ikkita gol urib, jamoasining mag'lubiyatsiz seriyasini 12 ta o'yingacha uzaytirdi.\n\n#AstonVilla #Chelsi #APL",
+   "post": "⚖️ <b>Manchester Siti ishi bo'yicha qaror kutilmoqda</b>\n\nManchester Sitining liga moliyaviy qoidalarini buzgani bo'yicha apellyatsiya eshituvi yakunlandi. Klubning mustaqil komissiya qaroriga qarshi apellyatsiyasi bo'yicha yakuniy qaror yanvar oyida e'lon qilinishi kutilmoqda.\n\n#ManchesterSiti #APL",
    "ball": 8,
-   "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-   "sarlavha": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-   "manba": "The Guardian",
-   "vaqt": 1797890456.0
+   "link": "https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+   "sarlavha": "Man City appeal hearing concludes with decision expected in January",
+   "manba": "Sky Sports",
+   "vaqt": 1797883020.0
   },
   {
    "post": "⚽️ <b>Xabi Alonso mag'lubiyat haqida</b>\n\nChelsi murabbiyining aytishicha, uning jamoasi Aston Villaga qarshi 2-0 hisobidagi mag'lubiyatli o'yinda \"yana ham yaxshiroq harakat qilishi mumkin edi\". O'yinda ikkinchi bo'limda kiritilgan ikkita gol ofsayd tufayli bekor qilindi.\n\n#Chelsi #AstonVilla #APL",
@@ -210,6 +217,22 @@
    "sarlavha": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
    "manba": "Sky Sports",
    "vaqt": 1797892260.0
+  },
+  {
+   "post": "⚽ <b>Aston Villa Chelsi ustidan g'alaba qozondi</b>\n\nAlysson ikkita gol urdi va uning qizil kartochkasi bahsli tarzda bekor qilindi. O'yinda 10 kishi bo'lib qolgan Aston Villa Chelsi maydonidan 2-0 hisobidagi g'alaba bilan qaytdi, Joao Gomes esa bahsli tarzda maydondan chetlatildi.\n\n#AstonVilla #Chelsi #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+   "sarlavha": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+   "manba": "Sky Sports",
+   "vaqt": 1797890400.0
+  },
+  {
+   "post": "🔄 <b>Manchester Yunayted transfer bozori</b>\n\nManchester Yunayted Espanjol hujumchisi Roberto Fernandezga qiziqish bildirmoqda. Shuningdek, Liverpul Rio Ngumohani sotmasligi va Arsenal daniyalik yarimhimoyachi Victor Froholdtni o'z safiga qo'shmoqchi ekanligi malum bo'ldi.\n\n#ManchesterYunayted #Liverpul #Arsenal #Transfer",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+   "manba": "BBC Sport",
+   "vaqt": 1797886026.0
   }
  ],
  "belgilar": {
@@ -240,17 +263,18 @@
   "gol:401879202:Alysson:37'": 1797885542.4031143,
   "gol:401879202:Danny Welbeck:48'": 1797887287.4485347,
   "gol:401879202:João Pedro:74'": 1797888792.2653518,
-  "natija:401879202": 1797890357.176664
+  "natija:401879202": 1797890357.176664,
+  "ertalab:2026-12-22": 1797911922.2350633
  },
  "kun": {
   "2026-12-21": {
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 1
+   "yangilik": 2
   }
  },
- "oxirgi_yangilik": 1797909288.360562,
+ "oxirgi_yangilik": 1797911926.1704721,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -260,7 +284,8 @@
   "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
   "Manchester United target January move for Ollie Watkins in fight to avoid drop",
   "Merson: The next six games will decide Chelsea's season",
-  "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January"
+  "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+  "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa"
  ],
  "uzlar": {
   "362211": {
