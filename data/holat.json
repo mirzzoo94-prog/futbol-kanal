@@ -191,26 +191,10 @@
   "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o": 1797911925.7778049,
   "https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end": 1797911925.7778058,
   "https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches": 1797911925.7778063,
-  "https://www.bbc.co.uk/sounds/play/p0pvh2t7": 1797911925.7778077
+  "https://www.bbc.co.uk/sounds/play/p0pvh2t7": 1797911925.7778077,
+  "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o": 1797925037.0260785
  },
- "navbat": [
-  {
-   "post": "⚽ <b>Aston Villa Chelsi ustidan g'alaba qozondi</b>\n\nAlysson ikkita gol urdi va uning qizil kartochkasi bahsli tarzda bekor qilindi. O'yinda 10 kishi bo'lib qolgan Aston Villa Chelsi maydonidan 2-0 hisobidagi g'alaba bilan qaytdi, Joao Gomes esa bahsli tarzda maydondan chetlatildi.\n\n#AstonVilla #Chelsi #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
-   "sarlavha": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
-   "manba": "Sky Sports",
-   "vaqt": 1797890400.0
-  },
-  {
-   "post": "🔄 <b>Manchester Yunayted transfer bozori</b>\n\nManchester Yunayted Espanjol hujumchisi Roberto Fernandezga qiziqish bildirmoqda. Shuningdek, Liverpul Rio Ngumohani sotmasligi va Arsenal daniyalik yarimhimoyachi Victor Froholdtni o'z safiga qo'shmoqchi ekanligi malum bo'ldi.\n\n#ManchesterYunayted #Liverpul #Arsenal #Transfer",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-   "manba": "BBC Sport",
-   "vaqt": 1797886026.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -248,10 +232,10 @@
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1797920493.00803,
+ "oxirgi_yangilik": 1797925037.6106584,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -265,7 +249,8 @@
   "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
   "Man City appeal hearing concludes with decision expected in January",
   "'We could have done better' - Alonso on Chelsea defeat to Villa",
-  "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss"
+  "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+  "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red"
  ],
  "uzlar": {
   "362211": {
