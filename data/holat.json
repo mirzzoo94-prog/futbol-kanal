@@ -213,7 +213,11 @@
   "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast": 1797940692.8845415,
   "https://www.bbc.co.uk/news/articles/ckz6qq6je168o": 1797940692.8845434,
   "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world": 1797940692.8845444,
-  "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league": 1797940692.884545
+  "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league": 1797940692.884545,
+  "https://www.bbc.co.uk/iplayer/episodes/m0033hjn": 1797943224.789647,
+  "https://www.bbc.co.uk/iplayer/episode/m0035mky": 1797943224.7896485,
+  "https://www.bbc.co.uk/news/articles/ck0jjwgley8do": 1797943226.0833755,
+  "https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city": 1797943226.0833778
  },
  "navbat": [],
  "belgilar": {
@@ -247,17 +251,18 @@
   "natija:401879202": 1797890357.176664,
   "ertalab:2026-12-22": 1797911922.2350633,
   "kontent:viktorina:2026-12-22": 1797920491.1428494,
-  "kontent:diagramma:2026-12-22": 1797930965.4620204
+  "kontent:diagramma:2026-12-22": 1797930965.4620204,
+  "kontent:taqqoslash:2026-12-22": 1797943223.254265
  },
  "kun": {
   "2026-12-21": {
    "yangilik": 8
   },
   "2026-12-22": {
-   "yangilik": 8
+   "yangilik": 9
   }
  },
- "oxirgi_yangilik": 1797936024.2560248,
+ "oxirgi_yangilik": 1797943226.5522544,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -274,7 +279,8 @@
   "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
   "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
   "Man City latest: Atletico interested in Ait-Nouri",
-  "Man Utd target Watkins has 'no interest' in Premier League return"
+  "Man Utd target Watkins has 'no interest' in Premier League return",
+  "England superstar Bellingham honoured by hometown"
  ],
  "uzlar": {
   "362211": {
@@ -315,7 +321,7 @@
  },
  "uz_skan": 1797928167.4526827,
  "kontent": {
-  "juft_i": 1,
+  "juft_i": 2,
   "yulduz_i": 1,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -522,6 +528,114 @@
      "jami_oyin": 569,
      "jami_gol": 237,
      "manba": "https://en.wikipedia.org/wiki/Wayne_Rooney"
+    }
+   },
+   "Ronaldinho": {
+    "vaqt": 1797943223.3399875,
+    "k": {
+     "ism": "Ronaldinho",
+     "tugilgan": 1980,
+     "pozitsiya": "Attacking midfielder, left winger",
+     "klublar": [
+      {
+       "yillar": "1998–2001",
+       "klub": "Grêmio",
+       "ijara": false,
+       "oyin": 89,
+       "gol": 47
+      },
+      {
+       "yillar": "2001–2003",
+       "klub": "Paris Saint-Germain",
+       "ijara": false,
+       "oyin": 55,
+       "gol": 17
+      },
+      {
+       "yillar": "2003–2008",
+       "klub": "Barcelona",
+       "ijara": false,
+       "oyin": 145,
+       "gol": 70
+      },
+      {
+       "yillar": "2008–2011",
+       "klub": "AC Milan",
+       "ijara": false,
+       "oyin": 76,
+       "gol": 20
+      },
+      {
+       "yillar": "2011–2012",
+       "klub": "Flamengo",
+       "ijara": false,
+       "oyin": 56,
+       "gol": 23
+      },
+      {
+       "yillar": "2012–2014",
+       "klub": "Atlético Mineiro",
+       "ijara": false,
+       "oyin": 58,
+       "gol": 20
+      },
+      {
+       "yillar": "2014–2015",
+       "klub": "Querétaro",
+       "ijara": false,
+       "oyin": 25,
+       "gol": 8
+      },
+      {
+       "yillar": "2015",
+       "klub": "Fluminense",
+       "ijara": false,
+       "oyin": 7,
+       "gol": 0
+      },
+      {
+       "yillar": "2026–",
+       "klub": "Ravenna",
+       "ijara": false,
+       "oyin": 1,
+       "gol": 0
+      }
+     ],
+     "terma": {
+      "yillar": "1999–2013",
+      "jamoa": "Brazil",
+      "oyin": 97,
+      "gol": 33
+     },
+     "jami_oyin": 512,
+     "jami_gol": 205,
+     "manba": "https://en.wikipedia.org/wiki/Ronaldinho"
+    }
+   },
+   "Lamine Yamal": {
+    "vaqt": 1797943223.4175625,
+    "k": {
+     "ism": "Lamine Yamal",
+     "tugilgan": 2007,
+     "pozitsiya": "Right winger",
+     "klublar": [
+      {
+       "yillar": "2023–",
+       "klub": "Barcelona",
+       "ijara": false,
+       "oyin": 116,
+       "gol": 42
+      }
+     ],
+     "terma": {
+      "yillar": "2023–",
+      "jamoa": "Spain",
+      "oyin": 38,
+      "gol": 11
+     },
+     "jami_oyin": 116,
+     "jami_gol": 42,
+     "manba": "https://en.wikipedia.org/wiki/Lamine_Yamal"
     }
    }
   }
