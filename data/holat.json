@@ -283,9 +283,36 @@
   "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo": 1798033735.9200037,
   "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing": 1798033735.9200046,
   "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter": 1798033735.920005,
-  "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798036489.1498334
+  "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798036489.1498334,
+  "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o": 1798042370.8149583,
+  "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o": 1798042370.8149602,
+  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo": 1798042370.814961,
+  "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations": 1798042370.8149614,
+  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": 1798042370.8149624,
+  "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo": 1798042370.8149629,
+  "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o": 1798042370.8149638,
+  "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798042370.8149645,
+  "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons": 1798042370.814965,
+  "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798042370.8149657
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "📝 <b>Arteta \"Arsenal\"dagi transferlar haqida gapirdi</b>\n\nMikel Arteta \"Arsenal\" tarkibi bo'yicha transfer yangiliklarini ma'lum qildi. U Kai Havertz yangi shartnoma imzolashini xohlashiga shama qildi va yanvar oyida Ethan Nwaneri ortga qaytishi mumkinligi haqida gapirdi.\n\n#Arsenal #transfer #Havertz",
+   "ball": 7,
+   "link": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+   "sarlavha": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+   "manba": "Sky Sports",
+   "vaqt": 1798037700.0
+  },
+  {
+   "post": "🏥 <b>\"Liverpul\" futbolchilarining tiklanishida muammo</b>\n\nAndoni Iraola Giovanni Leoni \"Liverpul\"ga qaytishga tayyorligini tasdiqladi. Biroq Conor Bradley va Hugo Ekitike kichik muammolarga duch kelgani sababli ularning tiklanishi kutilganidan sekinroq kechmoqda.\n\n#Liverpul #jarohat #PremyerLiga",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+   "manba": "BBC Sport",
+   "vaqt": 1798040080.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -323,7 +350,8 @@
   "ertalab:2026-12-23": 1797996606.3264542,
   "kontent:viktorina:2026-12-23": 1798008140.1007228,
   "kontent:diagramma:2026-12-23": 1798017987.8585238,
-  "kontent:taqqoslash:2026-12-23": 1798027602.6032803
+  "kontent:taqqoslash:2026-12-23": 1798027602.6032803,
+  "kontent:viktorina2:2026-12-23": 1798042225.1757298
  },
  "kun": {
   "2026-12-21": {
@@ -333,10 +361,10 @@
    "yangilik": 13
   },
   "2026-12-23": {
-   "yangilik": 8
+   "yangilik": 9
   }
  },
- "oxirgi_yangilik": 1798033736.3386252,
+ "oxirgi_yangilik": 1798042371.23049,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -366,7 +394,8 @@
   "Sunderland want Amad return - Wednesday's gossip",
   "O'Reilly agrees contract extension as Man City appeal verdict looms",
   "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "Maresca happy with Donnarumma despite mistakes"
+  "Maresca happy with Donnarumma despite mistakes",
+  "Arsenal must 'minimise risk' to Saka - Arteta"
  ],
  "uzlar": {
   "362211": {
@@ -413,7 +442,8 @@
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
    "yil:Achraf Hakimi:Inter Milan",
-   "yil:Kaká:AC Milan"
+   "yil:Kaká:AC Milan",
+   "terma_gol:Arjen Robben"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -963,6 +993,67 @@
      "jami_oyin": 308,
      "jami_gol": 240,
      "manba": "https://en.wikipedia.org/wiki/Erling_Haaland"
+    }
+   },
+   "Arjen Robben": {
+    "vaqt": 1798042225.2600992,
+    "k": {
+     "ism": "Arjen Robben",
+     "tugilgan": 1984,
+     "pozitsiya": "Right winger",
+     "klublar": [
+      {
+       "yillar": "2000–2002",
+       "klub": "Groningen",
+       "ijara": false,
+       "oyin": 46,
+       "gol": 8
+      },
+      {
+       "yillar": "2002–2004",
+       "klub": "PSV",
+       "ijara": false,
+       "oyin": 56,
+       "gol": 17
+      },
+      {
+       "yillar": "2004–2007",
+       "klub": "Chelsea",
+       "ijara": false,
+       "oyin": 67,
+       "gol": 15
+      },
+      {
+       "yillar": "2007–2009",
+       "klub": "Real Madrid",
+       "ijara": false,
+       "oyin": 50,
+       "gol": 11
+      },
+      {
+       "yillar": "2009–2019",
+       "klub": "Bayern Munich",
+       "ijara": false,
+       "oyin": 201,
+       "gol": 99
+      },
+      {
+       "yillar": "2020–2021",
+       "klub": "Groningen",
+       "ijara": false,
+       "oyin": 6,
+       "gol": 0
+      }
+     ],
+     "terma": {
+      "yillar": "2003–2017",
+      "jamoa": "Netherlands",
+      "oyin": 96,
+      "gol": 37
+     },
+     "jami_oyin": 426,
+     "jami_gol": 150,
+     "manba": "https://en.wikipedia.org/wiki/Arjen_Robben"
     }
    }
   }
