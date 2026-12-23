@@ -241,9 +241,53 @@
   "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo": 1797957555.7691426,
   "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal": 1797960222.7759476,
   "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance": 1797968114.1976933,
-  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o": 1797968114.1976957
+  "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o": 1797968114.1976957,
+  "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1797996607.0292997,
+  "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk": 1797996611.283496,
+  "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties": 1797996611.2834983,
+  "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen": 1797996611.2834992,
+  "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo": 1797996611.2835,
+  "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o": 1797996611.2835004,
+  "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager": 1797996611.2835011,
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo": 1797996611.283502,
+  "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o": 1797996611.2835028,
+  "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more": 1797996611.2835035,
+  "https://www.bbc.co.uk/news/articles/ck799nqplw8eo": 1797996611.283504
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🗣 <b>Roberto De Zerbi: \"Aldab penalti ishlagandan ko'ra yutqazganim yaxshi\"</b>\n\nTottenxem bosh murabbiyi futbolchilariga penalti ishlash uchun maydonda artistlik qilishni o'rgatmasligini aytdi. \"Men halol bo'lmagandan ko'ra yutqazishni afzal ko'raman\", dedi mutaxassis Liverpuldagi bahsli vaziyatni eslab.\n\n#Tottenxem #DeZerbi",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+   "sarlavha": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+   "manba": "The Guardian",
+   "vaqt": 1797978615.0
+  },
+  {
+   "post": "📋 <b>Anthony Barry Ipsvich bosh murabbiyiga aylanishi mumkin</b>\n\nIpsvich Town jamoasi bosh murabbiy lavozimiga Angliya terma jamoasi yordamchisi Anthony Barryni olib kelishga yaqin turibdi. Tomonlar o'rtasida muzokaralar davom etmoqda.\n\n#Ipsvich #APL",
+   "ball": 7,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Ipswich close to appointing England assistant Barry",
+   "manba": "BBC Sport",
+   "vaqt": 1797970791.0
+  },
+  {
+   "post": "🔄 <b>Fernandesh Manchester Yunayted nishonida</b>\n\nManchester Yunayted qishki transferlar davrida tarkibni kuchaytirish uchun asosiy nomzodlarni ko'rib chiqmoqda. Espanyol hujumchisi Fernandesh klubning qishdagi transfer rejalarida asosiy maqsadlardan biri bo'lib turibdi.\n\n#ManchesterYunayted #transfer",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
+   "sarlavha": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+   "manba": "Sky Sports",
+   "vaqt": 1797979860.0
+  },
+  {
+   "post": "rumours\n\n🔄 <b>Osimxen Manchester Yunaytedga o'tishga qiziqmoqda</b>\n\nQishki transfer oynasi yaqinlashgani sari transfer mish-mishlari qizimoqda. Viktor Osimxen Manchester Yunayted safiga qo'shilish istagida ekani aytilmoqda.\n\n#ManchesterYunayted #Osimxen #transfer",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Sunderland want Amad return - Wednesday's gossip",
+   "manba": "BBC Sport",
+   "vaqt": 1797974302.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -277,7 +321,8 @@
   "kontent:viktorina:2026-12-22": 1797920491.1428494,
   "kontent:diagramma:2026-12-22": 1797930965.4620204,
   "kontent:taqqoslash:2026-12-22": 1797943223.254265,
-  "kontent:viktorina2:2026-12-22": 1797955123.9769409
+  "kontent:viktorina2:2026-12-22": 1797955123.9769409,
+  "ertalab:2026-12-23": 1797996606.3264542
  },
  "kun": {
   "2026-12-21": {
@@ -287,10 +332,10 @@
    "yangilik": 13
   },
   "2026-12-23": {
-   "yangilik": 0
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1797965405.780874,
+ "oxirgi_yangilik": 1797996611.9834807,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -312,7 +357,8 @@
   "Kerr to rejoin Chelsea - just six months after leaving",
   "Six members of Diego Maradona’s medical team convicted over footballer’s death",
   "Man Utd consider Toney move as January striker search intensifies",
-  "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso"
+  "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+  "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter"
  ],
  "uzlar": {
   "362211": {
