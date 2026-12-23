@@ -254,16 +254,7 @@
   "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more": 1797996611.2835035,
   "https://www.bbc.co.uk/news/articles/ck799nqplw8eo": 1797996611.283504
  },
- "navbat": [
-  {
-   "post": "rumours\n\n🔄 <b>Osimxen Manchester Yunaytedga o'tishga qiziqmoqda</b>\n\nQishki transfer oynasi yaqinlashgani sari transfer mish-mishlari qizimoqda. Viktor Osimxen Manchester Yunayted safiga qo'shilish istagida ekani aytilmoqda.\n\n#ManchesterYunayted #Osimxen #transfer",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Sunderland want Amad return - Wednesday's gossip",
-   "manba": "BBC Sport",
-   "vaqt": 1797974302.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -298,7 +289,8 @@
   "kontent:diagramma:2026-12-22": 1797930965.4620204,
   "kontent:taqqoslash:2026-12-22": 1797943223.254265,
   "kontent:viktorina2:2026-12-22": 1797955123.9769409,
-  "ertalab:2026-12-23": 1797996606.3264542
+  "ertalab:2026-12-23": 1797996606.3264542,
+  "kontent:viktorina:2026-12-23": 1798008140.1007228
  },
  "kun": {
   "2026-12-21": {
@@ -308,10 +300,10 @@
    "yangilik": 13
   },
   "2026-12-23": {
-   "yangilik": 4
+   "yangilik": 5
   }
  },
- "oxirgi_yangilik": 1798005430.1222768,
+ "oxirgi_yangilik": 1798008142.1596034,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -337,7 +329,8 @@
   "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
   "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
   "Ipswich close to appointing England assistant Barry",
-  "Papers: Espanyol striker Fernandez a leading target for Man Utd in January"
+  "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
+  "Sunderland want Amad return - Wednesday's gossip"
  ],
  "uzlar": {
   "362211": {
@@ -383,7 +376,8 @@
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
-   "yil:Achraf Hakimi:Inter Milan"
+   "yil:Achraf Hakimi:Inter Milan",
+   "yil:Kaká:AC Milan"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -741,6 +735,67 @@
      "jami_oyin": 239,
      "jami_gol": 38,
      "manba": "https://en.wikipedia.org/wiki/Achraf_Hakimi"
+    }
+   },
+   "Kaká": {
+    "vaqt": 1798008140.2457144,
+    "k": {
+     "ism": "Kaká",
+     "tugilgan": 1982,
+     "pozitsiya": "Attacking midfielder",
+     "klublar": [
+      {
+       "yillar": "2000–2003",
+       "klub": "São Paulo",
+       "ijara": false,
+       "oyin": 59,
+       "gol": 23
+      },
+      {
+       "yillar": "2003–2009",
+       "klub": "AC Milan",
+       "ijara": false,
+       "oyin": 193,
+       "gol": 70
+      },
+      {
+       "yillar": "2009–2013",
+       "klub": "Real Madrid",
+       "ijara": false,
+       "oyin": 85,
+       "gol": 23
+      },
+      {
+       "yillar": "2013–2014",
+       "klub": "AC Milan",
+       "ijara": false,
+       "oyin": 30,
+       "gol": 7
+      },
+      {
+       "yillar": "2014–2017",
+       "klub": "Orlando City",
+       "ijara": false,
+       "oyin": 75,
+       "gol": 24
+      },
+      {
+       "yillar": "2014",
+       "klub": "São Paulo",
+       "ijara": true,
+       "oyin": 19,
+       "gol": 2
+      }
+     ],
+     "terma": {
+      "yillar": "2002–2016",
+      "jamoa": "Brazil",
+      "oyin": 92,
+      "gol": 29
+     },
+     "jami_oyin": 461,
+     "jami_gol": 149,
+     "manba": "https://en.wikipedia.org/wiki/Kak%C3%A1"
     }
    }
   }
