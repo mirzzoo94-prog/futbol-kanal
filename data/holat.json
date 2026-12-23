@@ -268,7 +268,9 @@
   "https://www.bbc.co.uk/iplayer/episode/m0035zls": 1798020951.1834834,
   "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest": 1798023373.872885,
   "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league": 1798023374.498236,
-  "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o": 1798025378.2933893
+  "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o": 1798025378.2933893,
+  "https://www.skysports.com/football/news/11095/13627051/joey-barton-former-footballer-to-remain-in-prison-over-christmas-as-bail-application-refused": 1798027606.2777226,
+  "https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league": 1798027606.2777255
  },
  "navbat": [],
  "belgilar": {
@@ -307,7 +309,8 @@
   "kontent:viktorina2:2026-12-22": 1797955123.9769409,
   "ertalab:2026-12-23": 1797996606.3264542,
   "kontent:viktorina:2026-12-23": 1798008140.1007228,
-  "kontent:diagramma:2026-12-23": 1798017987.8585238
+  "kontent:diagramma:2026-12-23": 1798017987.8585238,
+  "kontent:taqqoslash:2026-12-23": 1798027602.6032803
  },
  "kun": {
   "2026-12-21": {
@@ -317,10 +320,10 @@
    "yangilik": 13
   },
   "2026-12-23": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798008142.1596034,
+ "oxirgi_yangilik": 1798027607.4997327,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -347,7 +350,8 @@
   "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
   "Ipswich close to appointing England assistant Barry",
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-  "Sunderland want Amad return - Wednesday's gossip"
+  "Sunderland want Amad return - Wednesday's gossip",
+  "O'Reilly agrees contract extension as Man City appeal verdict looms"
  ],
  "uzlar": {
   "362211": {
@@ -388,7 +392,7 @@
  },
  "uz_skan": 1798002919.6242526,
  "kontent": {
-  "juft_i": 2,
+  "juft_i": 3,
   "yulduz_i": 2,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -813,6 +817,137 @@
      "jami_oyin": 461,
      "jami_gol": 149,
      "manba": "https://en.wikipedia.org/wiki/Kak%C3%A1"
+    }
+   },
+   "Ronaldo (Brazilian footballer)": {
+    "vaqt": 1798027602.7236724,
+    "k": {
+     "ism": "Ronaldo",
+     "tugilgan": 1976,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "1993–1994",
+       "klub": "Cruzeiro",
+       "ijara": false,
+       "oyin": 34,
+       "gol": 34
+      },
+      {
+       "yillar": "1994–1996",
+       "klub": "PSV",
+       "ijara": false,
+       "oyin": 46,
+       "gol": 42
+      },
+      {
+       "yillar": "1996–1997",
+       "klub": "Barcelona",
+       "ijara": false,
+       "oyin": 37,
+       "gol": 34
+      },
+      {
+       "yillar": "1997–2002",
+       "klub": "Inter Milan",
+       "ijara": false,
+       "oyin": 68,
+       "gol": 49
+      },
+      {
+       "yillar": "2002–2007",
+       "klub": "Real Madrid",
+       "ijara": false,
+       "oyin": 127,
+       "gol": 83
+      },
+      {
+       "yillar": "2007–2008",
+       "klub": "AC Milan",
+       "ijara": false,
+       "oyin": 20,
+       "gol": 9
+      },
+      {
+       "yillar": "2009–2011",
+       "klub": "Corinthians",
+       "ijara": false,
+       "oyin": 52,
+       "gol": 29
+      }
+     ],
+     "terma": null,
+     "jami_oyin": 384,
+     "jami_gol": 280,
+     "manba": "https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29"
+    }
+   },
+   "Erling Haaland": {
+    "vaqt": 1798027602.829051,
+    "k": {
+     "ism": "Erling Haaland",
+     "tugilgan": 2000,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "2015–2016",
+       "klub": "Bryne 2",
+       "ijara": false,
+       "oyin": 18,
+       "gol": 18
+      },
+      {
+       "yillar": "2016–2017",
+       "klub": "Bryne",
+       "ijara": false,
+       "oyin": 16,
+       "gol": 0
+      },
+      {
+       "yillar": "2017–2018",
+       "klub": "Molde 2",
+       "ijara": false,
+       "oyin": 4,
+       "gol": 2
+      },
+      {
+       "yillar": "2017–2019",
+       "klub": "Molde",
+       "ijara": false,
+       "oyin": 39,
+       "gol": 14
+      },
+      {
+       "yillar": "2019–2020",
+       "klub": "Red Bull Salzburg",
+       "ijara": false,
+       "oyin": 16,
+       "gol": 17
+      },
+      {
+       "yillar": "2020–2022",
+       "klub": "Borussia Dortmund",
+       "ijara": false,
+       "oyin": 67,
+       "gol": 62
+      },
+      {
+       "yillar": "2022–",
+       "klub": "Manchester City",
+       "ijara": false,
+       "oyin": 148,
+       "gol": 127
+      }
+     ],
+     "terma": {
+      "yillar": "2019–",
+      "jamoa": "Norway",
+      "oyin": 61,
+      "gol": 68
+     },
+     "jami_oyin": 308,
+     "jami_gol": 240,
+     "manba": "https://en.wikipedia.org/wiki/Erling_Haaland"
     }
    }
   }
