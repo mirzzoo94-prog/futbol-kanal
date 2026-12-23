@@ -296,18 +296,10 @@
   "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798042370.8149657,
   "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo": 1798045175.7252073,
   "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798045175.725209,
-  "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool": 1798047439.2206643
+  "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool": 1798047439.2206643,
+  "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro": 1798049940.0786612
  },
- "navbat": [
-  {
-   "post": "🏥 <b>\"Liverpul\" futbolchilarining tiklanishida muammo</b>\n\nAndoni Iraola Giovanni Leoni \"Liverpul\"ga qaytishga tayyorligini tasdiqladi. Biroq Conor Bradley va Hugo Ekitike kichik muammolarga duch kelgani sababli ularning tiklanishi kutilganidan sekinroq kechmoqda.\n\n#Liverpul #jarohat #PremyerLiga",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-   "manba": "BBC Sport",
-   "vaqt": 1798040080.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -356,10 +348,10 @@
    "yangilik": 13
   },
   "2026-12-23": {
-   "yangilik": 11
+   "yangilik": 12
   }
  },
- "oxirgi_yangilik": 1798047439.6672869,
+ "oxirgi_yangilik": 1798049940.5835345,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -392,7 +384,8 @@
   "Maresca happy with Donnarumma despite mistakes",
   "Arsenal must 'minimise risk' to Saka - Arteta",
   "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-  "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk"
+  "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk",
+  "Ekitike, Bradley recovery 'slower than expected' - Iraola"
  ],
  "uzlar": {
   "362211": {
