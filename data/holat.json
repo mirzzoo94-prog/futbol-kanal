@@ -297,7 +297,8 @@
   "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo": 1798045175.7252073,
   "https://www.skysports.com/football/live-blog/11095/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798045175.725209,
   "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool": 1798047439.2206643,
-  "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro": 1798049940.0786612
+  "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro": 1798049940.0786612,
+  "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa": 1798053151.7766123
  },
  "navbat": [],
  "belgilar": {
@@ -349,9 +350,12 @@
   },
   "2026-12-23": {
    "yangilik": 12
+  },
+  "2026-12-24": {
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798049940.5835345,
+ "oxirgi_yangilik": 1798053152.2885232,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -385,7 +389,8 @@
   "Arsenal must 'minimise risk' to Saka - Arteta",
   "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
   "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk",
-  "Ekitike, Bradley recovery 'slower than expected' - Iraola"
+  "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+  "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa"
  ],
  "uzlar": {
   "362211": {
