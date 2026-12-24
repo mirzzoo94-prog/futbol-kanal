@@ -343,7 +343,10 @@
   "https://www.bbc.co.uk/iplayer/episode/m0033hjn": 1798121824.9561725,
   "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo": 1798121827.033945,
   "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o": 1798121827.0339534,
-  "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible": 1798121827.0339544
+  "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible": 1798121827.0339544,
+  "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo": 1798127354.474627,
+  "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year": 1798127354.4746299,
+  "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data": 1798127354.4746313
  },
  "navbat": [],
  "belgilar": {
@@ -388,7 +391,8 @@
   "ertalab:2026-12-24": 1798084777.152872,
   "kontent:viktorina:2026-12-24": 1798093362.6140049,
   "kontent:diagramma:2026-12-24": 1798104106.1118567,
-  "kontent:taqqoslash:2026-12-24": 1798114776.093758
+  "kontent:taqqoslash:2026-12-24": 1798114776.093758,
+  "kontent:viktorina2:2026-12-24": 1798127347.3312714
  },
  "kun": {
   "2026-12-21": {
@@ -401,12 +405,11 @@
    "yangilik": 12
   },
   "2026-12-24": {
-   "yangilik": 11
+   "yangilik": 12
   }
  },
- "oxirgi_yangilik": 1798124416.9321234,
+ "oxirgi_yangilik": 1798127355.0054238,
  "joylangan_sarlavhalar": [
-  "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
   "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
   "Manchester United target January move for Ollie Watkins in fight to avoid drop",
   "Merson: The next six games will decide Chelsea's season",
@@ -445,7 +448,8 @@
   "Harry Kane and the gamble that paid off to make him the best in the world",
   "Richarlison departs Spurs to join Trabzonspor in £10m deal",
   "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-  "Liverpool favour Fajardo as new technical director"
+  "Liverpool favour Fajardo as new technical director",
+  "The 100 best male footballers 2026: what we learned from the data"
  ],
  "uzlar": {
   "362211": {
@@ -494,7 +498,8 @@
    "yil:Achraf Hakimi:Inter Milan",
    "yil:Kaká:AC Milan",
    "terma_gol:Arjen Robben",
-   "terma_gol:Jamal Musiala"
+   "terma_gol:Jamal Musiala",
+   "yil:Harry Kane:Bayern Munich"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1218,6 +1223,67 @@
      "jami_oyin": 237,
      "jami_gol": 56,
      "manba": "https://en.wikipedia.org/wiki/Jude_Bellingham"
+    }
+   },
+   "Harry Kane": {
+    "vaqt": 1798127347.4489539,
+    "k": {
+     "ism": "Harry Kane",
+     "tugilgan": 1993,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "2009–2023",
+       "klub": "Tottenham Hotspur",
+       "ijara": false,
+       "oyin": 317,
+       "gol": 213
+      },
+      {
+       "yillar": "2011",
+       "klub": "Leyton Orient",
+       "ijara": true,
+       "oyin": 18,
+       "gol": 5
+      },
+      {
+       "yillar": "2012",
+       "klub": "Millwall",
+       "ijara": true,
+       "oyin": 22,
+       "gol": 7
+      },
+      {
+       "yillar": "2012–2013",
+       "klub": "Norwich City",
+       "ijara": true,
+       "oyin": 3,
+       "gol": 0
+      },
+      {
+       "yillar": "2013",
+       "klub": "Leicester City",
+       "ijara": true,
+       "oyin": 13,
+       "gol": 2
+      },
+      {
+       "yillar": "2023–",
+       "klub": "Bayern Munich",
+       "ijara": false,
+       "oyin": 104,
+       "gol": 102
+      }
+     ],
+     "terma": {
+      "yillar": "2015–",
+      "jamoa": "England",
+      "oyin": 127,
+      "gol": 93
+     },
+     "jami_oyin": 477,
+     "jami_gol": 329,
+     "manba": "https://en.wikipedia.org/wiki/Harry_Kane"
     }
    }
   }
