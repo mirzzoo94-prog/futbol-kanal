@@ -314,9 +314,23 @@
   "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o": 1798101203.751057,
   "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o": 1798101203.751059,
   "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly": 1798101203.7510602,
-  "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt": 1798101203.751061
+  "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt": 1798101203.751061,
+  "https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes": 1798104133.731339,
+  "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle": 1798104133.7313416,
+  "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o": 1798104133.7313426,
+  "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o": 1798104133.731344,
+  "https://www.bbc.co.uk/sounds/play/p0pvv45v": 1798104133.7313445
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "⚙️ <b>Arsenalda yarim himoya masalasi</b>\n\nArsenal g'alabali yo'lga qaytgan bo'lsa-da, tarkibda bosh qotiradigan masala saqlanib qolmoqda. Jamoada Declan Rice va Martin Odegaard yonida maydonga tushishga eng munosib futbolchi kim degan savol muhokama qilinmoqda.\n\n#Arsenal #APL #Odegaard",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+   "sarlavha": "Do Arsenal have a midfield dilemma?",
+   "manba": "Sky Sports",
+   "vaqt": 1798102800.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -357,7 +371,8 @@
   "kontent:taqqoslash:2026-12-23": 1798027602.6032803,
   "kontent:viktorina2:2026-12-23": 1798042225.1757298,
   "ertalab:2026-12-24": 1798084777.152872,
-  "kontent:viktorina:2026-12-24": 1798093362.6140049
+  "kontent:viktorina:2026-12-24": 1798093362.6140049,
+  "kontent:diagramma:2026-12-24": 1798104106.1118567
  },
  "kun": {
   "2026-12-21": {
@@ -370,10 +385,10 @@
    "yangilik": 12
   },
   "2026-12-24": {
-   "yangilik": 4
+   "yangilik": 5
   }
  },
- "oxirgi_yangilik": 1798101204.0658867,
+ "oxirgi_yangilik": 1798104134.0541594,
  "joylangan_sarlavhalar": [
   "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
   "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
@@ -411,7 +426,8 @@
   "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
   "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
   "Man Utd push for January Nunez deal - Thursday's gossip",
-  "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season"
+  "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+  "Is it time for Donnarumma to be replaced as Man City No 1?"
  ],
  "uzlar": {
   "362211": {
@@ -453,7 +469,7 @@
  "uz_skan": 1798075938.2554069,
  "kontent": {
   "juft_i": 3,
-  "yulduz_i": 2,
+  "yulduz_i": 3,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
