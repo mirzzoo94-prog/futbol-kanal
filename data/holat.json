@@ -349,7 +349,8 @@
   "kontent:diagramma:2026-12-23": 1798017987.8585238,
   "kontent:taqqoslash:2026-12-23": 1798027602.6032803,
   "kontent:viktorina2:2026-12-23": 1798042225.1757298,
-  "ertalab:2026-12-24": 1798084777.152872
+  "ertalab:2026-12-24": 1798084777.152872,
+  "kontent:viktorina:2026-12-24": 1798093362.6140049
  },
  "kun": {
   "2026-12-21": {
@@ -450,7 +451,8 @@
    "terma_gol:Wayne Rooney",
    "yil:Achraf Hakimi:Inter Milan",
    "yil:Kaká:AC Milan",
-   "terma_gol:Arjen Robben"
+   "terma_gol:Arjen Robben",
+   "terma_gol:Jamal Musiala"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1061,6 +1063,32 @@
      "jami_oyin": 426,
      "jami_gol": 150,
      "manba": "https://en.wikipedia.org/wiki/Arjen_Robben"
+    }
+   },
+   "Jamal Musiala": {
+    "vaqt": 1798093362.8269901,
+    "k": {
+     "ism": "Jamal Musiala",
+     "tugilgan": 2003,
+     "pozitsiya": "Attacking midfielder",
+     "klublar": [
+      {
+       "yillar": "2020–",
+       "klub": "Bayern Munich",
+       "ijara": false,
+       "oyin": 158,
+       "gol": 49
+      }
+     ],
+     "terma": {
+      "yillar": "2021–",
+      "jamoa": "Germany",
+      "oyin": 46,
+      "gol": 10
+     },
+     "jami_oyin": 158,
+     "jami_gol": 49,
+     "manba": "https://en.wikipedia.org/wiki/Jamal_Musiala"
     }
    }
   }
