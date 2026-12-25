@@ -400,7 +400,8 @@
   "kontent:diagramma:2026-12-24": 1798104106.1118567,
   "kontent:taqqoslash:2026-12-24": 1798114776.093758,
   "kontent:viktorina2:2026-12-24": 1798127347.3312714,
-  "ertalab:2026-12-25": 1798171244.3423843
+  "ertalab:2026-12-25": 1798171244.3423843,
+  "kontent:viktorina:2026-12-25": 1798180145.3386977
  },
  "kun": {
   "2026-12-21": {
@@ -510,7 +511,8 @@
    "yil:Kaká:AC Milan",
    "terma_gol:Arjen Robben",
    "terma_gol:Jamal Musiala",
-   "yil:Harry Kane:Bayern Munich"
+   "yil:Harry Kane:Bayern Munich",
+   "terma_gol:Virgil van Dijk"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1295,6 +1297,53 @@
      "jami_oyin": 477,
      "jami_gol": 329,
      "manba": "https://en.wikipedia.org/wiki/Harry_Kane"
+    }
+   },
+   "Virgil van Dijk": {
+    "vaqt": 1798180145.4638686,
+    "k": {
+     "ism": "Virgil van Dijk",
+     "tugilgan": 1991,
+     "pozitsiya": "Centre-back",
+     "klublar": [
+      {
+       "yillar": "2011–2013",
+       "klub": "Groningen",
+       "ijara": false,
+       "oyin": 62,
+       "gol": 7
+      },
+      {
+       "yillar": "2013–2015",
+       "klub": "Celtic",
+       "ijara": false,
+       "oyin": 76,
+       "gol": 9
+      },
+      {
+       "yillar": "2015–2018",
+       "klub": "Southampton",
+       "ijara": false,
+       "oyin": 67,
+       "gol": 4
+      },
+      {
+       "yillar": "2018–",
+       "klub": "Liverpool",
+       "ijara": false,
+       "oyin": 286,
+       "gol": 27
+      }
+     ],
+     "terma": {
+      "yillar": "2015–",
+      "jamoa": "Netherlands",
+      "oyin": 100,
+      "gol": 14
+     },
+     "jami_oyin": 491,
+     "jami_gol": 47,
+     "manba": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
     }
    }
   }
