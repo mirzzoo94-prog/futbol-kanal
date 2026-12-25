@@ -354,7 +354,13 @@
   "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o": 1798139647.9004042,
   "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo": 1798168354.6553147,
   "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend": 1798168354.6553173,
-  "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026": 1798187437.2175324
+  "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026": 1798187437.2175324,
+  "https://www.bbc.co.uk/sport/football/articles/cx21q453l4jo": 1798190270.139616,
+  "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo": 1798190270.1396172,
+  "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo": 1798190270.1396186,
+  "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo": 1798190270.1396189,
+  "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford": 1798190271.1039507,
+  "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far": 1798190271.1039522
  },
  "navbat": [],
  "belgilar": {
@@ -402,7 +408,8 @@
   "kontent:taqqoslash:2026-12-24": 1798114776.093758,
   "kontent:viktorina2:2026-12-24": 1798127347.3312714,
   "ertalab:2026-12-25": 1798171244.3423843,
-  "kontent:viktorina:2026-12-25": 1798180145.3386977
+  "kontent:viktorina:2026-12-25": 1798180145.3386977,
+  "kontent:diagramma:2026-12-25": 1798190266.4772778
  },
  "kun": {
   "2026-12-21": {
@@ -504,7 +511,7 @@
  "uz_skan": 1798148270.7846434,
  "kontent": {
   "juft_i": 4,
-  "yulduz_i": 3,
+  "yulduz_i": 4,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
