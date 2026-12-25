@@ -361,7 +361,8 @@
   "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo": 1798190270.1396189,
   "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford": 1798190271.1039507,
   "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far": 1798190271.1039522,
-  "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea": 1798197485.8786845
+  "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea": 1798197485.8786845,
+  "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo": 1798201600.191564
  },
  "navbat": [],
  "belgilar": {
@@ -410,7 +411,8 @@
   "kontent:viktorina2:2026-12-24": 1798127347.3312714,
   "ertalab:2026-12-25": 1798171244.3423843,
   "kontent:viktorina:2026-12-25": 1798180145.3386977,
-  "kontent:diagramma:2026-12-25": 1798190266.4772778
+  "kontent:diagramma:2026-12-25": 1798190266.4772778,
+  "kontent:taqqoslash:2026-12-25": 1798201596.697108
  },
  "kun": {
   "2026-12-21": {
@@ -511,7 +513,7 @@
  },
  "uz_skan": 1798148270.7846434,
  "kontent": {
-  "juft_i": 4,
+  "juft_i": 6,
   "yulduz_i": 4,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -1353,6 +1355,65 @@
      "jami_oyin": 491,
      "jami_gol": 47,
      "manba": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+    }
+   },
+   "Pedri": {
+    "vaqt": 1798201596.8246942,
+    "k": {
+     "ism": "Pedri",
+     "tugilgan": 2002,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "2019–2020",
+       "klub": "Las Palmas",
+       "ijara": false,
+       "oyin": 36,
+       "gol": 4
+      },
+      {
+       "yillar": "2020–",
+       "klub": "Barcelona",
+       "ijara": false,
+       "oyin": 182,
+       "gol": 23
+      }
+     ],
+     "terma": {
+      "yillar": "2021–",
+      "jamoa": "Spain",
+      "oyin": 55,
+      "gol": 6
+     },
+     "jami_oyin": 218,
+     "jami_gol": 27,
+     "manba": "https://en.wikipedia.org/wiki/Pedri"
+    }
+   },
+   "Paolo Maldini": {
+    "vaqt": 1798201596.9169765,
+    "k": {
+     "ism": "Paolo Maldini",
+     "tugilgan": 1968,
+     "pozitsiya": "Left-back, centre-back",
+     "klublar": [
+      {
+       "yillar": "1984–2009",
+       "klub": "Milan",
+       "ijara": false,
+       "oyin": 647,
+       "gol": 29
+      }
+     ],
+     "terma": {
+      "yillar": "1988–2002",
+      "jamoa": "Italy",
+      "oyin": 126,
+      "gol": 7
+     },
+     "jami_oyin": 647,
+     "jami_gol": 29,
+     "manba": "https://en.wikipedia.org/wiki/Paolo_Maldini"
     }
    }
   }
