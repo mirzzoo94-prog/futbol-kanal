@@ -413,7 +413,8 @@
   "ertalab:2026-12-25": 1798171244.3423843,
   "kontent:viktorina:2026-12-25": 1798180145.3386977,
   "kontent:diagramma:2026-12-25": 1798190266.4772778,
-  "kontent:taqqoslash:2026-12-25": 1798201596.697108
+  "kontent:taqqoslash:2026-12-25": 1798201596.697108,
+  "kontent:viktorina2:2026-12-25": 1798214756.0549476
  },
  "kun": {
   "2026-12-21": {
@@ -524,7 +525,8 @@
    "terma_gol:Arjen Robben",
    "terma_gol:Jamal Musiala",
    "yil:Harry Kane:Bayern Munich",
-   "terma_gol:Virgil van Dijk"
+   "terma_gol:Virgil van Dijk",
+   "terma_gol:Francesco Totti"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1415,6 +1417,32 @@
      "jami_oyin": 647,
      "jami_gol": 29,
      "manba": "https://en.wikipedia.org/wiki/Paolo_Maldini"
+    }
+   },
+   "Francesco Totti": {
+    "vaqt": 1798214756.2198691,
+    "k": {
+     "ism": "Francesco Totti",
+     "tugilgan": 1976,
+     "pozitsiya": "Attacking midfielderForward",
+     "klublar": [
+      {
+       "yillar": "1993–2017",
+       "klub": "Roma",
+       "ijara": false,
+       "oyin": 619,
+       "gol": 250
+      }
+     ],
+     "terma": {
+      "yillar": "1998–2006",
+      "jamoa": "Italy",
+      "oyin": 58,
+      "gol": 9
+     },
+     "jami_oyin": 619,
+     "jami_gol": 250,
+     "manba": "https://en.wikipedia.org/wiki/Francesco_Totti"
     }
    }
   }
