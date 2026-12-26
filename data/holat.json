@@ -403,9 +403,32 @@
   "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham": 1798300765.470706,
   "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live": 1798301369.7563927,
   "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609": 1798301369.756395,
-  "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo": 1798303179.0410824
+  "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo": 1798303179.0410824,
+  "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610": 1798305030.3891895,
+  "https://www.skysports.com/football/everton-vs-sunderland/report/559607": 1798305030.3891916,
+  "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608": 1798305030.3891923,
+  "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613": 1798305030.3891933,
+  "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo": 1798305030.389194,
+  "https://www.skysports.com/football/kilmarnock-vs-rangers/live/558451": 1798305030.389195
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🚨 <b>Fulham qaqshatqich mag'lubiyatga uchradi</b>\n\nFulham o'z uyida Braytonga 4-0 hisobida yutqazib qo'ydi. Ushbu yirik mag'lubiyatdan so'ng jamoa bosh murabbiyi Alvaro Arbeloa bosim ostida qoldi va muxlislar norozilik bildirdi.\n\n#Fulham #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+   "sarlavha": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+   "manba": "Sky Sports",
+   "vaqt": 1798304400.0
+  },
+  {
+   "post": "⚽ <b>Tottenxem g'alaba qozondi</b>\n\nJames Maddisonning yagona goli evaziga Tottenxem Bornmutni taslim etdi. Bu g'alaba jamoaning to'rt o'yinlik g'alabasiz seriyasiga chek qo'ydi va turnir jadvalida raqibidan o'zib ketishini ta'minladi.\n\n#Tottenxem #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
+   "sarlavha": "Maddison lifts Spurs above Bournemouth",
+   "manba": "Sky Sports",
+   "vaqt": 1798304100.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -463,7 +486,8 @@
   "prevyu:401878733": 1798295935.8396382,
   "gol:401878731:James Maddison:12'": 1798298047.7591808,
   "kontent:viktorina2:2026-12-26": 1798299014.8553426,
-  "natija:401878731": 1798304082.3240576
+  "natija:401878731": 1798304082.3240576,
+  "prevyu:401878732": 1798305024.80261
  },
  "kun": {
   "2026-12-22": {
@@ -479,12 +503,11 @@
    "yangilik": 2
   },
   "2026-12-26": {
-   "yangilik": 6
+   "yangilik": 7
   }
  },
- "oxirgi_yangilik": 1798302574.8628316,
+ "oxirgi_yangilik": 1798305036.5671868,
  "joylangan_sarlavhalar": [
-  "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
   "Man City latest: Atletico interested in Ait-Nouri",
   "Man Utd target Watkins has 'no interest' in Premier League return",
   "England superstar Bellingham honoured by hometown",
@@ -523,7 +546,8 @@
   "Alexander-Arnold linked with Bayern move - Saturday's gossip",
   "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "Pochettino wants Man Utd players to ignore transfer rumours"
+  "Pochettino wants Man Utd players to ignore transfer rumours",
+  "Garnacho wants to leave Villa in January - Emery"
  ],
  "uzlar": {
   "362211": {
