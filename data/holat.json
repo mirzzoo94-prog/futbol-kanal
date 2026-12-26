@@ -425,17 +425,10 @@
   "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report": 1798306921.7167778,
   "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen": 1798306921.7167785,
   "https://www.skysports.com/football/blackburn-rovers-vs-birmingham-city/report/560762": 1798306921.7167795,
-  "https://www.skysports.com/football/charlton-athletic-vs-southampton/report/560765": 1798306921.7167802
+  "https://www.skysports.com/football/charlton-athletic-vs-southampton/report/560765": 1798306921.7167802,
+  "https://www.skysports.com/watch/video/13627643/isak-misses-huge-opportunity-to-score-liverpool-opener": 1798307525.2951524
  },
  "navbat": [
-  {
-   "post": "🚨 <b>Fulham qaqshatqich mag'lubiyatga uchradi</b>\n\nFulham o'z uyida Braytonga 4-0 hisobida yutqazib qo'ydi. Ushbu yirik mag'lubiyatdan so'ng jamoa bosh murabbiyi Alvaro Arbeloa bosim ostida qoldi va muxlislar norozilik bildirdi.\n\n#Fulham #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
-   "sarlavha": "Fulham thrashed by Brighton as fans turn on Arbeloa",
-   "manba": "Sky Sports",
-   "vaqt": 1798304400.0
-  },
   {
    "post": "⚽ <b>Tottenxem g'alaba qozondi</b>\n\nJames Maddisonning yagona goli evaziga Tottenxem Bornmutni taslim etdi. Bu g'alaba jamoaning to'rt o'yinlik g'alabasiz seriyasiga chek qo'ydi va turnir jadvalida raqibidan o'zib ketishini ta'minladi.\n\n#Tottenxem #APL",
    "ball": 6,
@@ -519,12 +512,11 @@
    "yangilik": 2
   },
   "2026-12-26": {
-   "yangilik": 7
+   "yangilik": 8
   }
  },
- "oxirgi_yangilik": 1798305036.5671868,
+ "oxirgi_yangilik": 1798307525.7797809,
  "joylangan_sarlavhalar": [
-  "Man City latest: Atletico interested in Ait-Nouri",
   "Man Utd target Watkins has 'no interest' in Premier League return",
   "England superstar Bellingham honoured by hometown",
   "Kerr to rejoin Chelsea - just six months after leaving",
@@ -563,7 +555,8 @@
   "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
   "Pochettino wants Man Utd players to ignore transfer rumours",
-  "Garnacho wants to leave Villa in January - Emery"
+  "Garnacho wants to leave Villa in January - Emery",
+  "Fulham thrashed by Brighton as fans turn on Arbeloa"
  ],
  "uzlar": {
   "362211": {
