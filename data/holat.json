@@ -373,7 +373,11 @@
   "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no": 1798268071.5498745,
   "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo": 1798268071.5498757,
   "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live": 1798273528.904147,
-  "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future": 1798273528.904149
+  "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future": 1798273528.904149,
+  "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo": 1798275721.5426998,
+  "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do": 1798275721.5427017,
+  "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo": 1798275721.5427027,
+  "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo": 1798275721.5427034
  },
  "navbat": [],
  "belgilar": {
@@ -426,7 +430,8 @@
   "kontent:taqqoslash:2026-12-25": 1798201596.697108,
   "kontent:viktorina2:2026-12-25": 1798214756.0549476,
   "ertalab:2026-12-26": 1798258473.3545613,
-  "kontent:viktorina:2026-12-26": 1798265152.6323612
+  "kontent:viktorina:2026-12-26": 1798265152.6323612,
+  "kontent:diagramma:2026-12-26": 1798275713.9155066
  },
  "kun": {
   "2026-12-22": {
@@ -528,7 +533,7 @@
  "uz_skan": 1798221352.5002737,
  "kontent": {
   "juft_i": 6,
-  "yulduz_i": 4,
+  "yulduz_i": 5,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
