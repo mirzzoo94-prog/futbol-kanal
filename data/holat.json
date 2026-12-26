@@ -420,7 +420,8 @@
   "kontent:diagramma:2026-12-25": 1798190266.4772778,
   "kontent:taqqoslash:2026-12-25": 1798201596.697108,
   "kontent:viktorina2:2026-12-25": 1798214756.0549476,
-  "ertalab:2026-12-26": 1798258473.3545613
+  "ertalab:2026-12-26": 1798258473.3545613,
+  "kontent:viktorina:2026-12-26": 1798265152.6323612
  },
  "kun": {
   "2026-12-22": {
@@ -532,7 +533,8 @@
    "terma_gol:Jamal Musiala",
    "yil:Harry Kane:Bayern Munich",
    "terma_gol:Virgil van Dijk",
-   "terma_gol:Francesco Totti"
+   "terma_gol:Francesco Totti",
+   "oynamagan:Gianluigi Buffon:Barcelona"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1449,6 +1451,60 @@
      "jami_oyin": 619,
      "jami_gol": 250,
      "manba": "https://en.wikipedia.org/wiki/Francesco_Totti"
+    }
+   },
+   "Gianluigi Buffon": {
+    "vaqt": 1798265152.7428992,
+    "k": {
+     "ism": "Gianluigi Buffon",
+     "tugilgan": 1978,
+     "pozitsiya": "Goalkeeper",
+     "klublar": [
+      {
+       "yillar": "1995–2001",
+       "klub": "Parma",
+       "ijara": false,
+       "oyin": 168,
+       "gol": 0
+      },
+      {
+       "yillar": "2001–2018",
+       "klub": "Juventus",
+       "ijara": false,
+       "oyin": 509,
+       "gol": 0
+      },
+      {
+       "yillar": "2018–2019",
+       "klub": "Paris Saint-Germain",
+       "ijara": false,
+       "oyin": 17,
+       "gol": 0
+      },
+      {
+       "yillar": "2019–2021",
+       "klub": "Juventus",
+       "ijara": false,
+       "oyin": 17,
+       "gol": 0
+      },
+      {
+       "yillar": "2021–2023",
+       "klub": "Parma",
+       "ijara": false,
+       "oyin": 43,
+       "gol": 0
+      }
+     ],
+     "terma": {
+      "yillar": "1997–2018",
+      "jamoa": "Italy",
+      "oyin": 176,
+      "gol": 0
+     },
+     "jami_oyin": 754,
+     "jami_gol": 0,
+     "manba": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
     }
    }
   }
