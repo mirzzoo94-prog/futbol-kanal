@@ -433,17 +433,10 @@
   "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612": 1798309343.9144793,
   "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus": 1798309947.6178102,
   "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking": 1798310552.559458,
-  "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live": 1798311157.0467792
+  "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live": 1798311157.0467792,
+  "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798312362.838429
  },
  "navbat": [
-  {
-   "post": "⚽ <b>Alvaro Arbeloa jamoadagi holat haqida gapirdi</b>\n\nFulham o'z uyida Braytonga 4:0 hisobida yutqazdi va bu mag'lubiyatdan keyin muxlislar bosh murabbyni iste'foga chiqarishni talab qila boshladi. Jamoaning g'alabasiz seriyasi 10 ta o'yinga yetdi.\n\n<i>\"Bu mening jamoam emas, bu mening futbolchilarim emas\"</i>, dedi Alvaro Arbeloa.\n\n#Fulham #APL #Arbeloa",
-   "ball": 7,
-   "link": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-   "sarlavha": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-   "manba": "Sky Sports",
-   "vaqt": 1798308420.0
-  },
   {
    "post": "⚽ <b>Tottenxem g'alaba qozondi</b>\n\nJames Maddisonning yagona goli evaziga Tottenxem Bornmutni taslim etdi. Bu g'alaba jamoaning to'rt o'yinlik g'alabasiz seriyasiga chek qo'ydi va turnir jadvalida raqibidan o'zib ketishini ta'minladi.\n\n#Tottenxem #APL",
    "ball": 6,
@@ -530,12 +523,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 0
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798309948.1728945,
+ "oxirgi_yangilik": 1798312363.3609407,
  "joylangan_sarlavhalar": [
-  "England superstar Bellingham honoured by hometown",
   "Kerr to rejoin Chelsea - just six months after leaving",
   "Six members of Diego Maradona’s medical team convicted over footballer’s death",
   "Man Utd consider Toney move as January striker search intensifies",
@@ -574,7 +566,8 @@
   "Pochettino wants Man Utd players to ignore transfer rumours",
   "Garnacho wants to leave Villa in January - Emery",
   "Fulham thrashed by Brighton as fans turn on Arbeloa",
-  "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues"
+  "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+  "'That's not my team, that's not my players' says Arbeloa as fans call for sack"
  ],
  "uzlar": {
   "362211": {
