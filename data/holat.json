@@ -434,9 +434,24 @@
   "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus": 1798309947.6178102,
   "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking": 1798310552.559458,
   "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live": 1798311157.0467792,
-  "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798312362.838429
+  "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798312362.838429,
+  "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609": 1798314915.230633,
+  "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report": 1798314917.1638567,
+  "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo": 1798314917.1638584,
+  "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo": 1798314917.1638594,
+  "https://www.skysports.com/watch/video/13627709/notts-county-vs-cambridge-a-comedy-of-errors-leads-to-a-bizarre-goal": 1798314917.1638603,
+  "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo": 1798314917.163861,
+  "https://www.skysports.com/watch/video/13627695/egan-hits-home-hull-equaliser-vs-liverpool": 1798314917.1638613
  },
  "navbat": [
+  {
+   "post": "📉 <b>Everton inqirozda</b>\n\nEverton o'z uyida Sanderlendga imkoniyatni boy berib, g'alabasiz seriyasini 7 ta o'yinga uzaytirib qo'ydi. O'yindan keyin tribunadan hakam va jamoaga norozilik bildirildi. Wayne Rooney David Moyesga qilingan tanqidlar adolatsiz ekanini aytdi.\n\n#Everton #APL #Rooney #Moyes",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+   "manba": "BBC Sport",
+   "vaqt": 1798312935.0
+  },
   {
    "post": "⚽ <b>Tottenxem g'alaba qozondi</b>\n\nJames Maddisonning yagona goli evaziga Tottenxem Bornmutni taslim etdi. Bu g'alaba jamoaning to'rt o'yinlik g'alabasiz seriyasiga chek qo'ydi va turnir jadvalida raqibidan o'zib ketishini ta'minladi.\n\n#Tottenxem #APL",
    "ball": 6,
@@ -524,12 +539,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 1
+   "yangilik": 2
   }
  },
- "oxirgi_yangilik": 1798312363.3609407,
+ "oxirgi_yangilik": 1798314917.6352816,
  "joylangan_sarlavhalar": [
-  "Kerr to rejoin Chelsea - just six months after leaving",
   "Six members of Diego Maradona’s medical team convicted over footballer’s death",
   "Man Utd consider Toney move as January striker search intensifies",
   "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
@@ -568,7 +582,8 @@
   "Garnacho wants to leave Villa in January - Emery",
   "Fulham thrashed by Brighton as fans turn on Arbeloa",
   "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-  "'That's not my team, that's not my players' says Arbeloa as fans call for sack"
+  "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+  "Liverpool left fuming as John Egan earns Hull point with controversial equaliser"
  ],
  "uzlar": {
   "362211": {
