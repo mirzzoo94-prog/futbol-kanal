@@ -404,16 +404,7 @@
   "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live": 1798301369.7563927,
   "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609": 1798301369.756395
  },
- "navbat": [
-  {
-   "post": "⚽ <b>Pochettinoning futbolchilarga murojaati</b>\n\nManchester Yunayted bosh murabbiyi Mauricio Pochettino o'z futbolchilariga transfer mish-mishlariga e'tibor bermaslikni aytdi. Agar o'yinchilar o'z kelajagidan xavotirda bo'lsa, uning eshigi 24/7 ochiqligini ta'kidladi.\n\n#ManchesterYunayted #Pochettino #transfer",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Pochettino wants Man Utd players to ignore transfer rumours",
-   "manba": "BBC Sport",
-   "vaqt": 1798300613.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -486,12 +477,11 @@
    "yangilik": 2
   },
   "2026-12-26": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798300161.3015168,
+ "oxirgi_yangilik": 1798302574.8628316,
  "joylangan_sarlavhalar": [
-  "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
   "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
   "Man City latest: Atletico interested in Ait-Nouri",
   "Man Utd target Watkins has 'no interest' in Premier League return",
@@ -530,7 +520,8 @@
   "Lampard offers Alonso backing ahead of Chelsea reunion",
   "Alexander-Arnold linked with Bayern move - Saturday's gossip",
   "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
-  "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino"
+  "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "Pochettino wants Man Utd players to ignore transfer rumours"
  ],
  "uzlar": {
   "362211": {
