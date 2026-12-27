@@ -489,7 +489,10 @@
   "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea": 1798385625.9775596,
   "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea": 1798385625.9775605,
   "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo": 1798388613.2293112,
-  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605": 1798388613.2293136
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605": 1798388613.2293136,
+  "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights": 1798390674.2531803,
+  "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report": 1798390674.2531822,
+  "https://www.bbc.co.uk/sounds/play/p0pwb7xc": 1798390674.2531836
  },
  "navbat": [],
  "belgilar": {
@@ -572,7 +575,8 @@
   "kontent:viktorina2:2026-12-27": 1798385441.654692,
   "gol:401878736:Ephron Mason-Clark:76'": 1798385808.109968,
   "natija:401878736": 1798386952.8538706,
-  "prevyu:401878735": 1798388586.0267346
+  "prevyu:401878735": 1798388586.0267346,
+  "uz_tarkib:401878904": 1798390672.1944587
  },
  "kun": {
   "2026-12-23": {
@@ -588,12 +592,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 11
+   "yangilik": 12
   }
  },
- "oxirgi_yangilik": 1798388613.5574818,
+ "oxirgi_yangilik": 1798390674.8852186,
  "joylangan_sarlavhalar": [
-  "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
   "Maresca happy with Donnarumma despite mistakes",
   "Arsenal must 'minimise risk' to Saka - Arteta",
   "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
@@ -632,7 +635,8 @@
   "Hinshelwood stars as Brighton dominate struggling Fulham",
   "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-  "Joao Pedro hat-trick guides Chelsea to win at Coventry"
+  "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+  "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"
  ],
  "uzlar": {
   "362211": {
