@@ -499,16 +499,18 @@
   "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest": 1798394309.1337583,
   "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution": 1798394914.442461,
   "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": 1798395519.2938054,
-  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611": 1798396749.7722654
+  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611": 1798396749.7722654,
+  "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report": 1798397355.364822,
+  "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights": 1798397355.3648243
  },
  "navbat": [
   {
-   "post": "⚽ <b>Manchester Yunayted pastki qismdan ko'tarildi</b>\n\nMarcus Rashford o'zining bolalikdagi klubiga yordamga kelib, Nottingham Forest ustidan qozonilgan qimmatli 2-0 hisobidagi g'alabada gol urdi va Manchester Yunayted turnir jadvalining so'nggi o'rnidan ko'tarilib, pastga tushish zonasidan qutuldi.\n\n#ManchesterYunayted #PremierLeague #Rashford",
-   "ball": 8,
-   "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-   "sarlavha": "Rashford scores as Man Utd win to move out of drop zone",
-   "manba": "Sky Sports",
-   "vaqt": 1798396200.0
+   "post": "⚽ <b>Manchester Yunayted so'nggi o'rindan qutuldi</b>\n\nMarcus Rashford Manchester Yunayted safida ikki yildan ortiq vaqt ichidagi ilk golini urib, jamoaning mavsumdagi uchinchi g'alabasini ta'minladi. 51-daqiqada kiritilgan gol Maurisio Pochettino shogirdlarini musobaqa jadvalidagi so'nggi o'rindan ko'tarilishiga yordam berdi.\n\n#ManchesterYunayted #Rashford #APL",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+   "sarlavha": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+   "manba": "The Guardian",
+   "vaqt": 1798396831.0
   }
  ],
  "belgilar": {
@@ -611,12 +613,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 13
+   "yangilik": 14
   }
  },
- "oxirgi_yangilik": 1798394914.9869308,
+ "oxirgi_yangilik": 1798397356.1645408,
  "joylangan_sarlavhalar": [
-  "Arsenal must 'minimise risk' to Saka - Arteta",
   "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
   "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk",
   "Ekitike, Bradley recovery 'slower than expected' - Iraola",
@@ -655,7 +656,8 @@
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
   "Joao Pedro hat-trick guides Chelsea to win at Coventry",
   "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-  "Alonso says Joao Pedro among world's best strikers and gives injury update"
+  "Alonso says Joao Pedro among world's best strikers and gives injury update",
+  "Rashford scores as Man Utd win to move out of drop zone"
  ],
  "uzlar": {
   "362211": {
