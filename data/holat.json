@@ -475,14 +475,6 @@
  },
  "navbat": [
   {
-   "post": "⚽ <b>Manchester Siti g'alabaga erishdi</b>\n\nNyukaslga qarshi o'yinda Manchester Siti qiyin g'alabani qo'lga kiritdi. Gianluigi Donnarumma yana xatoga yo'l qo'yganiga qaramay, jamoa uch ochkoni saqlab qoldi. Enzo Maresca jamoa axmoqona gollar o'tkazishni to'xtatishi kerakligini aytdi.\n\n#ManchesterCity #PremyerLiga",
-   "ball": 7,
-   "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-   "sarlavha": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-   "manba": "The Guardian",
-   "vaqt": 1798323096.0
-  },
-  {
    "post": "🔄 <b>Mateta qiziqish uyg'otmoqda</b>\n\nManchester Yunayted va Barselona Crystal Palace hujumchisi Jean-Philippe Mateta xizmatiga qiziqish bildirmoqda. Shuningdek, transfer bozorida boshqa yangiliklar ham muhokama qilinmoqda.\n\n#ManchesterYunayted #Barselona #transfer",
    "ball": 7,
    "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
@@ -513,14 +505,6 @@
    "sarlavha": "Papers: Alexander-Arnold to reject PL return",
    "manba": "Sky Sports",
    "vaqt": 1798323300.0
-  },
-  {
-   "post": "📉 <b>Everton inqirozda</b>\n\nEverton o'z uyida Sanderlendga imkoniyatni boy berib, g'alabasiz seriyasini 7 ta o'yinga uzaytirib qo'ydi. O'yindan keyin tribunadan hakam va jamoaga norozilik bildirildi. Wayne Rooney David Moyesga qilingan tanqidlar adolatsiz ekanini aytdi.\n\n#Everton #APL #Rooney #Moyes",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "manba": "BBC Sport",
-   "vaqt": 1798312935.0
   }
  ],
  "belgilar": {
@@ -607,12 +591,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798347531.46861,
+ "oxirgi_yangilik": 1798349743.9904256,
  "joylangan_sarlavhalar": [
-  "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
   "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
   "Ipswich close to appointing England assistant Barry",
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
@@ -651,7 +634,8 @@
   "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
   "Donnarumma needs to be taken out of Man City team - Rooney",
   "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-  "Doku spares Donnarumma's blushes as Man City beat Newcastle"
+  "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+  "Doku earns Manchester City win at Newcastle after another Donnarumma howler"
  ],
  "uzlar": {
   "362211": {
