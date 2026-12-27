@@ -504,17 +504,10 @@
   "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights": 1798397355.3648243,
   "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo": 1798397960.2893825,
   "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo": 1798399190.5852406,
-  "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o": 1798399190.5852432
+  "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o": 1798399190.5852432,
+  "https://www.bbc.co.uk/iplayer/episode/m00361z4": 1798399796.3371403
  },
  "navbat": [
-  {
-   "post": "⚽ <b>Pochettino g'alabadan mamnun</b>\n\nManchester Yunayted bosh murabbiyi Mauricio Pochettino o'z uyida Nottingem Forest ustidan qozonilgan 2:0 hisobidagi g'alabadan keyin \"juda xursand\" ekanligini va jamoasi \"bir qadam oldinga tashlaganini\" aytdi.\n\n#ManchesterYunayted #Pochettino #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Pochettino 'so happy' with win over Forest",
-   "manba": "BBC Sport",
-   "vaqt": 1798398892.0
-  },
   {
    "post": "⚽ <b>Manchester Yunayted so'nggi o'rindan qutuldi</b>\n\nMarcus Rashford Manchester Yunayted safida ikki yildan ortiq vaqt ichidagi ilk golini urib, jamoaning mavsumdagi uchinchi g'alabasini ta'minladi. 51-daqiqada kiritilgan gol Maurisio Pochettino shogirdlarini musobaqa jadvalidagi so'nggi o'rindan ko'tarilishiga yordam berdi.\n\n#ManchesterYunayted #Rashford #APL",
    "ball": 7,
@@ -608,7 +601,8 @@
   "uz_tarkib:401878904": 1798390672.1944587,
   "gol:401879195:Youri Tielemans:47'": 1798392972.233253,
   "gol:401879195:Marcus Rashford:51'": 1798393216.115794,
-  "natija:401879195": 1798395881.378731
+  "natija:401879195": 1798395881.378731,
+  "uz_natija:401878904": 1798399553.0072405
  },
  "kun": {
   "2026-12-24": {
@@ -624,12 +618,11 @@
    "yangilik": 14
   },
   "2026-12-28": {
-   "yangilik": 0
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798397356.1645408,
+ "oxirgi_yangilik": 1798399796.879282,
  "joylangan_sarlavhalar": [
-  "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
   "Premier League news: Arteta wary of rushing back Saka; Iraola admits ‘not easy’ without Van Dijk",
   "Ekitike, Bradley recovery 'slower than expected' - Iraola",
   "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
@@ -668,7 +661,8 @@
   "Joao Pedro hat-trick guides Chelsea to win at Coventry",
   "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
   "Alonso says Joao Pedro among world's best strikers and gives injury update",
-  "Rashford scores as Man Utd win to move out of drop zone"
+  "Rashford scores as Man Utd win to move out of drop zone",
+  "Pochettino 'so happy' with win over Forest"
  ],
  "uzlar": {
   "362211": {
