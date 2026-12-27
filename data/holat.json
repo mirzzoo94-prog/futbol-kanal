@@ -484,7 +484,10 @@
   "https://www.skysports.com/watch/video/13627831/hearts-vs-hibernian-penalty-drama-var-intervenes-but-hearts-fail-to-capitalise": 1798379778.114024,
   "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea": 1798381401.8641362,
   "https://www.skysports.com/football/hearts-vs-hibernian/report/558450": 1798381401.8641388,
-  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611": 1798383812.993913
+  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611": 1798383812.993913,
+  "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live": 1798385625.9775574,
+  "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea": 1798385625.9775596,
+  "https://www.skysports.com/watch/video/13627863/goal-j-pedro-56-coventry-0-2-chelsea": 1798385625.9775605
  },
  "navbat": [],
  "belgilar": {
@@ -563,7 +566,8 @@
   "prevyu:401879195": 1798379769.3332312,
   "gol:401878736:João Pedro:7'": 1798381396.5950296,
   "gol:401878736:João Pedro:56'": 1798384415.0566008,
-  "gol:401878736:João Pedro:62'": 1798384778.0639043
+  "gol:401878736:João Pedro:62'": 1798384778.0639043,
+  "kontent:viktorina2:2026-12-27": 1798385441.654692
  },
  "kun": {
   "2026-12-23": {
@@ -579,12 +583,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 9
+   "yangilik": 10
   }
  },
- "oxirgi_yangilik": 1798358045.2785254,
+ "oxirgi_yangilik": 1798385626.5034423,
  "joylangan_sarlavhalar": [
-  "Sunderland want Amad return - Wednesday's gossip",
   "O'Reilly agrees contract extension as Man City appeal verdict looms",
   "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
   "Maresca happy with Donnarumma despite mistakes",
@@ -623,7 +626,8 @@
   "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
   "Man Utd and Barcelona eye Mateta - Sunday's gossip",
   "Hinshelwood stars as Brighton dominate struggling Fulham",
-  "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence"
+  "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+  "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick"
  ],
  "uzlar": {
   "362211": {
@@ -678,7 +682,8 @@
    "terma_gol:Francesco Totti",
    "oynamagan:Gianluigi Buffon:Barcelona",
    "oynamagan:Gianluigi Buffon:Atlético Madrid",
-   "oynamagan:Andrea Pirlo:Paris Saint-Germain"
+   "oynamagan:Andrea Pirlo:Paris Saint-Germain",
+   "oynamagan:Harry Kane:Manchester United"
   ],
   "wiki": {
    "Thierry Henry": {
