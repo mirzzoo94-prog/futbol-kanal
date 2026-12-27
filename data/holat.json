@@ -477,7 +477,8 @@
   "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o": 1798362616.355933,
   "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o": 1798362616.355936,
   "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo": 1798368510.3269837,
-  "https://www.skysports.com/football/hearts-vs-hibernian/live/558450": 1798370636.8961754
+  "https://www.skysports.com/football/hearts-vs-hibernian/live/558450": 1798370636.8961754,
+  "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live": 1798374225.0519984
  },
  "navbat": [],
  "belgilar": {
@@ -551,7 +552,8 @@
   "ertalab:2026-12-27": 1798344885.0000403,
   "kontent:viktorina:2026-12-27": 1798352076.578998,
   "kontent:diagramma:2026-12-27": 1798362612.8708892,
-  "prevyu:401878736": 1798370619.4598794
+  "prevyu:401878736": 1798370619.4598794,
+  "kontent:taqqoslash:2026-12-27": 1798374221.3610246
  },
  "kun": {
   "2026-12-23": {
@@ -652,7 +654,7 @@
  },
  "uz_skan": 1798366612.6003158,
  "kontent": {
-  "juft_i": 7,
+  "juft_i": 8,
   "yulduz_i": 6,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -1705,6 +1707,156 @@
      "jami_oyin": 570,
      "jami_gol": 61,
      "manba": "https://en.wikipedia.org/wiki/Andrea_Pirlo"
+    }
+   },
+   "Didier Drogba": {
+    "vaqt": 1798374221.4890597,
+    "k": {
+     "ism": "Didier Drogba",
+     "tugilgan": 1978,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "1998–2002",
+       "klub": "Le Mans",
+       "ijara": false,
+       "oyin": 64,
+       "gol": 12
+      },
+      {
+       "yillar": "2002–2003",
+       "klub": "Guingamp",
+       "ijara": false,
+       "oyin": 45,
+       "gol": 20
+      },
+      {
+       "yillar": "2003–2004",
+       "klub": "Marseille",
+       "ijara": false,
+       "oyin": 35,
+       "gol": 19
+      },
+      {
+       "yillar": "2004–2012",
+       "klub": "Chelsea",
+       "ijara": false,
+       "oyin": 226,
+       "gol": 100
+      },
+      {
+       "yillar": "2012–2013",
+       "klub": "Shanghai Shenhua",
+       "ijara": false,
+       "oyin": 11,
+       "gol": 8
+      },
+      {
+       "yillar": "2013–2014",
+       "klub": "Galatasaray",
+       "ijara": false,
+       "oyin": 37,
+       "gol": 15
+      },
+      {
+       "yillar": "2014–2015",
+       "klub": "Chelsea",
+       "ijara": false,
+       "oyin": 28,
+       "gol": 4
+      },
+      {
+       "yillar": "2015–2016",
+       "klub": "Montreal Impact",
+       "ijara": false,
+       "oyin": 33,
+       "gol": 21
+      },
+      {
+       "yillar": "2017–2018",
+       "klub": "Phoenix Rising",
+       "ijara": false,
+       "oyin": 21,
+       "gol": 13
+      }
+     ],
+     "terma": {
+      "yillar": "2002–2014",
+      "jamoa": "Ivory Coast",
+      "oyin": 105,
+      "gol": 65
+     },
+     "jami_oyin": 500,
+     "jami_gol": 212,
+     "manba": "https://en.wikipedia.org/wiki/Didier_Drogba"
+    }
+   },
+   "Victor Osimhen": {
+    "vaqt": 1798374221.5927937,
+    "k": {
+     "ism": "Victor Osimhen",
+     "tugilgan": 1998,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "2017–2019",
+       "klub": "VfL Wolfsburg",
+       "ijara": false,
+       "oyin": 14,
+       "gol": 0
+      },
+      {
+       "yillar": "2018–2019",
+       "klub": "Charleroi",
+       "ijara": true,
+       "oyin": 25,
+       "gol": 12
+      },
+      {
+       "yillar": "2019",
+       "klub": "Charleroi",
+       "ijara": false,
+       "oyin": 0,
+       "gol": 0
+      },
+      {
+       "yillar": "2019–2020",
+       "klub": "Lille",
+       "ijara": false,
+       "oyin": 27,
+       "gol": 13
+      },
+      {
+       "yillar": "2020–2025",
+       "klub": "Napoli",
+       "ijara": false,
+       "oyin": 108,
+       "gol": 65
+      },
+      {
+       "yillar": "2024–2025",
+       "klub": "Galatasaray",
+       "ijara": true,
+       "oyin": 30,
+       "gol": 26
+      },
+      {
+       "yillar": "2025–",
+       "klub": "Galatasaray",
+       "ijara": false,
+       "oyin": 29,
+       "gol": 23
+      }
+     ],
+     "terma": {
+      "yillar": "2017–",
+      "jamoa": "Nigeria",
+      "oyin": 51,
+      "gol": 35
+     },
+     "jami_oyin": 233,
+     "jami_gol": 139,
+     "manba": "https://en.wikipedia.org/wiki/Victor_Osimhen"
     }
    }
   }
