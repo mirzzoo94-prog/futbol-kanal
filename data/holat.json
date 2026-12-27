@@ -498,9 +498,19 @@
   "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live": 1798393704.093257,
   "https://www.skysports.com/watch/video/13627902/goal-m-rashford-man-utd-2-0-nottm-forest": 1798394309.1337583,
   "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution": 1798394914.442461,
-  "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": 1798395519.2938054
+  "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": 1798395519.2938054,
+  "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611": 1798396749.7722654
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "⚽ <b>Manchester Yunayted pastki qismdan ko'tarildi</b>\n\nMarcus Rashford o'zining bolalikdagi klubiga yordamga kelib, Nottingham Forest ustidan qozonilgan qimmatli 2-0 hisobidagi g'alabada gol urdi va Manchester Yunayted turnir jadvalining so'nggi o'rnidan ko'tarilib, pastga tushish zonasidan qutuldi.\n\n#ManchesterYunayted #PremierLeague #Rashford",
+   "ball": 8,
+   "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+   "sarlavha": "Rashford scores as Man Utd win to move out of drop zone",
+   "manba": "Sky Sports",
+   "vaqt": 1798396200.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
