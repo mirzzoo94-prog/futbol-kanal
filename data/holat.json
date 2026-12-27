@@ -475,14 +475,6 @@
  },
  "navbat": [
   {
-   "post": "🔄 <b>Mateta qiziqish uyg'otmoqda</b>\n\nManchester Yunayted va Barselona Crystal Palace hujumchisi Jean-Philippe Mateta xizmatiga qiziqish bildirmoqda. Shuningdek, transfer bozorida boshqa yangiliklar ham muhokama qilinmoqda.\n\n#ManchesterYunayted #Barselona #transfer",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-   "manba": "BBC Sport",
-   "vaqt": 1798316481.0
-  },
-  {
    "post": "🔥 <b>Brayton Fulxemni yirik hisobda mag'lub etdi</b>\n\nJack Hinshelwood ikkita gol urgan uchrashuvda Brayton safarda Fulxem darvozasiga javobsiz 4 ta gol urdi. Ushbu g'alaba jamoani APL turnir jadvalida 2-o'ringa ko'tarilishini ta'minladi.\n\n#Brayton #APL #Fulxem",
    "ball": 6,
    "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
@@ -575,7 +567,8 @@
   "gol:401878732:Jérémy Doku:44'": 1798317927.4304016,
   "natija:401878732": 1798322380.7282195,
   "uz_natija:401878732": 1798322381.417365,
-  "ertalab:2026-12-27": 1798344885.0000403
+  "ertalab:2026-12-27": 1798344885.0000403,
+  "kontent:viktorina:2026-12-27": 1798352076.578998
  },
  "kun": {
   "2026-12-23": {
@@ -591,12 +584,11 @@
    "yangilik": 9
   },
   "2026-12-27": {
-   "yangilik": 6
+   "yangilik": 7
   }
  },
- "oxirgi_yangilik": 1798349743.9904256,
+ "oxirgi_yangilik": 1798352078.4577503,
  "joylangan_sarlavhalar": [
-  "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
   "Ipswich close to appointing England assistant Barry",
   "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
   "Sunderland want Amad return - Wednesday's gossip",
@@ -635,7 +627,8 @@
   "Donnarumma needs to be taken out of Man City team - Rooney",
   "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
   "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-  "Doku earns Manchester City win at Newcastle after another Donnarumma howler"
+  "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+  "Man Utd and Barcelona eye Mateta - Sunday's gossip"
  ],
  "uzlar": {
   "362211": {
@@ -689,7 +682,8 @@
    "terma_gol:Virgil van Dijk",
    "terma_gol:Francesco Totti",
    "oynamagan:Gianluigi Buffon:Barcelona",
-   "oynamagan:Gianluigi Buffon:Atlético Madrid"
+   "oynamagan:Gianluigi Buffon:Atlético Madrid",
+   "oynamagan:Andrea Pirlo:Paris Saint-Germain"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1660,6 +1654,74 @@
      "jami_oyin": 754,
      "jami_gol": 0,
      "manba": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+    }
+   },
+   "Andrea Pirlo": {
+    "vaqt": 1798352076.753581,
+    "k": {
+     "ism": "Andrea Pirlo",
+     "tugilgan": 1979,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "1995–1998",
+       "klub": "Brescia",
+       "ijara": false,
+       "oyin": 47,
+       "gol": 6
+      },
+      {
+       "yillar": "1998–2001",
+       "klub": "Inter Milan",
+       "ijara": false,
+       "oyin": 22,
+       "gol": 0
+      },
+      {
+       "yillar": "1999–2000",
+       "klub": "Reggina",
+       "ijara": true,
+       "oyin": 28,
+       "gol": 6
+      },
+      {
+       "yillar": "2001",
+       "klub": "Brescia",
+       "ijara": true,
+       "oyin": 10,
+       "gol": 0
+      },
+      {
+       "yillar": "2001–2011",
+       "klub": "AC Milan",
+       "ijara": false,
+       "oyin": 284,
+       "gol": 32
+      },
+      {
+       "yillar": "2011–2015",
+       "klub": "Juventus",
+       "ijara": false,
+       "oyin": 119,
+       "gol": 16
+      },
+      {
+       "yillar": "2015–2017",
+       "klub": "New York City FC",
+       "ijara": false,
+       "oyin": 60,
+       "gol": 1
+      }
+     ],
+     "terma": {
+      "yillar": "2002–2015",
+      "jamoa": "Italy",
+      "oyin": 116,
+      "gol": 13
+     },
+     "jami_oyin": 570,
+     "jami_gol": 61,
+     "manba": "https://en.wikipedia.org/wiki/Andrea_Pirlo"
     }
    }
   }
