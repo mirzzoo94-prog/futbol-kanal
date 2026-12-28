@@ -553,7 +553,12 @@
   "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells": 1798466111.7936468,
   "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player": 1798466111.7936475,
   "https://www.theguardian.com/sport/2026/dec/28/13-rules-of-being-good-captain-barry-smith-dundee": 1798468818.3390791,
-  "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty": 1798468818.3390818
+  "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty": 1798468818.3390818,
+  "https://www.bbc.co.uk/sport/football/articles/c3j448758708o": 1798474648.4982212,
+  "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess": 1798474648.498223,
+  "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o": 1798474648.498225,
+  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out": 1798474648.4982262,
+  "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans": 1798474648.498227
  },
  "navbat": [],
  "belgilar": {
@@ -648,7 +653,8 @@
   "ertalab:2026-12-28": 1798429306.6601927,
   "kontent:viktorina:2026-12-28": 1798439923.3034713,
   "kontent:diagramma:2026-12-28": 1798451118.1488512,
-  "kontent:taqqoslash:2026-12-28": 1798459678.9384847
+  "kontent:taqqoslash:2026-12-28": 1798459678.9384847,
+  "kontent:viktorina2:2026-12-28": 1798474644.6900442
  },
  "kun": {
   "2026-12-24": {
@@ -765,7 +771,8 @@
    "oynamagan:Gianluigi Buffon:Atlético Madrid",
    "oynamagan:Andrea Pirlo:Paris Saint-Germain",
    "oynamagan:Harry Kane:Manchester United",
-   "terma_gol:David Beckham"
+   "terma_gol:David Beckham",
+   "terma_gol:Viktor Gyökeres"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -2088,6 +2095,81 @@
      "jami_oyin": 329,
      "jami_gol": 25,
      "manba": "https://en.wikipedia.org/wiki/Declan_Rice"
+    }
+   },
+   "Viktor Gyökeres": {
+    "vaqt": 1798474644.8523452,
+    "k": {
+     "ism": "Viktor Gyökeres",
+     "tugilgan": 1998,
+     "pozitsiya": "Striker",
+     "klublar": [
+      {
+       "yillar": "2015–2017",
+       "klub": "IF Brommapojkarna",
+       "ijara": false,
+       "oyin": 56,
+       "gol": 20
+      },
+      {
+       "yillar": "2018–2021",
+       "klub": "Brighton & Hove Albion",
+       "ijara": false,
+       "oyin": 0,
+       "gol": 0
+      },
+      {
+       "yillar": "2019–2020",
+       "klub": "St. Pauli",
+       "ijara": true,
+       "oyin": 26,
+       "gol": 7
+      },
+      {
+       "yillar": "2020–2021",
+       "klub": "Swansea City",
+       "ijara": true,
+       "oyin": 11,
+       "gol": 0
+      },
+      {
+       "yillar": "2021",
+       "klub": "Coventry City",
+       "ijara": true,
+       "oyin": 19,
+       "gol": 3
+      },
+      {
+       "yillar": "2021–2023",
+       "klub": "Coventry City",
+       "ijara": false,
+       "oyin": 91,
+       "gol": 38
+      },
+      {
+       "yillar": "2023–2025",
+       "klub": "Sporting CP",
+       "ijara": false,
+       "oyin": 66,
+       "gol": 68
+      },
+      {
+       "yillar": "2025–",
+       "klub": "Arsenal",
+       "ijara": false,
+       "oyin": 49,
+       "gol": 14
+      }
+     ],
+     "terma": {
+      "yillar": "2019–",
+      "jamoa": "Sweden",
+      "oyin": 43,
+      "gol": 27
+     },
+     "jami_oyin": 318,
+     "jami_gol": 150,
+     "manba": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
     }
    }
   }
