@@ -564,18 +564,11 @@
   "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side": 1798477469.010612,
   "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do": 1798480094.246909,
   "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo": 1798480094.246911,
-  "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo": 1798480094.246912
+  "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo": 1798480094.246912,
+  "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time": 1798482347.148308,
+  "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest": 1798482347.14831
  },
- "navbat": [
-  {
-   "post": "⚽ <b>Ronaldo uchun 1000 ta gol muhimroq</b>\n\nCristiano Ronaldo rasmiy o'yinlarda 1000 ta gol urish yutug'i Chempionlar ligasi yoki Oltin to'pni qo'lga kiritishdan ham buyukroq natija bo'lishini aytdi.\n\n#Ronaldo #futbol #rekord",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-   "manba": "BBC Sport",
-   "vaqt": 1798479629.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -685,12 +678,11 @@
    "yangilik": 14
   },
   "2026-12-28": {
-   "yangilik": 9
+   "yangilik": 10
   }
  },
- "oxirgi_yangilik": 1798480094.8688548,
+ "oxirgi_yangilik": 1798482347.701903,
  "joylangan_sarlavhalar": [
-  "Do Arsenal have a midfield dilemma?",
   "Harry Kane and the gamble that paid off to make him the best in the world",
   "Richarlison departs Spurs to join Trabzonspor in £10m deal",
   "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
@@ -729,7 +721,8 @@
   "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
   "Rashford raising United from the depths would be a fine redemption arc",
   "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-  "Man Utd transfer stance could open door to Amad exit"
+  "Man Utd transfer stance could open door to Amad exit",
+  "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
  ],
  "uzlar": {
   "362211": {
