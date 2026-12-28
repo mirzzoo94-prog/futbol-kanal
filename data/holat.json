@@ -541,7 +541,9 @@
   "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko": 1798451121.2956023,
   "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues": 1798454002.309249,
   "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues": 1798454002.3092513,
-  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo": 1798456919.1846657
+  "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo": 1798456919.1846657,
+  "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball": 1798459681.24864,
+  "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter": 1798459681.2486424
  },
  "navbat": [],
  "belgilar": {
@@ -635,7 +637,8 @@
   "natija:401878735": 1798404854.8652709,
   "ertalab:2026-12-28": 1798429306.6601927,
   "kontent:viktorina:2026-12-28": 1798439923.3034713,
-  "kontent:diagramma:2026-12-28": 1798451118.1488512
+  "kontent:diagramma:2026-12-28": 1798451118.1488512,
+  "kontent:taqqoslash:2026-12-28": 1798459678.9384847
  },
  "kun": {
   "2026-12-24": {
@@ -736,7 +739,7 @@
  },
  "uz_skan": 1798439922.731117,
  "kontent": {
-  "juft_i": 8,
+  "juft_i": 9,
   "yulduz_i": 7,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -2009,6 +2012,72 @@
      "jami_oyin": 523,
      "jami_gol": 97,
      "manba": "https://en.wikipedia.org/wiki/David_Beckham"
+    }
+   },
+   "Steven Gerrard": {
+    "vaqt": 1798459678.9980233,
+    "k": {
+     "ism": "Steven Gerrard",
+     "tugilgan": 1980,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "1998–2015",
+       "klub": "Liverpool",
+       "ijara": false,
+       "oyin": 504,
+       "gol": 120
+      },
+      {
+       "yillar": "2015–2016",
+       "klub": "LA Galaxy",
+       "ijara": false,
+       "oyin": 34,
+       "gol": 5
+      }
+     ],
+     "terma": {
+      "yillar": "2000–2014",
+      "jamoa": "England",
+      "oyin": 114,
+      "gol": 21
+     },
+     "jami_oyin": 538,
+     "jami_gol": 125,
+     "manba": "https://en.wikipedia.org/wiki/Steven_Gerrard"
+    }
+   },
+   "Declan Rice": {
+    "vaqt": 1798459679.0702689,
+    "k": {
+     "ism": "Declan Rice",
+     "tugilgan": 1999,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "2015–2023",
+       "klub": "West Ham United",
+       "ijara": false,
+       "oyin": 204,
+       "gol": 10
+      },
+      {
+       "yillar": "2023–",
+       "klub": "Arsenal",
+       "ijara": false,
+       "oyin": 125,
+       "gol": 15
+      }
+     ],
+     "terma": {
+      "yillar": "2019–",
+      "jamoa": "England",
+      "oyin": 82,
+      "gol": 8
+     },
+     "jami_oyin": 329,
+     "jami_gol": 25,
+     "manba": "https://en.wikipedia.org/wiki/Declan_Rice"
     }
    }
   }
