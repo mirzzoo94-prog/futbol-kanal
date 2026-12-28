@@ -537,7 +537,8 @@
   "https://www.bbc.co.uk/sounds/play/p0pwc3dz": 1798439925.4155679,
   "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o": 1798444813.2278953,
   "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo": 1798448112.5670393,
-  "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": 1798448112.567041
+  "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo": 1798448112.567041,
+  "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko": 1798451121.2956023
  },
  "navbat": [],
  "belgilar": {
@@ -630,7 +631,8 @@
   "gol:401878735:Axel Disasi:80'": 1798403890.5434089,
   "natija:401878735": 1798404854.8652709,
   "ertalab:2026-12-28": 1798429306.6601927,
-  "kontent:viktorina:2026-12-28": 1798439923.3034713
+  "kontent:viktorina:2026-12-28": 1798439923.3034713,
+  "kontent:diagramma:2026-12-28": 1798451118.1488512
  },
  "kun": {
   "2026-12-24": {
@@ -732,7 +734,7 @@
  "uz_skan": 1798439922.731117,
  "kontent": {
   "juft_i": 8,
-  "yulduz_i": 6,
+  "yulduz_i": 7,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
