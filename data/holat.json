@@ -604,7 +604,9 @@
   "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785": 1798564595.6684384,
   "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619": 1798568958.4112256,
   "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch": 1798568958.4112277,
-  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623": 1798568958.411229
+  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623": 1798568958.411229,
+  "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live": 1798572393.1035445,
+  "https://www.skysports.com/football/everton-vs-manchester-city/live/559617": 1798572393.1035469
  },
  "navbat": [],
  "belgilar": {
@@ -707,12 +709,10 @@
   "kontent:taqqoslash:2026-12-29": 1798546719.0431132,
   "kontent:viktorina2:2026-12-29": 1798558811.3479679,
   "prevyu:401879186": 1798561806.1134229,
-  "prevyu:401879192": 1798564556.7094479
+  "prevyu:401879192": 1798564556.7094479,
+  "uz_tarkib:401879192": 1798572391.0453417
  },
  "kun": {
-  "2026-12-25": {
-   "yangilik": 2
-  },
   "2026-12-26": {
    "yangilik": 9
   },
@@ -724,6 +724,9 @@
   },
   "2026-12-29": {
    "yangilik": 7
+  },
+  "2026-12-30": {
+   "yangilik": 0
   }
  },
  "oxirgi_yangilik": 1798564596.1539075,
