@@ -576,16 +576,7 @@
   "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o": 1798518777.1706393,
   "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more": 1798518777.1706398
  },
- "navbat": [
-  {
-   "post": "🔄 <b>Liverpul va Chelsi himoyachini kuzatmoqda</b>\n\nChelsi va Liverpul klublari Real Madrid chap qanot himoyachisi Alvaro Carrerasga qiziqish bildirmoqda. Shuningdek, Manchester Yunayted qanot futbolchisi Amad Diallo AC Milan va Atletiko Madrid e'tiboriga tushgan.\n\n#Liverpul #Chelsi #transfer",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-   "manba": "BBC Sport",
-   "vaqt": 1798488517.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -680,7 +671,8 @@
   "kontent:diagramma:2026-12-28": 1798451118.1488512,
   "kontent:taqqoslash:2026-12-28": 1798459678.9384847,
   "kontent:viktorina2:2026-12-28": 1798474644.6900442,
-  "ertalab:2026-12-29": 1798518768.0757358
+  "ertalab:2026-12-29": 1798518768.0757358,
+  "kontent:viktorina:2026-12-29": 1798524510.2324145
  },
  "kun": {
   "2026-12-25": {
@@ -696,12 +688,11 @@
    "yangilik": 10
   },
   "2026-12-29": {
-   "yangilik": 1
+   "yangilik": 2
   }
  },
- "oxirgi_yangilik": 1798518777.6618054,
+ "oxirgi_yangilik": 1798524511.2559185,
  "joylangan_sarlavhalar": [
-  "Richarlison departs Spurs to join Trabzonspor in £10m deal",
   "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
   "Liverpool favour Fajardo as new technical director",
   "The 100 best male footballers 2026: what we learned from the data",
@@ -740,7 +731,8 @@
   "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
   "Man Utd transfer stance could open door to Amad exit",
   "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-  "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa"
+  "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+  "Liverpool & Chelsea eye Carreras - Tuesday's gossip"
  ],
  "uzlar": {
   "362211": {
@@ -798,7 +790,8 @@
    "oynamagan:Andrea Pirlo:Paris Saint-Germain",
    "oynamagan:Harry Kane:Manchester United",
    "terma_gol:David Beckham",
-   "terma_gol:Viktor Gyökeres"
+   "terma_gol:Viktor Gyökeres",
+   "oynamagan:Ronaldinho:Chelsea"
   ],
   "wiki": {
    "Thierry Henry": {
