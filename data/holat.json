@@ -587,7 +587,9 @@
   "https://www.bbc.co.uk/sounds/play/p0pwhpmk": 1798538707.0469599,
   "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo": 1798541508.481716,
   "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o": 1798541509.7280717,
-  "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026": 1798541509.7280746
+  "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026": 1798541509.7280746,
+  "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o": 1798546722.8490412,
+  "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football": 1798546722.8490434
  },
  "navbat": [],
  "belgilar": {
@@ -686,7 +688,8 @@
   "kontent:viktorina2:2026-12-28": 1798474644.6900442,
   "ertalab:2026-12-29": 1798518768.0757358,
   "kontent:viktorina:2026-12-29": 1798524510.2324145,
-  "kontent:diagramma:2026-12-29": 1798535883.962037
+  "kontent:diagramma:2026-12-29": 1798535883.962037,
+  "kontent:taqqoslash:2026-12-29": 1798546719.0431132
  },
  "kun": {
   "2026-12-25": {
@@ -702,12 +705,11 @@
    "yangilik": 10
   },
   "2026-12-29": {
-   "yangilik": 4
+   "yangilik": 5
   }
  },
- "oxirgi_yangilik": 1798541510.218675,
+ "oxirgi_yangilik": 1798546723.2642355,
  "joylangan_sarlavhalar": [
-  "The 100 best male footballers 2026: what we learned from the data",
   "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
   "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
   "De Zerbi says Tottenham must spend in January to keep up with competition",
@@ -746,7 +748,8 @@
   "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
   "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
   "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-  "Konate on Liverpool exit and wanting to become best in the world"
+  "Konate on Liverpool exit and wanting to become best in the world",
+  "Pogba urges legends to stop 'killing' Man Utd in media"
  ],
  "uzlar": {
   "362211": {
@@ -787,7 +790,7 @@
  },
  "uz_skan": 1798518767.7566128,
  "kontent": {
-  "juft_i": 9,
+  "juft_i": 10,
   "yulduz_i": 8,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -2203,6 +2206,93 @@
      "jami_oyin": 318,
      "jami_gol": 150,
      "manba": "https://en.wikipedia.org/wiki/Viktor_Gy%C3%B6keres"
+    }
+   },
+   "Frank Lampard": {
+    "vaqt": 1798546719.2417095,
+    "k": {
+     "ism": "Frank Lampard",
+     "tugilgan": 1978,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "1995–2001",
+       "klub": "West Ham United",
+       "ijara": false,
+       "oyin": 148,
+       "gol": 24
+      },
+      {
+       "yillar": "1995–1996",
+       "klub": "Swansea City",
+       "ijara": true,
+       "oyin": 9,
+       "gol": 1
+      },
+      {
+       "yillar": "2001–2014",
+       "klub": "Chelsea",
+       "ijara": false,
+       "oyin": 429,
+       "gol": 147
+      },
+      {
+       "yillar": "2014–2015",
+       "klub": "Manchester City",
+       "ijara": false,
+       "oyin": 32,
+       "gol": 6
+      },
+      {
+       "yillar": "2015–2016",
+       "klub": "New York City FC",
+       "ijara": false,
+       "oyin": 29,
+       "gol": 15
+      }
+     ],
+     "terma": {
+      "yillar": "1999–2014",
+      "jamoa": "England",
+      "oyin": 106,
+      "gol": 29
+     },
+     "jami_oyin": 647,
+     "jami_gol": 193,
+     "manba": "https://en.wikipedia.org/wiki/Frank_Lampard"
+    }
+   },
+   "Cole Palmer": {
+    "vaqt": 1798546719.4258192,
+    "k": {
+     "ism": "Cole Palmer",
+     "tugilgan": 2002,
+     "pozitsiya": "Attacking midfielder, winger",
+     "klublar": [
+      {
+       "yillar": "2020–2023",
+       "klub": "Manchester City",
+       "ijara": false,
+       "oyin": 19,
+       "gol": 0
+      },
+      {
+       "yillar": "2023–",
+       "klub": "Chelsea",
+       "ijara": false,
+       "oyin": 113,
+       "gol": 51
+      }
+     ],
+     "terma": {
+      "yillar": "2023–",
+      "jamoa": "England",
+      "oyin": 14,
+      "gol": 2
+     },
+     "jami_oyin": 132,
+     "jami_gol": 51,
+     "manba": "https://en.wikipedia.org/wiki/Cole_Palmer"
     }
    }
   }
