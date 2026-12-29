@@ -568,9 +568,24 @@
   "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time": 1798482347.148308,
   "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest": 1798482347.14831,
   "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o": 1798487901.205038,
-  "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o": 1798487901.205041
+  "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o": 1798487901.205041,
+  "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league": 1798518777.170635,
+  "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk": 1798518777.170637,
+  "https://www.bbc.co.uk/sounds/play/p0pwgdry": 1798518777.170638,
+  "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview": 1798518777.1706388,
+  "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o": 1798518777.1706393,
+  "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more": 1798518777.1706398
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🔄 <b>Liverpul va Chelsi himoyachini kuzatmoqda</b>\n\nChelsi va Liverpul klublari Real Madrid chap qanot himoyachisi Alvaro Carrerasga qiziqish bildirmoqda. Shuningdek, Manchester Yunayted qanot futbolchisi Amad Diallo AC Milan va Atletiko Madrid e'tiboriga tushgan.\n\n#Liverpul #Chelsi #transfer",
+   "ball": 7,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+   "manba": "BBC Sport",
+   "vaqt": 1798488517.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -664,7 +679,8 @@
   "kontent:viktorina:2026-12-28": 1798439923.3034713,
   "kontent:diagramma:2026-12-28": 1798451118.1488512,
   "kontent:taqqoslash:2026-12-28": 1798459678.9384847,
-  "kontent:viktorina2:2026-12-28": 1798474644.6900442
+  "kontent:viktorina2:2026-12-28": 1798474644.6900442,
+  "ertalab:2026-12-29": 1798518768.0757358
  },
  "kun": {
   "2026-12-25": {
@@ -680,12 +696,11 @@
    "yangilik": 10
   },
   "2026-12-29": {
-   "yangilik": 0
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798482347.701903,
+ "oxirgi_yangilik": 1798518777.6618054,
  "joylangan_sarlavhalar": [
-  "Harry Kane and the gamble that paid off to make him the best in the world",
   "Richarlison departs Spurs to join Trabzonspor in £10m deal",
   "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
   "Liverpool favour Fajardo as new technical director",
@@ -724,7 +739,8 @@
   "Rashford raising United from the depths would be a fine redemption arc",
   "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
   "Man Utd transfer stance could open door to Amad exit",
-  "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
+  "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+  "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa"
  ],
  "uzlar": {
   "362211": {
@@ -763,7 +779,7 @@
    "jamoa": "Antverpen"
   }
  },
- "uz_skan": 1798439922.731117,
+ "uz_skan": 1798518767.7566128,
  "kontent": {
   "juft_i": 9,
   "yulduz_i": 7,
