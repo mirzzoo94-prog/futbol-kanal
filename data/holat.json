@@ -618,7 +618,18 @@
   "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o": 1798601724.0441437,
   "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo": 1798601724.0441442,
   "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo": 1798601724.0441446,
-  "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo": 1798601724.0441456
+  "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo": 1798601724.0441456,
+  "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights": 1798604978.5176632,
+  "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report": 1798604978.5176656,
+  "https://www.skysports.com/football/everton-vs-manchester-city/report/559617": 1798604978.5176663,
+  "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do": 1798604978.517667,
+  "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo": 1798604978.5176682,
+  "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/560774": 1798604978.5176694,
+  "https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights": 1798604978.5176702,
+  "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776": 1798604978.5176713,
+  "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779": 1798604978.5176718,
+  "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783": 1798604978.5176728,
+  "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report": 1798604978.5176735
  },
  "navbat": [
   {
@@ -652,6 +663,14 @@
    "sarlavha": "Marmoush scores but Tottenham held at home by Brighton",
    "manba": "BBC Sport",
    "vaqt": 1798583345.0
+  },
+  {
+   "post": "🤝 <b>Tottenxem o'z uyida ochko bo'lishdi</b>\n\nOmar Marmoush o'yin boshida mezbonlarni oldinga olib chiqqaniga qaramay, Brayton hujumchisi Charalampos Kostoulas javob to'pini kiritdi. Ikkinchi bo'limda Tottenxem ko'plab imkoniyatlardan foydalana olmadi va jamoalar durang o'ynadi.\n\n#Tottenxem #Brayton #APL",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+   "sarlavha": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+   "manba": "The Guardian",
+   "vaqt": 1798580521.0
   },
   {
    "post": "🗣 <b>Moyes muxlislarga ogohlantirish berdi</b>\n\nEverton bosh murabbiyi David Moyes so'nggi qoniqarsiz natijalardan norozi bo'lgan jamoa muxlislariga murojaat qildi. \"Ehtiyot bo'ling, nimani xohlayotganingizni o'ylab ish qiling\", dedi u klub ishqibozlariga qarab.\n\n#Everton #DavidMoyes #APL",
@@ -809,12 +828,11 @@
    "yangilik": 7
   },
   "2026-12-30": {
-   "yangilik": 1
+   "yangilik": 2
   }
  },
- "oxirgi_yangilik": 1798601724.379092,
+ "oxirgi_yangilik": 1798604979.0652306,
  "joylangan_sarlavhalar": [
-  "Lampard offers Alonso backing ahead of Chelsea reunion",
   "Alexander-Arnold linked with Bayern move - Saturday's gossip",
   "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
@@ -853,7 +871,8 @@
   "Pogba urges legends to stop 'killing' Man Utd in media",
   "Wesley Fofana apologises to Chelsea fans after being booed over interview",
   "Aluko likely to lead Ipswich in next two games",
-  "Spurs on the up but De Zerbi must fix obvious striker flaw"
+  "Spurs on the up but De Zerbi must fix obvious striker flaw",
+  "Manchester City drop Donnarumma then two points at improved Everton"
  ],
  "uzlar": {
   "362211": {
