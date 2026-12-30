@@ -629,17 +629,19 @@
   "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776": 1798604978.5176713,
   "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779": 1798604978.5176718,
   "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783": 1798604978.5176728,
-  "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report": 1798604978.5176735
+  "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report": 1798604978.5176735,
+  "https://www.skysports.com/football/live-blog/11095/13626530/wrexham-vs-blackburn-live-championship-match-updates-score-stream-and-free-highlights": 1798608285.3285365,
+  "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report": 1798608290.9910982,
+  "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623": 1798608290.9911008,
+  "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619": 1798608290.9911017,
+  "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784": 1798608290.9911025,
+  "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights": 1798608290.9911032,
+  "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o": 1798608290.991104,
+  "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo": 1798608290.991105,
+  "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo": 1798608290.9911058,
+  "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o": 1798608290.9911077
  },
  "navbat": [
-  {
-   "post": "klublari\n\n🧳 <b>Chelsi Fofonani sotishga tayyor</b>\n\nChelsi himoyachi Wesley Fofonani sotib yuborishga qarshi emas. Shuningdek, Manchester Yunayteddan Amad Diallo talabgir bo'lib turgan bo'lsa, Everton Espanyol hujumchisi Roberto Fernandezni o'z safiga qo'shib olish poygasida yetakchilik qilmoqda.\n\n#Chelsi #ManchesterYunayted #Transfer",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Chelsea open to selling Fofana - Wednesday's gossip",
-   "manba": "BBC Sport",
-   "vaqt": 1798583574.0
-  },
   {
    "post": "star\n\n⭐ <b>Arteta yosh iste'dod haqida gapirdi</b>\n\nArsenal bosh murabbiyi Mikel Arteta o'smir futbolchi Max Dowman haqida o'z fikrlarini bildirdi. \"U o'zgacha iste'dod va biz chempionlik unvonini saqlab qolish uchun undan foydalanishimiz kerak\", dedi Arteta.\n\n#Arsenal #Arteta #APL",
    "ball": 7,
@@ -703,6 +705,14 @@
    "sarlavha": "Everton left to rue missed chances in goalless draw against Man City",
    "manba": "BBC Sport",
    "vaqt": 1798585110.0
+  },
+  {
+   "post": "⚽ <b>Tottenxem ochko yo'qotdi</b>\n\nOmar Marmoush safdagi qaytishini gol bilan nishonladi, ammo keyinchalik qulay vaziyatdan foydalana olmadi. Tottenxem o'z uyida Brayton bilan 1:1 hisobida durang o'ynadi. O'yin oxirida Pedro Porro ham to'sinni poylab qoldi.\n\n#Tottenxem #Brayton #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+   "sarlavha": "Marmoush scores but wasteful Spurs draw with Brighton",
+   "manba": "Sky Sports",
+   "vaqt": 1798579800.0
   }
  ],
  "belgilar": {
@@ -828,12 +838,11 @@
    "yangilik": 7
   },
   "2026-12-30": {
-   "yangilik": 2
+   "yangilik": 3
   }
  },
- "oxirgi_yangilik": 1798604979.0652306,
+ "oxirgi_yangilik": 1798608291.427811,
  "joylangan_sarlavhalar": [
-  "Alexander-Arnold linked with Bayern move - Saturday's gossip",
   "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
   "Pochettino wants Man Utd players to ignore transfer rumours",
@@ -872,7 +881,8 @@
   "Wesley Fofana apologises to Chelsea fans after being booed over interview",
   "Aluko likely to lead Ipswich in next two games",
   "Spurs on the up but De Zerbi must fix obvious striker flaw",
-  "Manchester City drop Donnarumma then two points at improved Everton"
+  "Manchester City drop Donnarumma then two points at improved Everton",
+  "Chelsea open to selling Fofana - Wednesday's gossip"
  ],
  "uzlar": {
   "362211": {
