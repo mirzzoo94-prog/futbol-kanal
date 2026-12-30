@@ -656,7 +656,8 @@
   "https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city": 1798631571.268424,
   "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o": 1798631571.268426,
   "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o": 1798631571.2684264,
-  "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o": 1798631571.268427
+  "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o": 1798631571.268427,
+  "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o": 1798633788.035059
  },
  "navbat": [],
  "belgilar": {
@@ -768,7 +769,8 @@
   "uz_natija:401879192": 1798582119.592541,
   "ertalab:2026-12-30": 1798601716.1931493,
   "kontent:viktorina:2026-12-30": 1798611189.1299994,
-  "kontent:diagramma:2026-12-30": 1798621938.9522588
+  "kontent:diagramma:2026-12-30": 1798621938.9522588,
+  "kontent:taqqoslash:2026-12-30": 1798633785.5022264
  },
  "kun": {
   "2026-12-26": {
@@ -869,7 +871,7 @@
  },
  "uz_skan": 1798592510.9516137,
  "kontent": {
-  "juft_i": 10,
+  "juft_i": 11,
   "yulduz_i": 9,
   "viktorinalar": [
    "terma_gol:Michael Olise",
@@ -1041,7 +1043,7 @@
     }
    },
    "Wayne Rooney": {
-    "vaqt": 1797920491.3351564,
+    "vaqt": 1798633785.5623467,
     "k": {
      "ism": "Wayne Rooney",
      "tugilgan": 1985,
