@@ -644,17 +644,12 @@
   "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos": 1798615205.5119972,
   "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them": 1798618993.4097,
   "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno": 1798618993.4097018,
-  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out": 1798618993.409703
+  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out": 1798618993.409703,
+  "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil": 1798621969.8248475,
+  "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego": 1798621969.8248498,
+  "https://www.bbc.co.uk/sounds/play/p0pwm908": 1798621969.8248513
  },
  "navbat": [
-  {
-   "post": "🗣 <b>Moyes muxlislarga ogohlantirish berdi</b>\n\nEverton bosh murabbiyi David Moyes so'nggi qoniqarsiz natijalardan norozi bo'lgan jamoa muxlislariga murojaat qildi. \"Ehtiyot bo'ling, nimani xohlayotganingizni o'ylab ish qiling\", dedi u klub ishqibozlariga qarab.\n\n#Everton #DavidMoyes #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "'Be careful what you wish for' - Moyes warns fans",
-   "manba": "BBC Sport",
-   "vaqt": 1798588497.0
-  },
   {
    "post": "rumours\n\n🔄 <b>Stones uchun kurash boshlandi</b>\n\nMatbuot xabarlariga ko'ra, Everton va Manchester Yunayted klublari himoyachi Stones xizmatiga qiziqish bildirmoqda. Transfer oynasida bu nom atrofidagi mish-mishlar kuchayishi kutilmoqda.\n\n#Everton #ManchesterYunayted #Transfer",
    "ball": 6,
@@ -662,22 +657,6 @@
    "sarlavha": "Papers: Everton and Man Utd keen on Stones",
    "manba": "Sky Sports",
    "vaqt": 1798587540.0
-  },
-  {
-   "post": "⚡️ <b>Donnarumma zaxirada qoldi, Lids kuchli to'rtlikda</b>\n\nManchester Siti tarkibida o'zgarishlar yuz berib, Donnarumma zaxirada qoldirildi va jamoa ochko yo'qotdi. Shu bilan birga, Lids Xall Siti ustidan yirik 5-ulosli g'alaba qozonib, Premyer-liga kuchli to'rtligiga ko'tarildi.\n\n#ManchesterSiti #LeedsUnited #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Donnarumma dropped & Leeds move into top four",
-   "manba": "BBC Sport",
-   "vaqt": 1798585380.0
-  },
-  {
-   "post": "🤝 <b>Everton va Manchester Siti o'rtasida nursiz durang</b>\n\nPremyer-liga doirasidagi bahsda Geronimo Rulli debyut uchrashuvida o'z darvozasini dahlsiz saqlab qoldi. Manchester Siti darvozaboni Everton hujumchilarini hafsalasini pir qilib, uchrashuv golsiz yakunlanishini ta'minladi.\n\n#ManchesterSiti #Everton #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Everton left to rue missed chances in goalless draw against Man City",
-   "manba": "BBC Sport",
-   "vaqt": 1798585110.0
   }
  ],
  "belgilar": {
@@ -788,7 +767,8 @@
   "natija:401879192": 1798582118.9541101,
   "uz_natija:401879192": 1798582119.592541,
   "ertalab:2026-12-30": 1798601716.1931493,
-  "kontent:viktorina:2026-12-30": 1798611189.1299994
+  "kontent:viktorina:2026-12-30": 1798611189.1299994,
+  "kontent:diagramma:2026-12-30": 1798621938.9522588
  },
  "kun": {
   "2026-12-26": {
@@ -804,12 +784,11 @@
    "yangilik": 7
   },
   "2026-12-30": {
-   "yangilik": 6
+   "yangilik": 7
   }
  },
- "oxirgi_yangilik": 1798618993.9527287,
+ "oxirgi_yangilik": 1798621970.171519,
  "joylangan_sarlavhalar": [
-  "Garnacho wants to leave Villa in January - Emery",
   "Fulham thrashed by Brighton as fans turn on Arbeloa",
   "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
   "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
@@ -848,7 +827,8 @@
   "Chelsea open to selling Fofana - Wednesday's gossip",
   "Arsenal must use 'special talent' Dowman - Arteta",
   "Five-star Leeds thrash Hull to move into top four",
-  "Marmoush scores but Tottenham held at home by Brighton"
+  "Marmoush scores but Tottenham held at home by Brighton",
+  "'Be careful what you wish for' - Moyes warns fans"
  ],
  "uzlar": {
   "362211": {
@@ -890,7 +870,7 @@
  "uz_skan": 1798592510.9516137,
  "kontent": {
   "juft_i": 10,
-  "yulduz_i": 8,
+  "yulduz_i": 9,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
