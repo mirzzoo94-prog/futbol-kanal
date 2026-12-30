@@ -675,7 +675,12 @@
   "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live": 1798655731.9858205,
   "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621": 1798655731.9858215,
   "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615": 1798655731.9858222,
-  "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616": 1798655731.9858224
+  "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616": 1798655731.9858224,
+  "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo": 1798658908.20486,
+  "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates": 1798658908.2048633,
+  "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614": 1798658908.2048643,
+  "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo": 1798658908.2048652,
+  "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620": 1798658908.204866
  },
  "navbat": [],
  "belgilar": {
@@ -797,9 +802,6 @@
   "prevyu:401879189": 1798651201.6651227
  },
  "kun": {
-  "2026-12-26": {
-   "yangilik": 9
-  },
   "2026-12-27": {
    "yangilik": 14
   },
@@ -811,11 +813,13 @@
   },
   "2026-12-30": {
    "yangilik": 9
+  },
+  "2026-12-31": {
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798655732.4412582,
+ "oxirgi_yangilik": 1798658908.6102443,
  "joylangan_sarlavhalar": [
-  "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
   "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
   "Donnarumma needs to be taken out of Man City team - Rooney",
   "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
@@ -854,7 +858,8 @@
   "Marmoush scores but Tottenham held at home by Brighton",
   "'Be careful what you wish for' - Moyes warns fans",
   "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-  "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live"
+  "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+  "Man Utd to battle Bayern for Matanovic - Thursday's gossip"
  ],
  "uzlar": {
   "362211": {
