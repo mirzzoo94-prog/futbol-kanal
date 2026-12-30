@@ -643,14 +643,6 @@
  },
  "navbat": [
   {
-   "post": "star\n\n⭐ <b>Arteta yosh iste'dod haqida gapirdi</b>\n\nArsenal bosh murabbiyi Mikel Arteta o'smir futbolchi Max Dowman haqida o'z fikrlarini bildirdi. \"U o'zgacha iste'dod va biz chempionlik unvonini saqlab qolish uchun undan foydalanishimiz kerak\", dedi Arteta.\n\n#Arsenal #Arteta #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Arsenal must use 'special talent' Dowman - Arteta",
-   "manba": "BBC Sport",
-   "vaqt": 1798583511.0
-  },
-  {
    "post": "win\n\n🔥 <b>Lids Xall Sitini 5 ta gol bilan tormozladi</b>\n\nLids Yunayted safarda Xall Sitining o'z uyidagi mag'lubiyatsiz seriyasiga chek qo'ydi. Maydonda to'liq ustunlik qilgan mehmonlar 5-0 hisobida g'alaba qozonib, Premyer-liga kuchli to'rtligiga kirib oldi.\n\n#LeedsUnited #HullCity #APL",
    "ball": 7,
    "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
@@ -822,7 +814,8 @@
   "natija:401879186": 1798579291.3968651,
   "natija:401879192": 1798582118.9541101,
   "uz_natija:401879192": 1798582119.592541,
-  "ertalab:2026-12-30": 1798601716.1931493
+  "ertalab:2026-12-30": 1798601716.1931493,
+  "kontent:viktorina:2026-12-30": 1798611189.1299994
  },
  "kun": {
   "2026-12-26": {
@@ -838,12 +831,11 @@
    "yangilik": 7
   },
   "2026-12-30": {
-   "yangilik": 3
+   "yangilik": 4
   }
  },
- "oxirgi_yangilik": 1798608291.427811,
+ "oxirgi_yangilik": 1798611190.9768698,
  "joylangan_sarlavhalar": [
-  "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
   "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
   "Pochettino wants Man Utd players to ignore transfer rumours",
   "Garnacho wants to leave Villa in January - Emery",
@@ -882,7 +874,8 @@
   "Aluko likely to lead Ipswich in next two games",
   "Spurs on the up but De Zerbi must fix obvious striker flaw",
   "Manchester City drop Donnarumma then two points at improved Everton",
-  "Chelsea open to selling Fofana - Wednesday's gossip"
+  "Chelsea open to selling Fofana - Wednesday's gossip",
+  "Arsenal must use 'special talent' Dowman - Arteta"
  ],
  "uzlar": {
   "362211": {
@@ -942,7 +935,8 @@
    "terma_gol:David Beckham",
    "terma_gol:Viktor Gyökeres",
    "oynamagan:Ronaldinho:Chelsea",
-   "terma_gol:Erling Haaland"
+   "terma_gol:Erling Haaland",
+   "yil:Andrés Iniesta:Barcelona"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -2427,6 +2421,46 @@
      "jami_oyin": 132,
      "jami_gol": 51,
      "manba": "https://en.wikipedia.org/wiki/Cole_Palmer"
+    }
+   },
+   "Andrés Iniesta": {
+    "vaqt": 1798611189.3456733,
+    "k": {
+     "ism": "Andrés Iniesta",
+     "tugilgan": 1984,
+     "pozitsiya": "Midfielder",
+     "klublar": [
+      {
+       "yillar": "2002–2018",
+       "klub": "Barcelona",
+       "ijara": false,
+       "oyin": 442,
+       "gol": 35
+      },
+      {
+       "yillar": "2018–2023",
+       "klub": "Vissel Kobe",
+       "ijara": false,
+       "oyin": 114,
+       "gol": 21
+      },
+      {
+       "yillar": "2023–2024",
+       "klub": "Emirates",
+       "ijara": false,
+       "oyin": 20,
+       "gol": 5
+      }
+     ],
+     "terma": {
+      "yillar": "2006–2018",
+      "jamoa": "Spain",
+      "oyin": 131,
+      "gol": 13
+     },
+     "jami_oyin": 576,
+     "jami_gol": 61,
+     "manba": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
     }
    }
   }
