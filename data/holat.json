@@ -641,25 +641,12 @@
   "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo": 1798608290.9911058,
   "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o": 1798608290.9911077,
   "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o": 1798615205.511995,
-  "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos": 1798615205.5119972
+  "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos": 1798615205.5119972,
+  "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them": 1798618993.4097,
+  "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno": 1798618993.4097018,
+  "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out": 1798618993.409703
  },
  "navbat": [
-  {
-   "post": "goal\n\n⚽ <b>Marmoush gol urdi, ammo Tottenxem g'alabani saqlab qolaolmadi</b>\n\nOmar Marmoush murabbiyi Roberto De Zerbi tanqidlariga javoban Tottenxem safida gol urishga erishdi. Shunga qaramay, bu jamoaga g'alaba keltirmadi va o'z uyida Brayton bilan 1-1 hisobida durang o'ynadi.\n\n#Tottenxem #Brayton #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Marmoush scores but Tottenham held at home by Brighton",
-   "manba": "BBC Sport",
-   "vaqt": 1798583345.0
-  },
-  {
-   "post": "🤝 <b>Tottenxem o'z uyida ochko bo'lishdi</b>\n\nOmar Marmoush o'yin boshida mezbonlarni oldinga olib chiqqaniga qaramay, Brayton hujumchisi Charalampos Kostoulas javob to'pini kiritdi. Ikkinchi bo'limda Tottenxem ko'plab imkoniyatlardan foydalana olmadi va jamoalar durang o'ynadi.\n\n#Tottenxem #Brayton #APL",
-   "ball": 7,
-   "link": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
-   "sarlavha": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-   "manba": "The Guardian",
-   "vaqt": 1798580521.0
-  },
   {
    "post": "🗣 <b>Moyes muxlislarga ogohlantirish berdi</b>\n\nEverton bosh murabbiyi David Moyes so'nggi qoniqarsiz natijalardan norozi bo'lgan jamoa muxlislariga murojaat qildi. \"Ehtiyot bo'ling, nimani xohlayotganingizni o'ylab ish qiling\", dedi u klub ishqibozlariga qarab.\n\n#Everton #DavidMoyes #APL",
    "ball": 6,
@@ -691,14 +678,6 @@
    "sarlavha": "Everton left to rue missed chances in goalless draw against Man City",
    "manba": "BBC Sport",
    "vaqt": 1798585110.0
-  },
-  {
-   "post": "⚽ <b>Tottenxem ochko yo'qotdi</b>\n\nOmar Marmoush safdagi qaytishini gol bilan nishonladi, ammo keyinchalik qulay vaziyatdan foydalana olmadi. Tottenxem o'z uyida Brayton bilan 1:1 hisobida durang o'ynadi. O'yin oxirida Pedro Porro ham to'sinni poylab qoldi.\n\n#Tottenxem #Brayton #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
-   "sarlavha": "Marmoush scores but wasteful Spurs draw with Brighton",
-   "manba": "Sky Sports",
-   "vaqt": 1798579800.0
   }
  ],
  "belgilar": {
@@ -825,12 +804,11 @@
    "yangilik": 7
   },
   "2026-12-30": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798615205.9832633,
+ "oxirgi_yangilik": 1798618993.9527287,
  "joylangan_sarlavhalar": [
-  "Pochettino wants Man Utd players to ignore transfer rumours",
   "Garnacho wants to leave Villa in January - Emery",
   "Fulham thrashed by Brighton as fans turn on Arbeloa",
   "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
@@ -869,7 +847,8 @@
   "Manchester City drop Donnarumma then two points at improved Everton",
   "Chelsea open to selling Fofana - Wednesday's gossip",
   "Arsenal must use 'special talent' Dowman - Arteta",
-  "Five-star Leeds thrash Hull to move into top four"
+  "Five-star Leeds thrash Hull to move into top four",
+  "Marmoush scores but Tottenham held at home by Brighton"
  ],
  "uzlar": {
   "362211": {
