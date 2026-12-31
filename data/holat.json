@@ -704,17 +704,21 @@
   "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo": 1798691542.0696125,
   "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no": 1798691542.0696132,
   "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo": 1798691542.0696142,
-  "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren": 1798691542.069615
+  "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren": 1798691542.069615,
+  "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro": 1798694938.6806512,
+  "https://www.bbc.co.uk/sport/football/videos/ckreg111019po": 1798694938.6806543,
+  "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o": 1798694938.6806557,
+  "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report": 1798694938.680657,
+  "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report": 1798694938.6806574,
+  "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614": 1798694938.6806586,
+  "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620": 1798694938.6806598,
+  "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report": 1798694938.6806607,
+  "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report": 1798694938.6806617,
+  "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report": 1798694938.6806626,
+  "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report": 1798694938.6806643,
+  "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report": 1798694938.6806648
  },
  "navbat": [
-  {
-   "post": "🔥 <b>Liverpul mezhmonda 5 ta gol urdi</b>\n\nLiverpul Aston Villa qarshi o'yinda 0-2 hisobidan ajoyib kambek amalga oshirib, 5-2 hisobida g'alaba qozondi. Mezbonlar safida Tatyron Mings birinchi bo'limda qizil kartochka olib maydonni tark etdi.\n\n#Liverpul #AstonVilla #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Liverpool score five as they fight back to beat 10-man Villa",
-   "manba": "BBC Sport",
-   "vaqt": 1798672231.0
-  },
   {
    "post": "🗣 <b>Maurisio Pochettino: \"Men juda xursandman\"</b>\n\nMaurisio Pochettino Manchester Yunaytedning APL doirasida Sanderland ustidan qozonilgan 2-0 hisobidagi g'alabasidan so'ng jamoaning ketma-ket g'alabalaridan mamnunligini bildirdi: \"Men juda xursandman\".\n\n#ManUtd #Pochettino #APL",
    "ball": 7,
@@ -730,6 +734,22 @@
    "sarlavha": "Rogers scores stunner as Chelsea add to Ipswich's woes",
    "manba": "BBC Sport",
    "vaqt": 1798670212.0
+  },
+  {
+   "post": "🔴 <b>Arsenal Fulyamni mag'lub etib peshqadamlikni mustahkamladi</b>\n\nArsenal safarda Fulyamni 2-1 hisobida mag'lub etib, Premer-ligadagi peshqadamligini olti ochkoga oshirdi. Fulham esa o'z uyida ketma-ket to'rtinchi mag'lubiyatini qabul qilib oldi.\n\n#Arsenal #Fulham #APL",
+   "ball": 7,
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Arsenal extend lead at the top after fighting back to beat Fulham",
+   "manba": "BBC Sport",
+   "vaqt": 1798669729.0
+  },
+  {
+   "post": "🔴 <b>Liverpul Villa Parkda ajoyib kambek qayd etdi</b>\n\nLiverpul mehmonda Aston Villaga qarshi o'yinda 0-2 hisobidan keyin ulkan kambek amalga oshirib, raqibini 5-2 hisobida taslim etdi. Ushbu g'alaba Aston Villaning 16 o'yinlik mag'lubiyatsiz seriyasiga chek qo'ydi.\n\n#Liverpool #AstonVilla #APL",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+   "sarlavha": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+   "manba": "The Guardian",
+   "vaqt": 1798669511.0
   },
   {
    "post": "🔴 <b>Manchester Yunaytedning qishki rejalari</b>\n\nMarcus Rashfordning so'nggi vaqtlardagi o'yini uning atrofidagi muhitni o'zgartirdi. Uning Manchester Yunaytedda qolish-qolmasligi klubning yanvar oyidagi transfer strategiyasini belgilab beradi.\n\n#ManchesterYunayted #Rashford #APL",
@@ -794,6 +814,14 @@
    "sarlavha": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
    "manba": "BBC Sport",
    "vaqt": 1798669988.0
+  },
+  {
+   "post": "🔵 <b>Chelsi Ipsvich ustidan yirik g'alabaga erishdi</b>\n\nChelsi dekabr oyidagi muvaffaqiyatli o'yinlarini Ipsvich ustidan qozonilgan 4-0 hisobidagi yirik g'alaba bilan yakunladi. Mehmonda qo'lga kiritilgan bu uch ochko jamoaning mavsumdagi holatini yaxshiladi.\n\n#Chelsea #Ipswich #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+   "sarlavha": "Chelsea rampage past managerless Ipswich",
+   "manba": "Sky Sports",
+   "vaqt": 1798668900.0
   }
  ],
  "belgilar": {
@@ -954,12 +982,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 3
+   "yangilik": 4
   }
  },
- "oxirgi_yangilik": 1798691542.6517868,
+ "oxirgi_yangilik": 1798694939.0223494,
  "joylangan_sarlavhalar": [
-  "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
   "Doku spares Donnarumma's blushes as Man City beat Newcastle",
   "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
   "Man Utd and Barcelona eye Mateta - Sunday's gossip",
@@ -998,7 +1025,8 @@
   "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
   "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
   "A sliding doors moment - so will the real Liverpool now stand up?",
-  "Man Utd beat Sunderland for back-to-back wins"
+  "Man Utd beat Sunderland for back-to-back wins",
+  "Liverpool score five as they fight back to beat 10-man Villa"
  ],
  "uzlar": {
   "362211": {
