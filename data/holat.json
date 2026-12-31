@@ -736,30 +736,6 @@
  },
  "navbat": [
   {
-   "post": "⚽️ <b>Chelsi Ipswich shlyuzini taslim etdi</b>\n\nChelsi safarda Ipswich Taun darvozasiga javobsiz 4 ta gol urdi. Uchrashuvdagi eng chiroyli gollardan birini Morgan Rogers o'z hisobiga yozdirib qo'ydi, mag'lubiyatdan so'ng mezbonlar turnir jadvalining so'nggi o'rnida qoldi.\n\n#Chelsi #Ipswich #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-   "manba": "BBC Sport",
-   "vaqt": 1798670212.0
-  },
-  {
-   "post": "🔴 <b>Arsenal Fulyamni mag'lub etib peshqadamlikni mustahkamladi</b>\n\nArsenal safarda Fulyamni 2-1 hisobida mag'lub etib, Premer-ligadagi peshqadamligini olti ochkoga oshirdi. Fulham esa o'z uyida ketma-ket to'rtinchi mag'lubiyatini qabul qilib oldi.\n\n#Arsenal #Fulham #APL",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Arsenal extend lead at the top after fighting back to beat Fulham",
-   "manba": "BBC Sport",
-   "vaqt": 1798669729.0
-  },
-  {
-   "post": "🔴 <b>Manchester Yunaytedning qishki rejalari</b>\n\nMarcus Rashfordning so'nggi vaqtlardagi o'yini uning atrofidagi muhitni o'zgartirdi. Uning Manchester Yunaytedda qolish-qolmasligi klubning yanvar oyidagi transfer strategiyasini belgilab beradi.\n\n#ManchesterYunayted #Rashford #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Why Man Utd's January agenda hangs on Rashford's future",
-   "manba": "BBC Sport",
-   "vaqt": 1798675729.0
-  },
-  {
    "post": "🔴 <b>Alisson va Nyoni Liverpulni g'alabaga yetakladi</b>\n\nEkspertlar Alissonning taslim bo'lmaslik ruhiyatini va Trey Nyonining maydonda tez o'rganish qobiliyatini alohida ta'kidlashdi. Ikki futbolchi Liverpulga Villa Parkda ikki gol farqidan keyin 5-2 hisobida g'alaba qozonishga yordam berdi.\n\n#Liverpul #Alisson #APL",
    "ball": 6,
    "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
@@ -798,22 +774,6 @@
    "sarlavha": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
    "manba": "Sky Sports",
    "vaqt": 1798672800.0
-  },
-  {
-   "post": "⚡️ <b>Nottinghem Forest iroda ko'rsatdi</b>\n\nNottinghem Forest Nyukaslga qarshi o'z maydonidagi bahsda 0-2 hisobidan <i>kamchilikni</i> yo'qqa chiqarib, durang natijani saqlab qoldi. To'rtta gol kiritilgan shiddatli uchrashuv muxlislarga boy taassurot qoldirdi.\n\n#NottinghemForest #Nyukasl #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Nottingham Forest fight back to snatch draw against Newcastle",
-   "manba": "BBC Sport",
-   "vaqt": 1798670539.0
-  },
-  {
-   "post": "🎯 <b>Bornmut g'alabe keltirgan seriyaga nuqta qo'ydi</b>\n\nDavid Brooks 12 oylik tanaffusdan keyin APLdagi ilk golini kiritib, Bornmutga Kristal Pelas ustidan 2-0 hisobida zafar quchishga yordam berdi. Bu natija jamoaning barcha musobaqalardagi yetti o'yinlik g'alabasiz seriyasiga yakun yasadi.\n\n#Bornmut #KristalPelas #APL",
-   "ball": 6,
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-   "manba": "BBC Sport",
-   "vaqt": 1798669988.0
   }
  ],
  "belgilar": {
@@ -959,7 +919,8 @@
   "gol:401879194:Florian Wirtz:89'": 1798668629.8005757,
   "natija:401879194": 1798669112.9236703,
   "ertalab:2026-12-31": 1798688296.5733523,
-  "kontent:viktorina:2026-12-31": 1798697984.898767
+  "kontent:viktorina:2026-12-31": 1798697984.898767,
+  "kontent:diagramma:2026-12-31": 1798708355.6484578
  },
  "kun": {
   "2026-12-27": {
@@ -975,12 +936,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 7
+   "yangilik": 8
   }
  },
- "oxirgi_yangilik": 1798705698.4552534,
+ "oxirgi_yangilik": 1798708359.402801,
  "joylangan_sarlavhalar": [
-  "Hinshelwood stars as Brighton dominate struggling Fulham",
   "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
   "Joao Pedro hat-trick guides Chelsea to win at Coventry",
@@ -1019,7 +979,8 @@
   "Liverpool score five as they fight back to beat 10-man Villa",
   "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
   "January transfer window 2027: what every Premier League club wants",
-  "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United"
+  "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+  "Why Man Utd's January agenda hangs on Rashford's future"
  ],
  "uzlar": {
   "362211": {
@@ -1061,7 +1022,7 @@
  "uz_skan": 1798670432.0794866,
  "kontent": {
   "juft_i": 11,
-  "yulduz_i": 9,
+  "yulduz_i": 10,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
