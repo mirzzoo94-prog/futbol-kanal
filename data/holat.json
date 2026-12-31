@@ -740,18 +740,10 @@
   "https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side": 1798711069.9536777,
   "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo": 1798713621.565857,
   "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit": 1798713621.5658598,
-  "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident": 1798713621.5658605
+  "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident": 1798713621.5658605,
+  "https://www.bbc.co.uk/sport/articles/cxddd927jg13o": 1798716532.009204
  },
- "navbat": [
-  {
-   "post": "🔴 <b>Arteta Myles Lewis-Skelly'ni sotib yubormoqchi emas</b>\n\nMikel Arteta Myles Lewis-Skelly'ni sotish niyati yo'qligini qat'iy aytdi. Bosh murabbiy uni so'nggi uchta o'yin qaydnomasiga kiritmagan bo'lsada, futbolchi uning rejalaridan o'rin olganini ta'kidladi.\n\n#Arsenal #Arteta #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-   "sarlavha": "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
-   "manba": "Sky Sports",
-   "vaqt": 1798709100.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -912,12 +904,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 10
+   "yangilik": 11
   }
  },
- "oxirgi_yangilik": 1798713621.9966125,
+ "oxirgi_yangilik": 1798716532.4116385,
  "joylangan_sarlavhalar": [
-  "Joao Pedro hat-trick guides Chelsea to win at Coventry",
   "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
   "Alonso says Joao Pedro among world's best strikers and gives injury update",
   "Rashford scores as Man Utd win to move out of drop zone",
@@ -956,7 +947,8 @@
   "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
   "Why Man Utd's January agenda hangs on Rashford's future",
   "Carra still concerned about Liverpool despite Villa recovery",
-  "Maguire penalty award at Arsenal was incorrect - panel"
+  "Maguire penalty award at Arsenal was incorrect - panel",
+  "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal"
  ],
  "uzlar": {
   "362211": {
