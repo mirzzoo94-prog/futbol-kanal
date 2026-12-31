@@ -680,9 +680,62 @@
   "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates": 1798658908.2048633,
   "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614": 1798658908.2048643,
   "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo": 1798658908.2048652,
-  "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620": 1798658908.204866
+  "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620": 1798658908.204866,
+  "https://www.skysports.com/football/news/11095/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man": 1798688297.8197906,
+  "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo": 1798688301.5357187,
+  "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo": 1798688301.5357306,
+  "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo": 1798688301.5357316,
+  "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo": 1798688301.5357318,
+  "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo": 1798688301.535733,
+  "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o": 1798688301.5357335,
+  "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo": 1798688301.535734,
+  "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo": 1798688301.5357344,
+  "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo": 1798688301.5357351,
+  "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo": 1798688301.5357356,
+  "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro": 1798688301.535736
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🔴 <b>Manchester Yunaytedning qishki rejalari</b>\n\nMarcus Rashfordning so'nggi vaqtlardagi o'yini uning atrofidagi muhitni o'zgartirdi. Uning Manchester Yunaytedda qolish-qolmasligi klubning yanvar oyidagi transfer strategiyasini belgilab beradi.\n\n#ManchesterYunayted #Rashford #APL",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Why Man Utd's January agenda hangs on Rashford's future",
+   "manba": "BBC Sport",
+   "vaqt": 1798675729.0
+  },
+  {
+   "post": "🔴 <b>Alisson va Nyoni Liverpulni g'alabaga yetakladi</b>\n\nEkspertlar Alissonning taslim bo'lmaslik ruhiyatini va Trey Nyonining maydonda tez o'rganish qobiliyatini alohida ta'kidlashdi. Ikki futbolchi Liverpulga Villa Parkda ikki gol farqidan keyin 5-2 hisobida g'alaba qozonishga yordam berdi.\n\n#Liverpul #Alisson #APL",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+   "manba": "BBC Sport",
+   "vaqt": 1798675166.0
+  },
+  {
+   "post": "🗣 <b>Manchester Yunayted Pochettino uslubida o'ynay boshladi</b>\n\nEkspert Joe Hart Manchester Yunayted Maurisio Pochettinoning o'yin uslubini tatbiq eta boshlaganiga iwonmoqda. U jamoaning Sunderland ustidan qozonilgan 2-0 hisobidagi g'alabada yugurish va pressingini alohida ta'kidladi.\n\n#ManchesterYunayted #Pochettino #APL",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Man Utd starting to play like a Pochettino team - Hart",
+   "manba": "BBC Sport",
+   "vaqt": 1798674978.0
+  },
+  {
+   "post": "⚪️ <b>Arteta Lewis-Skelly haqida gapirdi</b>\n\nMikel Arteta Myles Lewis-Skellyni o'yin qaydnomasidan chetda qoldirish \"juda og'riqli\" bo'lganini, lekin u o'zi \"sevadigan\" futbolchi ekanligini aytdi.\n\n#Arsenal #Arteta #APL",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+   "manba": "BBC Sport",
+   "vaqt": 1798674338.0
+  },
+  {
+   "post": "⚪️ <b>Emery VAR qaroridan norozi</b>\n\nAston Villa bosh murabbiyi Unai Emery Liverpulga qarshi kechgan 5-2 hisobidagi mag'lubiyatning birinchi yarmida Tyrone Mings qizil kartochka olgan vaziyatda VARning rolidan nolidi. \"Men qo'shilmayman\", - dedi u.\n\n#AstonVilla #Emery #APL",
+   "ball": 6,
+   "link": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "'I don't agree' - VAR frustrates Emery after Mings red card",
+   "manba": "BBC Sport",
+   "vaqt": 1798673570.0
+  }
+ ],
  "belgilar": {
   "gol:401879204:Christos Tzolis:7'": 1797852852.3933606,
   "gol:401879204:Piero Hincapié:32'": 1797852852.3933632,
@@ -824,7 +877,8 @@
   "natija:401879189": 1798668448.7518995,
   "gol:401879194:Lewis Koumas:87'": 1798668569.331102,
   "gol:401879194:Florian Wirtz:89'": 1798668629.8005757,
-  "natija:401879194": 1798669112.9236703
+  "natija:401879194": 1798669112.9236703,
+  "ertalab:2026-12-31": 1798688296.5733523
  },
  "kun": {
   "2026-12-27": {
@@ -840,12 +894,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 1
+   "yangilik": 2
   }
  },
- "oxirgi_yangilik": 1798658908.6102443,
+ "oxirgi_yangilik": 1798688301.927469,
  "joylangan_sarlavhalar": [
-  "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
   "Donnarumma needs to be taken out of Man City team - Rooney",
   "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
   "Doku spares Donnarumma's blushes as Man City beat Newcastle",
@@ -884,7 +937,8 @@
   "'Be careful what you wish for' - Moyes warns fans",
   "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
   "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-  "Man Utd to battle Bayern for Matanovic - Thursday's gossip"
+  "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+  "A sliding doors moment - so will the real Liverpool now stand up?"
  ],
  "uzlar": {
   "362211": {
