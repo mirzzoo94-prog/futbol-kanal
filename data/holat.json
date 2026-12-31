@@ -1,10 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do": 1797880508.6564565,
-  "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates": 1797880508.65646,
-  "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two": 1797880508.6564612,
-  "https://www.skysports.com/football/chelsea-vs-aston-villa/live/559598": 1797880508.6564617,
-  "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo": 1797880508.6564624,
   "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league": 1797882797.3320315,
   "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1797909260.3818135,
   "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o": 1797909287.6846204,
@@ -642,17 +637,10 @@
   "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause": 1798740829.3723137,
   "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream": 1798740829.3723164,
   "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o": 1798740829.372317,
-  "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": 1798743404.0304813
+  "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings": 1798743404.0304813,
+  "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no": 1798745555.4254334
  },
  "navbat": [
-  {
-   "post": "⚪️ <b>Real Madrid JJ Gabriel transferini kelishib oldi</b>\n\nReal Madrid Manchester Yunaytedning 16 yoshli iqtidorli hujumchisi JJ Gabriel bilan 3 yillik shartnoma borasida kelishuvga erishdi.",
-   "ball": 9,
-   "link": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-   "sarlavha": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-   "manba": "Sky Sports",
-   "vaqt": 1798733640.0
-  },
   {
    "post": "🔥 <b>JJ Gabriel Real Madrid safiga qo'shildi</b>\n\nManchester United akademiyasi tarbiyalanuvchisi bo'lgan 16 yoshli hujumchi sentabr oyida klubni tark etgandi. Madridliklar <b>Real Madrid</b> akademiyasiga o'tgan futbolchi transferini rasman tasdiqladi. Manchester United FIFA qoidalaridagi £300,000 kompensatsiyadan ko'proq mablag' olish bo'yicha kelishuvga erishdi.\n\n#transfer #RealMadrid #ManchesterUnited",
    "ball": 7,
@@ -804,9 +792,6 @@
   "kontent:viktorina2:2026-12-31": 1798733386.1725478
  },
  "kun": {
-  "2026-12-27": {
-   "yangilik": 14
-  },
   "2026-12-28": {
    "yangilik": 10
   },
@@ -818,11 +803,13 @@
   },
   "2026-12-31": {
    "yangilik": 14
+  },
+  "2027-01-01": {
+   "yangilik": 1
   }
  },
- "oxirgi_yangilik": 1798724849.4769754,
+ "oxirgi_yangilik": 1798745555.8047101,
  "joylangan_sarlavhalar": [
-  "Pochettino 'so happy' with win over Forest",
   "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
   "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
   "Keane: 'Complacent' Arsenal slacking and giving teams hope",
@@ -861,7 +848,8 @@
   "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
   "Arsenal's Dowman signs first professional contract",
   "Dowman signs first professional Arsenal contract after turning 17",
-  "Man Utd have clicked under Pochettino - Mainoo"
+  "Man Utd have clicked under Pochettino - Mainoo",
+  "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel"
  ],
  "uzlar": {
   "362211": {
