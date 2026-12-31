@@ -1,20 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/iplayer/episode/m0035lxg": 1797855359.9150631,
-  "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo": 1797855359.915067,
-  "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club": 1797855359.915088,
-  "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o": 1797855362.2947793,
-  "https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates": 1797855362.294782,
-  "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more": 1797855362.2947826,
-  "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026": 1797855362.2947836,
-  "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea": 1797855362.2947843,
-  "https://www.bbc.co.uk/sounds/play/p0pv9prx": 1797855362.2947848,
-  "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson": 1797855362.2947853,
-  "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo": 1797855362.2947862,
-  "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro": 1797855362.2947872,
-  "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o": 1797855362.2947886,
-  "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action": 1797855362.2947896,
-  "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours": 1797855538.2430618,
   "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo": 1797857641.8971627,
   "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson": 1797857641.8971648,
   "https://www.skysports.com/football/news/11095/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around": 1797857641.897166,
@@ -616,12 +601,57 @@
   "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident": 1798713621.5658605,
   "https://www.bbc.co.uk/sport/articles/cxddd927jg13o": 1798716532.009204,
   "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo": 1798718636.7740147,
-  "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics": 1798718636.774018
+  "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics": 1798718636.774018,
+  "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo": 1798721582.1968715,
+  "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo": 1798721582.196873,
+  "https://www.bbc.co.uk/sport/football/articles/cmj4jr2vgx0ko": 1798721582.196874,
+  "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo": 1798721582.1968749,
+  "https://www.bbc.co.uk/sport/football/articles/c6y4z21xelk4o": 1798721582.1968756,
+  "https://www.bbc.co.uk/sport/articles/cx2z7rjn2p2o": 1798721582.1968763,
+  "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo": 1798721582.1968772,
+  "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o": 1798721582.1968777,
+  "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo": 1798721582.1968787,
+  "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go": 1798721582.1968794,
+  "https://www.bbc.co.uk/sport/football/articles/cm4gn8pneklxo": 1798721582.1968799,
+  "https://www.bbc.co.uk/bitesize/articles/z3p4g2p": 1798721582.1968808,
+  "https://www.bbc.co.uk/bitesize/articles/zbhcb7h": 1798721582.1968813,
+  "https://www.bbc.co.uk/bitesize/articles/zyv846f": 1798721582.196882,
+  "https://www.bbc.co.uk/bitesize/articles/z84w9ty": 1798721582.1968825,
+  "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o": 1798721582.1968863,
+  "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026": 1798721582.196904,
+  "https://www.theguardian.com/football/2026/dec/11/alexia-putellas-top-100-female-footballers-for-2026-interview": 1798721582.1969044,
+  "https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up": 1798721582.1969073,
+  "https://www.theguardian.com/football/2022/mar/22/sign-up-for-our-new-womens-football-newsletter-moving-the-goalposts": 1798721582.1969075,
+  "https://www.theguardian.com/sport/2017/may/15/the-recap-sign-up-for-the-best-of-the-guardians-sport-coverage": 1798721582.1969085,
+  "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos": 1798721582.1969097,
+  "https://www.theguardian.com/football/ng-interactive/2026/oct/06/next-generation-2026-60-of-the-best-young-talents-in-world-football": 1798721582.196914,
+  "https://www.theguardian.com/football/ng-interactive/2026/oct/05/next-generation-2026-20-of-the-best-talents-at-premier-league-clubs": 1798721582.1969144,
+  "https://www.theguardian.com/football/2026/sep/30/next-generation-2021-why-slow-and-steady-sometimes-wins-the-race": 1798721582.1969147,
+  "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026": 1798721582.1969178,
+  "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps": 1798721582.1969185,
+  "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge": 1798721582.196919,
+  "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798721587.2533894,
+  "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798721587.2533913,
+  "https://www.skysports.com/football/news/11095/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india": 1798721587.2533922,
+  "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video": 1798721587.2533934,
+  "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o": 1798721587.2533941,
+  "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17": 1798721587.2533953,
+  "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears": 1798721587.2533963,
+  "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal": 1798721587.2533972,
+  "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798721587.2533984,
+  "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions": 1798721587.2533996
  },
- "navbat": [],
+ "navbat": [
+  {
+   "post": "🔴 <b>Mainoo jamoadagi o'zgarishlar haqida gapirdi</b>\n\nManchester Yunayted futbolchisi Kobbie Mainoo bosh murabbiy Mauricio Pochettino usullari jamoada o'z samarasini berayotganini va o'yinlar ijobiy tomonga o'zgarganini ta'kidladi.\n\n\"Mauricio Pochettino usullari nihoyat o'z ta'sirini ko'rsatila boshladi\", dedi Mainoo.\n\n#ManchesterYunayted #Pochettino #Mainoo",
+   "ball": 7,
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+   "sarlavha": "Man Utd have clicked under Pochettino - Mainoo",
+   "manba": "BBC Sport",
+   "vaqt": 1798718437.0
+  }
+ ],
  "belgilar": {
-  "uz_natija:401888215": 1797855358.0245683,
-  "kontent:taqqoslash:2026-12-21": 1797855358.0246398,
   "kontent:viktorina2:2026-12-21": 1797868377.2694228,
   "prevyu:401879202": 1797873384.5394595,
   "gol:401879202:Alysson:9'": 1797884758.797847,
@@ -761,12 +791,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 12
+   "yangilik": 13
   }
  },
- "oxirgi_yangilik": 1798718637.1063635,
+ "oxirgi_yangilik": 1798721587.6325736,
  "joylangan_sarlavhalar": [
-  "Alonso says Joao Pedro among world's best strikers and gives injury update",
   "Rashford scores as Man Utd win to move out of drop zone",
   "Pochettino 'so happy' with win over Forest",
   "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
@@ -805,7 +834,8 @@
   "Carra still concerned about Liverpool despite Villa recovery",
   "Maguire penalty award at Arsenal was incorrect - panel",
   "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
-  "Arsenal's Dowman signs first professional contract"
+  "Arsenal's Dowman signs first professional contract",
+  "Dowman signs first professional Arsenal contract after turning 17"
  ],
  "uzlar": {
   "362211": {
