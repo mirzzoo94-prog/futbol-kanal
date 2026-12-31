@@ -729,17 +729,12 @@
   "https://www.skysports.com/watch/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool": 1798697988.4265337,
   "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants": 1798702524.1003873,
   "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o": 1798702524.1003904,
-  "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland": 1798702524.1003916
+  "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland": 1798702524.1003916,
+  "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo": 1798705698.0742702,
+  "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz": 1798705698.0742722,
+  "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo": 1798705698.0742733
  },
  "navbat": [
-  {
-   "post": "🔥 <b>Bruno Fernandes: Rashford har doim quvonch bilan o'ynaydi</b>\n\nManchester Yunayted <b>Sunderland</b> ustidan 2:0 hisobida g'alaba qozondi. Marcus Rashford o'yinda gol urib, ikkinchi golga assistentlik qildi. Bruno Fernandes jamoadoshi doim zavq bilan harakat qilishini aytdi.\n\n#ManchesterYunayted #Rashford #APL",
-   "ball": 7,
-   "link": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
-   "sarlavha": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-   "manba": "The Guardian",
-   "vaqt": 1798674879.0
-  },
   {
    "post": "⚽️ <b>Chelsi Ipswich shlyuzini taslim etdi</b>\n\nChelsi safarda Ipswich Taun darvozasiga javobsiz 4 ta gol urdi. Uchrashuvdagi eng chiroyli gollardan birini Morgan Rogers o'z hisobiga yozdirib qo'ydi, mag'lubiyatdan so'ng mezbonlar turnir jadvalining so'nggi o'rnida qoldi.\n\n#Chelsi #Ipswich #APL",
    "ball": 7,
@@ -755,14 +750,6 @@
    "sarlavha": "Arsenal extend lead at the top after fighting back to beat Fulham",
    "manba": "BBC Sport",
    "vaqt": 1798669729.0
-  },
-  {
-   "post": "🔴 <b>Liverpul Villa Parkda ajoyib kambek qayd etdi</b>\n\nLiverpul mehmonda Aston Villaga qarshi o'yinda 0-2 hisobidan keyin ulkan kambek amalga oshirib, raqibini 5-2 hisobida taslim etdi. Ushbu g'alaba Aston Villaning 16 o'yinlik mag'lubiyatsiz seriyasiga chek qo'ydi.\n\n#Liverpool #AstonVilla #APL",
-   "ball": 7,
-   "link": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-   "sarlavha": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-   "manba": "The Guardian",
-   "vaqt": 1798669511.0
   },
   {
    "post": "🔴 <b>Manchester Yunaytedning qishki rejalari</b>\n\nMarcus Rashfordning so'nggi vaqtlardagi o'yini uning atrofidagi muhitni o'zgartirdi. Uning Manchester Yunaytedda qolish-qolmasligi klubning yanvar oyidagi transfer strategiyasini belgilab beradi.\n\n#ManchesterYunayted #Rashford #APL",
@@ -827,14 +814,6 @@
    "sarlavha": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
    "manba": "BBC Sport",
    "vaqt": 1798669988.0
-  },
-  {
-   "post": "🔵 <b>Chelsi Ipsvich ustidan yirik g'alabaga erishdi</b>\n\nChelsi dekabr oyidagi muvaffaqiyatli o'yinlarini Ipsvich ustidan qozonilgan 4-0 hisobidagi yirik g'alaba bilan yakunladi. Mehmonda qo'lga kiritilgan bu uch ochko jamoaning mavsumdagi holatini yaxshiladi.\n\n#Chelsea #Ipswich #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
-   "sarlavha": "Chelsea rampage past managerless Ipswich",
-   "manba": "Sky Sports",
-   "vaqt": 1798668900.0
   }
  ],
  "belgilar": {
@@ -996,12 +975,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 6
+   "yangilik": 7
   }
  },
- "oxirgi_yangilik": 1798702524.6420014,
+ "oxirgi_yangilik": 1798705698.4552534,
  "joylangan_sarlavhalar": [
-  "Man Utd and Barcelona eye Mateta - Sunday's gossip",
   "Hinshelwood stars as Brighton dominate struggling Fulham",
   "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
   "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
@@ -1040,7 +1018,8 @@
   "Man Utd beat Sunderland for back-to-back wins",
   "Liverpool score five as they fight back to beat 10-man Villa",
   "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-  "January transfer window 2027: what every Premier League club wants"
+  "January transfer window 2027: what every Premier League club wants",
+  "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United"
  ],
  "uzlar": {
   "362211": {
