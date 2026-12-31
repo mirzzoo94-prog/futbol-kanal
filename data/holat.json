@@ -1,7 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o": 1797868379.0305686,
-  "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery": 1797868379.0305698,
   "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters": 1797870648.2933943,
   "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window": 1797870648.2933965,
   "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league": 1797870648.2933972,
@@ -635,7 +633,11 @@
   "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029": 1798727684.3652058,
   "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o": 1798727684.3652065,
   "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league": 1798727684.3652072,
-  "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o": 1798730515.0879514
+  "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o": 1798730515.0879514,
+  "https://www.bbc.co.uk/iplayer/episode/m0035ykc": 1798733387.525644,
+  "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo": 1798733388.2417474,
+  "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do": 1798733388.2417493,
+  "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo": 1798733388.2417505
  },
  "navbat": [
   {
@@ -648,7 +650,6 @@
   }
  ],
  "belgilar": {
-  "kontent:viktorina2:2026-12-21": 1797868377.2694228,
   "prevyu:401879202": 1797873384.5394595,
   "gol:401879202:Alysson:9'": 1797884758.797847,
   "gol:401879202:Alysson:37'": 1797885542.4031143,
@@ -771,7 +772,8 @@
   "ertalab:2026-12-31": 1798688296.5733523,
   "kontent:viktorina:2026-12-31": 1798697984.898767,
   "kontent:diagramma:2026-12-31": 1798708355.6484578,
-  "kontent:taqqoslash:2026-12-31": 1798718634.2410495
+  "kontent:taqqoslash:2026-12-31": 1798718634.2410495,
+  "kontent:viktorina2:2026-12-31": 1798733386.1725478
  },
  "kun": {
   "2026-12-27": {
@@ -894,7 +896,8 @@
    "terma_gol:Erling Haaland",
    "yil:Andrés Iniesta:Barcelona",
    "terma_gol:Bukayo Saka",
-   "terma_gol:Florian Wirtz"
+   "terma_gol:Florian Wirtz",
+   "yil:Jamal Musiala:Bayern Munich"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -1508,7 +1511,7 @@
     }
    },
    "Jamal Musiala": {
-    "vaqt": 1798093362.8269901,
+    "vaqt": 1798733386.3542433,
     "k": {
      "ism": "Jamal Musiala",
      "tugilgan": 2003,
