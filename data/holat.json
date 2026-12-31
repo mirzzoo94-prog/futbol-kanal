@@ -1,10 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo": 1797857641.8971627,
-  "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson": 1797857641.8971648,
-  "https://www.skysports.com/football/news/11095/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around": 1797857641.897166,
-  "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo": 1797859511.676814,
-  "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga": 1797859511.6768165,
   "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo": 1797862812.9077792,
   "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach": 1797862812.9077814,
   "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers": 1797862812.9077828,
@@ -639,16 +634,22 @@
   "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears": 1798721587.2533963,
   "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal": 1798721587.2533972,
   "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798721587.2533984,
-  "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions": 1798721587.2533996
+  "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions": 1798721587.2533996,
+  "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026": 1798724847.877137,
+  "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action": 1798724847.8771539,
+  "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o": 1798724848.941467,
+  "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal": 1798724848.9414682,
+  "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o": 1798724848.9414692,
+  "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours": 1798724848.94147
  },
  "navbat": [
   {
-   "post": "🔴 <b>Mainoo jamoadagi o'zgarishlar haqida gapirdi</b>\n\nManchester Yunayted futbolchisi Kobbie Mainoo bosh murabbiy Mauricio Pochettino usullari jamoada o'z samarasini berayotganini va o'yinlar ijobiy tomonga o'zgarganini ta'kidladi.\n\n\"Mauricio Pochettino usullari nihoyat o'z ta'sirini ko'rsatila boshladi\", dedi Mainoo.\n\n#ManchesterYunayted #Pochettino #Mainoo",
-   "ball": 7,
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-   "sarlavha": "Man Utd have clicked under Pochettino - Mainoo",
-   "manba": "BBC Sport",
-   "vaqt": 1798718437.0
+   "post": "🔄 <b>Arsenal va Chelsi kurashga kirishdi</b>\n\nLondon klublari qishki transfer oynasida Bornmut yarim himoyachisi Scott uchun raqobat olib borishi kutilmoqda. Hozircha ikki grand jamoa ham futbolchini o'z safiga qo'shib olish imkoniyatlarini ko'rib chiqmoqda.\n\n#Arsenal #Chelsi #Transfer",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "sarlavha": "Transfer Centre LIVE! 'Arsenal to rival Chelsea for Bournemouth's Scott'",
+   "manba": "Sky Sports",
+   "vaqt": 1798719240.0
   }
  ],
  "belgilar": {
@@ -791,12 +792,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 13
+   "yangilik": 14
   }
  },
- "oxirgi_yangilik": 1798721587.6325736,
+ "oxirgi_yangilik": 1798724849.4769754,
  "joylangan_sarlavhalar": [
-  "Rashford scores as Man Utd win to move out of drop zone",
   "Pochettino 'so happy' with win over Forest",
   "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
   "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
@@ -835,7 +835,8 @@
   "Maguire penalty award at Arsenal was incorrect - panel",
   "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
   "Arsenal's Dowman signs first professional contract",
-  "Dowman signs first professional Arsenal contract after turning 17"
+  "Dowman signs first professional Arsenal contract after turning 17",
+  "Man Utd have clicked under Pochettino - Mainoo"
  ],
  "uzlar": {
   "362211": {
