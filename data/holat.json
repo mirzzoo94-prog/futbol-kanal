@@ -726,9 +726,20 @@
   "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615": 1798697988.4265318,
   "https://www.skysports.com/watch/video/13628723/man-utd-2-0-sunderland-premier-league-highlights": 1798697988.4265327,
   "https://www.skysports.com/football/fulham-vs-arsenal/report/559618": 1798697988.4265332,
-  "https://www.skysports.com/watch/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool": 1798697988.4265337
+  "https://www.skysports.com/watch/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool": 1798697988.4265337,
+  "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants": 1798702524.1003873,
+  "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o": 1798702524.1003904,
+  "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland": 1798702524.1003916
  },
  "navbat": [
+  {
+   "post": "🔥 <b>Bruno Fernandes: Rashford har doim quvonch bilan o'ynaydi</b>\n\nManchester Yunayted <b>Sunderland</b> ustidan 2:0 hisobida g'alaba qozondi. Marcus Rashford o'yinda gol urib, ikkinchi golga assistentlik qildi. Bruno Fernandes jamoadoshi doim zavq bilan harakat qilishini aytdi.\n\n#ManchesterYunayted #Rashford #APL",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+   "sarlavha": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+   "manba": "The Guardian",
+   "vaqt": 1798674879.0
+  },
   {
    "post": "⚽️ <b>Chelsi Ipswich shlyuzini taslim etdi</b>\n\nChelsi safarda Ipswich Taun darvozasiga javobsiz 4 ta gol urdi. Uchrashuvdagi eng chiroyli gollardan birini Morgan Rogers o'z hisobiga yozdirib qo'ydi, mag'lubiyatdan so'ng mezbonlar turnir jadvalining so'nggi o'rnida qoldi.\n\n#Chelsi #Ipswich #APL",
    "ball": 7,
@@ -752,22 +763,6 @@
    "sarlavha": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
    "manba": "The Guardian",
    "vaqt": 1798669511.0
-  },
-  {
-   "post": "🔥 <b>Nyukasl o'z uyida g'alabani qo'ldan chiqardi</b>\n\nNottingem Forest o'z maydonida ikkita to'p farqini yo'qqa chiqarib, Nyukasl bilan 2-2 hisobida durang o'ynadi. St Jeyms Parkdagi uchrashuv shiddatli kurashlarga boy o'tdi.\n\n#Nyukasl #NottingemForest #APL",
-   "ball": 7,
-   "link": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
-   "sarlavha": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
-   "manba": "Sky Sports",
-   "vaqt": 1798666200.0
-  },
-  {
-   "post": "🔴 <b>Arsenal Fulxudni mag'lub etib, farqni kengaytirdi</b>\n\nArsenal safarda Fulxudni 2-1 hisobida yengib, turnir jadvalidagi peshqadamligini olti ochkoga yetkazdi. Bu mag'lubiyatdan keyin Alvaro Arbeloa jamoasidagi bosim yanada kuchaydi.\n\n#Arsenal #Fulxud #APL",
-   "ball": 7,
-   "link": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
-   "sarlavha": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
-   "manba": "Sky Sports",
-   "vaqt": 1798666080.0
   },
   {
    "post": "🔴 <b>Manchester Yunaytedning qishki rejalari</b>\n\nMarcus Rashfordning so'nggi vaqtlardagi o'yini uning atrofidagi muhitni o'zgartirdi. Uning Manchester Yunaytedda qolish-qolmasligi klubning yanvar oyidagi transfer strategiyasini belgilab beradi.\n\n#ManchesterYunayted #Rashford #APL",
@@ -840,22 +835,6 @@
    "sarlavha": "Chelsea rampage past managerless Ipswich",
    "manba": "Sky Sports",
    "vaqt": 1798668900.0
-  },
-  {
-   "post": "⚽️ <b>Bornmut o'z g'alabasiz seriyasiga yakun yasadi</b>\n\nBornmut safarda Kristal Pelas ustidan 2-0 hisobida g'alaba qozonib, yettita o'yindan iborat qora seriyasini to'xtatdi. Mag'lubiyatdan keyin Tomas Frank jamoasi quyi liga zonasida qoldi.\n\n#Bornmut #KristalPelas #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/559616",
-   "sarlavha": "Bournemouth end winless run to keep Palace in drop zone",
-   "manba": "Sky Sports",
-   "vaqt": 1798666200.0
-  },
-  {
-   "post": "⚡️ <b>Igor Tiago Brentfordinga g'alaba keltirdi</b>\n\nBrentford o'n kishi bo'lib qolgan Koventri ustidan 3-1 hisobida zafar quchdi. Igor Tiago o'yinda bitta gol urib, ikkita golga hammualliflik qildi.\n\n#Brentford #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
-   "sarlavha": "Thiago plays key role as Brentford overcome 10-man Coventry",
-   "manba": "Sky Sports",
-   "vaqt": 1798666200.0
   }
  ],
  "belgilar": {
@@ -1017,12 +996,11 @@
    "yangilik": 9
   },
   "2026-12-31": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798697989.0007663,
+ "oxirgi_yangilik": 1798702524.6420014,
  "joylangan_sarlavhalar": [
-  "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
   "Man Utd and Barcelona eye Mateta - Sunday's gossip",
   "Hinshelwood stars as Brighton dominate struggling Fulham",
   "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
@@ -1061,7 +1039,8 @@
   "A sliding doors moment - so will the real Liverpool now stand up?",
   "Man Utd beat Sunderland for back-to-back wins",
   "Liverpool score five as they fight back to beat 10-man Villa",
-  "'I'm so happy' - Pochettino praises Man Utd after Sunderland win"
+  "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+  "January transfer window 2027: what every Premier League club wants"
  ],
  "uzlar": {
   "362211": {
