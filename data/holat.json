@@ -750,7 +750,8 @@
   "kontent:diagramma:2026-12-31": 1798708355.6484578,
   "kontent:taqqoslash:2026-12-31": 1798718634.2410495,
   "kontent:viktorina2:2026-12-31": 1798733386.1725478,
-  "ertalab:2027-01-01": 1798777282.161191
+  "ertalab:2027-01-01": 1798777282.161191,
+  "kontent:viktorina:2027-01-01": 1798784266.9103012
  },
  "kun": {
   "2026-12-28": {
@@ -874,7 +875,8 @@
    "yil:Andrés Iniesta:Barcelona",
    "terma_gol:Bukayo Saka",
    "terma_gol:Florian Wirtz",
-   "yil:Jamal Musiala:Bayern Munich"
+   "yil:Jamal Musiala:Bayern Munich",
+   "yil:Franck Ribéry:Bayern Munich"
   ],
   "wiki": {
    "Thierry Henry": {
@@ -2533,6 +2535,88 @@
      "jami_oyin": 512,
      "jami_gol": 259,
      "manba": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+    }
+   },
+   "Franck Ribéry": {
+    "vaqt": 1798784267.2676487,
+    "k": {
+     "ism": "Franck Ribéry",
+     "tugilgan": 1983,
+     "pozitsiya": "Winger",
+     "klublar": [
+      {
+       "yillar": "2000–2002",
+       "klub": "Boulogne",
+       "ijara": false,
+       "oyin": 28,
+       "gol": 6
+      },
+      {
+       "yillar": "2002–2003",
+       "klub": "Alès",
+       "ijara": false,
+       "oyin": 19,
+       "gol": 1
+      },
+      {
+       "yillar": "2003–2004",
+       "klub": "Brest",
+       "ijara": false,
+       "oyin": 35,
+       "gol": 3
+      },
+      {
+       "yillar": "2004–2005",
+       "klub": "Metz",
+       "ijara": false,
+       "oyin": 20,
+       "gol": 2
+      },
+      {
+       "yillar": "2005",
+       "klub": "Galatasaray",
+       "ijara": false,
+       "oyin": 14,
+       "gol": 0
+      },
+      {
+       "yillar": "2005–2007",
+       "klub": "Marseille",
+       "ijara": false,
+       "oyin": 60,
+       "gol": 11
+      },
+      {
+       "yillar": "2007–2019",
+       "klub": "Bayern Munich",
+       "ijara": false,
+       "oyin": 273,
+       "gol": 86
+      },
+      {
+       "yillar": "2019–2021",
+       "klub": "Fiorentina",
+       "ijara": false,
+       "oyin": 50,
+       "gol": 5
+      },
+      {
+       "yillar": "2021–2022",
+       "klub": "Salernitana",
+       "ijara": false,
+       "oyin": 24,
+       "gol": 0
+      }
+     ],
+     "terma": {
+      "yillar": "2006–2014",
+      "jamoa": "France",
+      "oyin": 81,
+      "gol": 16
+     },
+     "jami_oyin": 523,
+     "jami_gol": 114,
+     "manba": "https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry"
     }
    }
   }
