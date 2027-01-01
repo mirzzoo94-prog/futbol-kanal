@@ -626,7 +626,11 @@
   "https://www.skysports.com/watch/video/13629169/jordan-ayew-fires-sheffield-utd-into-early-lead-over-burnley": 1798826108.6173642,
   "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no": 1798826108.6173654,
   "https://www.skysports.com/football/west-bromwich-albion-vs-stoke-city/report/560796": 1798826108.6173668,
-  "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report": 1798827721.0494833
+  "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report": 1798827721.0494833,
+  "https://www.skysports.com/watch/video/13629203/laurent-heads-home-burnleys-third-to-take-lead-over-sheff-utd": 1798830895.3502722,
+  "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates": 1798830895.3502748,
+  "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news": 1798830895.350276,
+  "https://www.skysports.com/football/leeds-united-vs-everton/live/559629": 1798830895.350277
  },
  "navbat": [],
  "belgilar": {
@@ -750,9 +754,6 @@
   "kontent:viktorina2:2027-01-01": 1798819634.6183934
  },
  "kun": {
-  "2026-12-28": {
-   "yangilik": 10
-  },
   "2026-12-29": {
    "yangilik": 7
   },
@@ -764,6 +765,9 @@
   },
   "2027-01-01": {
    "yangilik": 6
+  },
+  "2027-01-02": {
+   "yangilik": 0
   }
  },
  "oxirgi_yangilik": 1798817084.0119596,
