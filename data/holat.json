@@ -1,9 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo": 1797952588.2494895,
-  "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more": 1797952588.2494922,
-  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo": 1797952588.2494943,
-  "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo": 1797952588.2494948,
   "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo": 1797955143.0667126,
   "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough": 1797955143.0667148,
   "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades": 1797955143.0667157,
@@ -614,7 +610,14 @@
   "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o": 1798810937.8302758,
   "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves": 1798810937.830277,
   "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo": 1798813919.1460505,
-  "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs": 1798813919.146052
+  "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs": 1798813919.146052,
+  "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window": 1798817079.3555698,
+  "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798817083.4817736,
+  "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham": 1798817083.4817767,
+  "https://www.skysports.com/watch/video/13629088/millwall-2-0-wolves-8211-championship-highlights": 1798817083.4817781,
+  "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791": 1798817083.481779,
+  "https://www.skysports.com/scorecentre": 1798817083.4817798,
+  "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787": 1798817083.4817805
  },
  "navbat": [],
  "belgilar": {
@@ -751,12 +754,11 @@
    "yangilik": 14
   },
   "2027-01-01": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798813919.5228722,
+ "oxirgi_yangilik": 1798817084.0119596,
  "joylangan_sarlavhalar": [
-  "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
   "Rashford raising United from the depths would be a fine redemption arc",
   "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
   "Man Utd transfer stance could open door to Amad exit",
@@ -795,7 +797,8 @@
   "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
   "Arsenal to rival Chelsea for Scott - Friday's gossip",
   "We discussed following legends - Maresca on Moyes chat",
-  "Now not the time for Shaw and Maguire contract talks - Pochettino"
+  "Now not the time for Shaw and Maguire contract talks - Pochettino",
+  "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor"
  ],
  "uzlar": {
   "362211": {
@@ -834,7 +837,7 @@
    "jamoa": "Antverpen"
   }
  },
- "uz_skan": 1798743399.4314954,
+ "uz_skan": 1798817077.9715958,
  "kontent": {
   "juft_i": 13,
   "yulduz_i": 11,
