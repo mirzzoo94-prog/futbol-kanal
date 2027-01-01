@@ -1,9 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/iplayer/episodes/m0033hjn": 1797943224.789647,
-  "https://www.bbc.co.uk/iplayer/episode/m0035mky": 1797943224.7896485,
-  "https://www.bbc.co.uk/news/articles/ck0jjwgley8do": 1797943226.0833755,
-  "https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city": 1797943226.0833778,
   "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture": 1797947055.3630311,
   "https://www.bbc.co.uk/sounds/play/m00362gj": 1797949788.8142114,
   "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton": 1797949789.5794735,
@@ -615,11 +611,12 @@
   "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live": 1798797496.1255238,
   "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo": 1798799999.3918734,
   "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies": 1798802617.7883756,
-  "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798804770.2571383
+  "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": 1798804770.2571383,
+  "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview": 1798807333.9026842,
+  "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791": 1798807333.9026864
  },
  "navbat": [],
  "belgilar": {
-  "kontent:taqqoslash:2026-12-22": 1797943223.254265,
   "kontent:viktorina2:2026-12-22": 1797955123.9769409,
   "ertalab:2026-12-23": 1797996606.3264542,
   "kontent:viktorina:2026-12-23": 1798008140.1007228,
@@ -736,7 +733,8 @@
   "kontent:viktorina2:2026-12-31": 1798733386.1725478,
   "ertalab:2027-01-01": 1798777282.161191,
   "kontent:viktorina:2027-01-01": 1798784266.9103012,
-  "kontent:diagramma:2027-01-01": 1798794948.753228
+  "kontent:diagramma:2027-01-01": 1798794948.753228,
+  "kontent:taqqoslash:2027-01-01": 1798807330.8317945
  },
  "kun": {
   "2026-12-28": {
@@ -837,7 +835,7 @@
  },
  "uz_skan": 1798743399.4314954,
  "kontent": {
-  "juft_i": 12,
+  "juft_i": 13,
   "yulduz_i": 11,
   "viktorinalar": [
    "terma_gol:Michael Olise",
