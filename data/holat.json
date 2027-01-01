@@ -1,8 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo": 1797955143.0667126,
-  "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough": 1797955143.0667148,
-  "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades": 1797955143.0667157,
   "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo": 1797957555.7691362,
   "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal": 1797957555.7691371,
   "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o": 1797957555.7691386,
@@ -617,11 +614,13 @@
   "https://www.skysports.com/watch/video/13629088/millwall-2-0-wolves-8211-championship-highlights": 1798817083.4817781,
   "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791": 1798817083.481779,
   "https://www.skysports.com/scorecentre": 1798817083.4817798,
-  "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787": 1798817083.4817805
+  "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787": 1798817083.4817805,
+  "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo": 1798819635.8717065,
+  "https://www.skysports.com/football/news/11095/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more": 1798819635.8717165,
+  "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football": 1798819636.9216616
  },
  "navbat": [],
  "belgilar": {
-  "kontent:viktorina2:2026-12-22": 1797955123.9769409,
   "ertalab:2026-12-23": 1797996606.3264542,
   "kontent:viktorina:2026-12-23": 1798008140.1007228,
   "kontent:diagramma:2026-12-23": 1798017987.8585238,
@@ -738,7 +737,8 @@
   "ertalab:2027-01-01": 1798777282.161191,
   "kontent:viktorina:2027-01-01": 1798784266.9103012,
   "kontent:diagramma:2027-01-01": 1798794948.753228,
-  "kontent:taqqoslash:2027-01-01": 1798807330.8317945
+  "kontent:taqqoslash:2027-01-01": 1798807330.8317945,
+  "kontent:viktorina2:2027-01-01": 1798819634.6183934
  },
  "kun": {
   "2026-12-28": {
@@ -863,7 +863,8 @@
    "terma_gol:Bukayo Saka",
    "terma_gol:Florian Wirtz",
    "yil:Jamal Musiala:Bayern Munich",
-   "yil:Franck Ribéry:Bayern Munich"
+   "yil:Franck Ribéry:Bayern Munich",
+   "yil:Cole Palmer:Chelsea"
   ],
   "wiki": {
    "Thierry Henry": {
