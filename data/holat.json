@@ -634,7 +634,20 @@
   "https://www.skysports.com/watch/video/13629463/brighton-4-2-manchester-united-what-did-we-learn-from-another-disappointing-display-by-mauricio-pochettinos-side": 1798916159.8313751,
   "https://www.theguardian.com/football/2027/jan/02/nottingham-forest-fulham-premier-league-match-report": 1798916159.8313758,
   "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o": 1798916159.8313766,
-  "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights": 1798916159.8313773
+  "https://www.skysports.com/watch/video/13629453/liverpool-2-1-coventry-city-premier-league-highlights": 1798916159.8313773,
+  "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro": 1798916541.2240427,
+  "https://www.bbc.co.uk/sounds/play/p0px2kh9": 1798916550.3173199,
+  "https://www.skysports.com/watch/video/13629444/arsenal-2-0-ipswich-town-premier-league-highlights": 1798916550.317323,
+  "https://www.skysports.com/watch/video/13629442/nottingham-forest-1-0-fulham-premier-league-highlights": 1798916550.3173244,
+  "https://www.skysports.com/watch/video/13629371/brighton-4-2-manchester-united-premier-league-highlights": 1798916550.3173254,
+  "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report": 1798916550.317326,
+  "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report": 1798916550.3173268,
+  "https://www.skysports.com/watch/video/13629427/sunderland-0-1-hull-premier-league-highlights": 1798916550.317328,
+  "https://www.theguardian.com/football/2027/jan/02/sunderland-hull-premier-league-match-report": 1798916550.3173285,
+  "https://www.theguardian.com/football/2027/jan/02/arsenal-ipswich-premier-league-match-report": 1798916550.3173292,
+  "https://www.skysports.com/football/liverpool-vs-coventry-city/report/559630": 1798916550.3173301,
+  "https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624": 1798916550.3173308,
+  "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632": 1798916550.3173316
  },
  "navbat": [
   {
@@ -644,6 +657,30 @@
    "sarlavha": "An appointment out of the blue - will Benitez save Ipswich?",
    "manba": "BBC Sport",
    "vaqt": 1798912656.0
+  },
+  {
+   "post": "⚽️ <b>Brighton Manchester Yunaytedni yirik hisobda mag'lub etdi</b>\n\nBrighton Premyer-ligadagi navbatdagi o'yinda Manchester Yunayted darvozasiga javobsiz to'rtta gol urdi va turnir jadvalida ikkinchi o'ringa ko'tarilib oldi. O'yin mezbonlarning to'liq ustunligi ostida o'tdi.\n\n#Brighton #ManchesterYunayted #APL",
+   "ball": 7,
+   "link": "https://www.skysports.com/watch/video/13629371/brighton-4-2-manchester-united-premier-league-highlights",
+   "sarlavha": "Brighton score four again to beat Man Utd and move second",
+   "manba": "Sky Sports",
+   "vaqt": 1798910100.0
+  },
+  {
+   "post": "⚽️ <b>Liverpul o'yin oxirida irodali g'alabani qo'lga kiritdi</b>\n\nLiverpul o'yinda hisobda ortda qolayotganiga qaramay, ikkinchi bo'limdagi faol harakatlar evaziga g'alabani ilib ketdi. Trey Nyoni maydonga tushib o'yin burilishiga sabab bo'ldi, Alexis Mac Allister esa 91-daqiqada hal qiluvchi golni urdi.\n\n#Liverpul #APL",
+   "ball": 7,
+   "link": "https://www.theguardian.com/football/2027/jan/02/liverpool-coventry-premier-league-match-report",
+   "sarlavha": "Alexis Mac Allister snatches late comeback win for Liverpool against spirited Coventry",
+   "manba": "The Guardian",
+   "vaqt": 1798909805.0
+  },
+  {
+   "post": "⚽️ <b>Arsenal farqni yetti ochkoga yetkazdi</b>\n\nMartin Odegaardning ikkinchi bo'limda urgan ikkita goli evaziga Arsenal Ipswich ustidan 2-0 hisobida g'alaba qozondi. Ushbu g'alaba evaziga London klubi Premyer-ligada peshqadamlikni mustahkamladi.\n\n#Arsenal #APL",
+   "ball": 7,
+   "link": "https://www.skysports.com/football/arsenal-vs-ipswich-town/report/559624",
+   "sarlavha": "Odegaard leads Arsenal to win over Ipswich as Benitez watches on",
+   "manba": "Sky Sports",
+   "vaqt": 1798909200.0
   },
   {
    "post": "🔵 <b>Rafa Benitez Ipsvich jamoasida</b>\n\nSone Aluko yangi bosh murabbiy haqida o'z fikrlarini bildirib o'tdi. \"Benitez o'zi bilan yangi g'oyalar va tajriba olib keladi\", dedi u.\n\n#Ipsvich #Benitez #APL",
@@ -676,6 +713,22 @@
    "sarlavha": "Nottingham Forest hold on despite Delap red to pile pressure on Fulham’s Arbeloa",
    "manba": "The Guardian",
    "vaqt": 1798910993.0
+  },
+  {
+   "post": "⚽️ <b>Kristal Pelas so'nggi daqiqalarda mag'lubiyatdan qutulib qoldi</b>\n\nBrentfordga qarshi kechgan dramatik bahsda Kristal Pelas 99-daqiqada gol urib, 4-4 hisobidagi durang natijani qayd etdi. Axel Disasi jamoasini mag'lubiyatdan saqlab qolgan gol muallifiga aylandi.\n\n#KristalPelas #Brentford #APL",
+   "ball": 6,
+   "link": "https://www.theguardian.com/football/2027/jan/02/brentford-crystal-palace-premier-league-match-report",
+   "sarlavha": "Disasi’s last-gasp equaliser saves Crystal Palace in dramatic 4-4 draw at Brentford",
+   "manba": "The Guardian",
+   "vaqt": 1798909879.0
+  },
+  {
+   "post": "⚽️ <b>Nottingem Forest Fulhamni taslim etdi</b>\n\nNottingem Forest Neco Williamsning goli evaziga Fulham ustidan 1-0 hisobida zafar quchdi. Jamoa safida Liam Delap qizil kartochka olib maydonni tark etdi.\n\n#NottingemForest #Fulham #APL",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/nottingham-forest-vs-fulham/report/559632",
+   "sarlavha": "Forest heap misery on Fulham despite Delap red card",
+   "manba": "Sky Sports",
+   "vaqt": 1798909200.0
   }
  ],
  "belgilar": {
@@ -833,9 +886,6 @@
   "prevyu:401876363": 1798916145.7376657
  },
  "kun": {
-  "2026-12-29": {
-   "yangilik": 7
-  },
   "2026-12-30": {
    "yangilik": 9
   },
@@ -847,6 +897,9 @@
   },
   "2027-01-02": {
    "yangilik": 8
+  },
+  "2027-01-03": {
+   "yangilik": 0
   }
  },
  "oxirgi_yangilik": 1798916160.1710556,
