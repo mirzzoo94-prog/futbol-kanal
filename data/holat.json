@@ -1,7 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo": 1798012196.0611,
-  "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o": 1798012196.0611022,
   "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results": 1798015138.3079672,
   "https://www.skysports.com/watch/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally": 1798015138.307972,
   "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var": 1798015141.7345493,
@@ -638,16 +636,7 @@
   "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo": 1798874336.989051,
   "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o": 1798874336.989054
  },
- "navbat": [
-  {
-   "post": "噂 <b>Manchester Yunayted himoyachi uchun muzokaralarni boshladi</b>\n\nMatbuot xabarlariga ko'ra, PSJ qiziqish bildirayotganiga qarammay, Manchester Yunayted yangi himoyachini transfer qilish bo'yicha muzokaralarni boshlab yuborgan.\n\n#ManchesterYunayted #PSJ #Transfer #APL",
-   "ball": 6,
-   "link": "https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
-   "sarlavha": "Papers: Man Utd open talks for defender amid PSG interest",
-   "manba": "Sky Sports",
-   "vaqt": 1798841700.0
-  }
- ],
+ "navbat": [],
  "belgilar": {
   "kontent:diagramma:2026-12-23": 1798017987.8585238,
   "kontent:taqqoslash:2026-12-23": 1798027602.6032803,
@@ -782,12 +771,11 @@
    "yangilik": 6
   },
   "2027-01-02": {
-   "yangilik": 5
+   "yangilik": 6
   }
  },
- "oxirgi_yangilik": 1798874337.43465,
+ "oxirgi_yangilik": 1798877110.6963284,
  "joylangan_sarlavhalar": [
-  "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
   "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
   "Konate on Liverpool exit and wanting to become best in the world",
   "Pogba urges legends to stop 'killing' Man Utd in media",
@@ -826,7 +814,8 @@
   "Arteta: Saka closing in on Arsenal return against Ipswich",
   "Key man Rice is Arsenal's 'thermostat', says Arteta",
   "Everton have been in more difficult positions before - Moyes",
-  "I'm happy to have Calvert-Lewin - Farke"
+  "I'm happy to have Calvert-Lewin - Farke",
+  "Papers: Man Utd open talks for defender amid PSG interest"
  ],
  "uzlar": {
   "362211": {
