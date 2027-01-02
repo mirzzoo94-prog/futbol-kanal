@@ -1,7 +1,5 @@
 {
  "korilgan": {
-  "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o": 1798055664.2857826,
-  "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player": 1798055664.2857852,
   "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast": 1798081950.1606705,
   "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty": 1798081953.2566729,
   "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54": 1798081953.2566762,
@@ -662,7 +660,9 @@
   "https://www.skysports.com/football/news/11095/13629345/rafael-benitez-sees-size-of-task-to-keep-ipswich-in-the-premier-league-after-watching-defeat-by-arsenal": 1798919302.442554,
   "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo": 1798919302.4425561,
   "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro": 1798919302.4425569,
-  "https://www.bbc.co.uk/news/articles/cq7771gl5p22o": 1798919302.442558
+  "https://www.bbc.co.uk/news/articles/cq7771gl5p22o": 1798919302.442558,
+  "https://www.theguardian.com/football/2027/jan/02/bournemouth-aston-villa-premier-league-match-report": 1798919907.6768522,
+  "https://www.skysports.com/football/news/11095/13626517/new-signing-martin-odegaard-inspires-arsenal-ageless-pascal-gross-shines-on-premier-league-hits-and-misses": 1798919907.6768537
  },
  "navbat": [
   {
@@ -752,6 +752,14 @@
    "sarlavha": "'I will be fighting until my last day at Fulham' - Arbeloa still defiant",
    "manba": "BBC Sport",
    "vaqt": 1798916566.0
+  },
+  {
+   "post": "⚽ <b>Arsenal g'alaba qozondi</b>\n\nMartin Odegaard jamoaga qaytdi va o'yinda muhim rol o'ynadi. Shuningdek, tajribali Pascal Gross ham maydonda ajoyib harakat qildi.\n\n#Arsenal #PremierLeague",
+   "ball": 6,
+   "link": "https://www.skysports.com/football/news/11095/13626517/new-signing-martin-odegaard-inspires-arsenal-ageless-pascal-gross-shines-on-premier-league-hits-and-misses",
+   "sarlavha": "'New signing' Odegaard inspires Arsenal, ageless Gross shines on",
+   "manba": "Sky Sports",
+   "vaqt": 1798916400.0
   },
   {
    "post": "🔵 <b>Rafa Benitez Ipsvich jamoasida</b>\n\nSone Aluko yangi bosh murabbiy haqida o'z fikrlarini bildirib o'tdi. \"Benitez o'zi bilan yangi g'oyalar va tajriba olib keladi\", dedi u.\n\n#Ipsvich #Benitez #APL",
