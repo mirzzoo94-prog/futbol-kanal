@@ -635,7 +635,8 @@
   "https://www.skysports.com/football/live-blog/11095/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more": 1798879425.6263616,
   "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live": 1798879426.2569973,
   "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup": 1798879426.2570002,
-  "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox": 1798879426.2570014
+  "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox": 1798879426.2570014,
+  "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights": 1798881594.7973146
  },
  "navbat": [],
  "belgilar": {
@@ -756,7 +757,8 @@
   "kontent:taqqoslash:2027-01-01": 1798807330.8317945,
   "kontent:viktorina2:2027-01-01": 1798819634.6183934,
   "ertalab:2027-01-02": 1798860767.0099533,
-  "kontent:viktorina:2027-01-02": 1798870761.8279266
+  "kontent:viktorina:2027-01-02": 1798870761.8279266,
+  "kontent:diagramma:2027-01-02": 1798881592.4317517
  },
  "kun": {
   "2026-12-29": {
@@ -858,7 +860,7 @@
  "uz_skan": 1798817077.9715958,
  "kontent": {
   "juft_i": 13,
-  "yulduz_i": 11,
+  "yulduz_i": 12,
   "viktorinalar": [
    "terma_gol:Michael Olise",
    "terma_gol:Wayne Rooney",
