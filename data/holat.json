@@ -772,7 +772,8 @@
   "kontent:diagramma:2027-01-01": 1798794948.753228,
   "kontent:taqqoslash:2027-01-01": 1798807330.8317945,
   "kontent:viktorina2:2027-01-01": 1798819634.6183934,
-  "ertalab:2027-01-02": 1798860767.0099533
+  "ertalab:2027-01-02": 1798860767.0099533,
+  "kontent:viktorina:2027-01-02": 1798870761.8279266
  },
  "kun": {
   "2026-12-29": {
@@ -898,7 +899,8 @@
    "terma_gol:Florian Wirtz",
    "yil:Jamal Musiala:Bayern Munich",
    "yil:Franck Ribéry:Bayern Munich",
-   "yil:Cole Palmer:Chelsea"
+   "yil:Cole Palmer:Chelsea",
+   "eng_kop:Didier Drogba"
   ],
   "wiki": {
    "Thierry Henry": {
